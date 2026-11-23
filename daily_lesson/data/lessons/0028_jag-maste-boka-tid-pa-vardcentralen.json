@@ -1,0 +1,124 @@
+{
+  "lesson_id": 28,
+  "title_sv": "Jag måste boka tid på vårdcentralen",
+  "topic": "Att gå till vårdcentralen - att ringa och boka en akut tid på grund av ryggsmärta",
+  "grammar_focus": {
+    "rule_name": "Modala hjälpverb: måste, ska, kan, får, bör",
+    "explanation_fa": "در زبان سوئدی افعال کمکی وجهی (modala hjälpverb) مثل måste (باید - ضرورت)، ska (قرار است/باید - برنامه‌ریزی‌شده)، kan (می‌توانم - توانایی یا امکان)، får (اجازه دارم) و bör (بهتر است - توصیه) همیشه قبل از فعل اصلی می‌آیند و فعل اصلی همیشه در شکل ساده (infinitiv) باقی می‌ماند، یعنی بدون -r یا -er. ساختار جمله به این صورت است: فاعل + فعل کمکی + فعل اصلی (infinitiv) + بقیه جمله. مثلاً 'Jag måste ringa vårdcentralen' نه 'Jag måste ringer'. یک اشتباه رایج فارسی‌زبانان این است که چون در فارسی بعد از 'باید' فعل صرف می‌شود (مثلاً 'باید بروم')، آن‌ها اشتباهاً فعل سوئدی را هم صرف می‌کنند. همچنین در جملات پرسشی، فعل کمکی به ابتدای جمله می‌رود: 'Måste jag boka tid?'. bör معمولاً برای توصیه ملایم استفاده می‌شود، در حالی که måste برای ضرورت قوی‌تر است.",
+    "examples": [
+      {
+        "sv": "Jag måste boka tid, ryggen gör så ont.",
+        "fa": "من باید نوبت بگیرم، کمرم خیلی درد می‌کند."
+      },
+      {
+        "sv": "Du kan få en tid imorgon bitti.",
+        "fa": "می‌توانی فردا صبح نوبت بگیری."
+      },
+      {
+        "sv": "Får jag fråga vad det gäller?",
+        "fa": "اجازه دارم بپرسم موضوع چیست؟"
+      },
+      {
+        "sv": "Du bör vila ryggen de närmaste dagarna.",
+        "fa": "بهتر است در روزهای آینده کمرت را استراحت دهی."
+      },
+      {
+        "sv": "Ska jag ringa igen om det blir värre?",
+        "fa": "آیا باید دوباره زنگ بزنم اگر بدتر شود؟"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "boka (bokar, bokade, bokat)",
+      "word_class": "verb",
+      "translation_fa": "رزرو کردن، نوبت گرفتن",
+      "example_sentence_sv": "Jag måste boka en tid på vårdcentralen.",
+      "example_sentence_fa": "من باید در مرکز درمانی نوبت بگیرم."
+    },
+    {
+      "word": "en vårdcentral (vårdcentraler)",
+      "word_class": "substantiv",
+      "translation_fa": "مرکز درمانی (پزشک خانواده)",
+      "example_sentence_sv": "Jag ringer till vårdcentralen idag.",
+      "example_sentence_fa": "امروز به مرکز درمانی زنگ می‌زنم."
+    },
+    {
+      "word": "ont (ont i, gjorde ont, gjort ont)",
+      "word_class": "adjektiv",
+      "translation_fa": "درد، درد داشتن",
+      "example_sentence_sv": "Ryggen gör så ont att jag inte kan sova.",
+      "example_sentence_fa": "کمرم آنقدر درد می‌کند که نمی‌توانم بخوابم."
+    },
+    {
+      "word": "en rygg (ryggar)",
+      "word_class": "substantiv",
+      "translation_fa": "کمر، پشت",
+      "example_sentence_sv": "Jag har ont i ryggen sedan igår.",
+      "example_sentence_fa": "از دیروز کمرم درد می‌کند."
+    },
+    {
+      "word": "akut (akut, akuta)",
+      "word_class": "adjektiv",
+      "translation_fa": "فوری، اورژانسی",
+      "example_sentence_sv": "Det här känns som ett akut besök.",
+      "example_sentence_fa": "این مثل یک ویزیت فوری به نظر می‌رسد."
+    },
+    {
+      "word": "gälla (gäller, gällde, gällt)",
+      "word_class": "verb",
+      "translation_fa": "مربوط بودن به، موضوع بودن",
+      "example_sentence_sv": "Får jag fråga vad det gäller?",
+      "example_sentence_fa": "اجازه دارم بپرسم موضوع چیست؟"
+    },
+    {
+      "word": "vila (vilar, vilade, vilat)",
+      "word_class": "verb",
+      "translation_fa": "استراحت کردن",
+      "example_sentence_sv": "Du bör vila ryggen de närmaste dagarna.",
+      "example_sentence_fa": "بهتر است در روزهای آینده کمرت را استراحت دهی."
+    },
+    {
+      "word": "en tid (tider)",
+      "word_class": "substantiv",
+      "translation_fa": "نوبت، وقت ملاقات",
+      "example_sentence_sv": "Du kan få en tid imorgon bitti.",
+      "example_sentence_fa": "می‌توانی فردا صبح نوبت بگیری."
+    },
+    {
+      "word": "värre",
+      "word_class": "adjektiv",
+      "translation_fa": "بدتر",
+      "example_sentence_sv": "Ska jag ringa igen om det blir värre?",
+      "example_sentence_fa": "آیا باید دوباره زنگ بزنم اگر بدتر شود؟"
+    },
+    {
+      "word": "en sjuksköterska (sjuksköterskor)",
+      "word_class": "substantiv",
+      "translation_fa": "پرستار",
+      "example_sentence_sv": "En sjuksköterska ringer upp dig senare.",
+      "example_sentence_fa": "یک پرستار بعداً با شما تماس می‌گیرد."
+    },
+    {
+      "word": "smärtstillande (smärtstillande, smärtstillande)",
+      "word_class": "adjektiv",
+      "translation_fa": "مسکن (دارو)",
+      "example_sentence_sv": "Du kan ta smärtstillande tills du kommer hit.",
+      "example_sentence_fa": "می‌توانی تا زمانی که اینجا بیایی مسکن بخوری."
+    },
+    {
+      "word": "bitti",
+      "word_class": "fras",
+      "translation_fa": "زود (صبح زود)",
+      "example_sentence_sv": "Du kan få en tid imorgon bitti.",
+      "example_sentence_fa": "می‌توانی فردا صبح زود نوبت بگیری."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkommen till dagens avsnitt! Idag heter avsnittet \"Jag måste boka tid på vårdcentralen\". Vi ska lyssna på Erik som ringer till vårdcentralen för att han har ont i ryggen.\nBERÄTTARE: Lyssna noga på dialogen mellan Erik och sjuksköterskan Maria.\n[paus]\nERIK: Hej, jag heter Erik Lindqvist. Jag måste boka en tid, det är ganska akut.\nMARIA: Hej Erik! Får jag fråga vad det gäller?\nERIK: Jag har ont i ryggen. Det gör så ont att jag inte kan sova på natten.\nMARIA: Jaha, det låter jobbigt. Hur länge har du haft ont?\nERIK: Sedan i söndags. Jag lyfte något tungt och sen bara... det bara small till.\nMARIA: Okej. Du kan få en tid imorgon bitti, klockan halv nio. Passar det?\nERIK: Ja, det passar bra. Men kan jag inte komma idag? Det känns verkligen akut.\nMARIA: Jag förstår att det gör ont, men det här är inte livshotande, så du behöver inte åka till akuten. Du bör vänta till imorgon.\nERIK: Okej. Finns det något jag kan göra ikväll då?\nMARIA: Du kan ta smärtstillande, till exempel alvedon. Och du bör vila ryggen de närmaste dagarna. Ingen tung lyft!\nERIK: Ska jag ringa igen om det blir värre inatt?\nMARIA: Ja, absolut. Om smärtan blir mycket värre, eller om du får feber, då måste du ringa 1177 direkt, eller åka till akuten.\nERIK: Okej, tack. Måste jag ta med något imorgon? Legitimation eller så?\nMARIA: Ja, du måste ha med legitimation. Och skriv gärna ner när smärtan är som värst, det hjälper doktorn.\nERIK: Perfekt, det ska jag göra. Tack så mycket för hjälpen, Maria.\nMARIA: Varsågod, Erik! Vi ses imorgon klockan halv nio. Vila nu och ta det lugnt.\nERIK: Tack, hej då!\nMARIA: Hej då!\n[paus]\nBERÄTTARE: Bra jobbat! Nu ska vi titta på några viktiga fraser från samtalet. Jag säger varje fras långsamt, och du kan upprepa efter mig.\nBERÄTTARE: Första frasen: \"Jag måste boka en tid.\"\n[paus]\nBERÄTTARE: Andra frasen: \"Får jag fråga vad det gäller?\"\n[paus]\nBERÄTTARE: Tredje frasen: \"Du kan få en tid imorgon bitti.\"\n[paus]\nBERÄTTARE: Fjärde frasen: \"Du bör vila ryggen.\"\n[paus]\nBERÄTTARE: Femte frasen: \"Då måste du ringa 1177 direkt.\"\n[paus]\nBERÄTTARE: Bra! Nu ska vi prata lite om grammatiken i dagens avsnitt: de modala hjälpverben. De viktigaste är måste, ska, kan, får och bör.\nBERÄTTARE: Dessa verb beskriver vad som är nödvändigt, planerat, möjligt, tillåtet eller rekommenderat. Det viktiga är att verbet efter det modala hjälpverbet alltid står i infinitiv, alltså i sin grundform, utan ändelse.\nBERÄTTARE: Till exempel säger vi \"Jag måste ringa\", inte \"Jag måste ringer\". Eller \"Du kan vila\", inte \"Du kan vilar\".\nBERÄTTARE: Lyssna på fler exempel: \"Jag måste boka en tid.\" Här kommer \"måste\" före verbet \"boka\" i grundform.\nBERÄTTARE: \"Du bör vila ryggen.\" Här står \"vila\" i infinitiv efter \"bör\".\nBERÄTTARE: Och i en fråga flyttar vi det modala hjälpverbet till första platsen: \"Får jag fråga vad det gäller?\" eller \"Måste jag ta med legitimation?\"\nBERÄTTARE: Kom ihåg: måste betyder att något är absolut nödvändigt. Bör är mjukare, det är ett råd. Kan handlar om möjlighet, och får handlar om tillåtelse.\nBERÄTTARE: Bra jobbat idag! Vi har pratat om vårdcentralen, lärt oss nya ord som rygg, ont, akut och sjuksköterska, och övat på modala hjälpverb som måste, ska, kan, får och bör.\nBERÄTTARE: Öva gärna på fraserna igen innan du somnar ikväll. Imorgon fortsätter vi med ett nytt ämne. Vi hörs i morgon!\n",
+  "date": "2026-11-23",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0028_jag-maste-boka-tid-pa-vardcentralen.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1kZgtmhKDwSygLcoTmyt80mG1iL426lq3",
+  "duration_sec": 302.0
+}
