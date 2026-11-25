@@ -1,0 +1,117 @@
+{
+  "lesson_id": 29,
+  "title_sv": "Skulle jag kunna boka om min tid?",
+  "topic": "Att boka tid hos tandläkaren i telefon (avboka och boka om tid, ny patient)",
+  "grammar_focus": {
+    "rule_name": "Artighetsfraser och konditionalis: skulle vilja / skulle kunna",
+    "explanation_fa": "در زبان سوئدی برای مؤدبانه صحبت کردن، به‌خصوص در تلفن یا با افراد غریبه مثل مطب دندان‌پزشکی، از فعل کمکی «skulle» به همراه «vilja» (خواستن) یا «kunna» (توانستن) استفاده می‌کنیم. این ساختار معادل «می‌خواستم...» یا «می‌شد که...» در فارسی است و بسیار مؤدبانه‌تر از «jag vill» یا «jag kan» است. ساختار جمله: فاعل + skulle + vilja/kunna + فعل اصلی در فرم پایه (infinitiv). مثلاً: «Jag skulle vilja boka en tid» یعنی «می‌خواستم یک وقت رزرو کنم». یا «Skulle jag kunna få en annan tid?» یعنی «می‌شد وقت دیگری بگیرم؟». اشتباه رایج فارسی‌زبانان این است که فعل دوم را هم صرف می‌کنند یا می‌گویند «jag skulle vill» به‌جای «jag skulle vilja» - باید حتماً از فرم infinitiv (vilja، نه vill) بعد از skulle استفاده کرد. همچنین در سؤالات مؤدبانه، skulle معمولاً اول جمله می‌آید: «Skulle det gå bra...?»",
+    "examples": [
+      {
+        "sv": "Jag skulle vilja boka om min tid hos tandläkaren.",
+        "fa": "می‌خواستم وقت دندان‌پزشکی‌ام را تغییر بدهم."
+      },
+      {
+        "sv": "Skulle jag kunna få en tid nästa vecka istället?",
+        "fa": "می‌شد هفته‌ی بعد به‌جای این وقت بگیرم؟"
+      },
+      {
+        "sv": "Skulle det gå bra på torsdag klockan kvart över två?",
+        "fa": "پنجشنبه ساعت دو و ربع مناسب است؟"
+      },
+      {
+        "sv": "Vi skulle vilja ha en påminnelse via sms.",
+        "fa": "ما می‌خواستیم یادآوری از طریق پیامک داشته باشیم."
+      },
+      {
+        "sv": "Skulle du kunna upprepa tiden, är du snäll?",
+        "fa": "می‌شد لطفاً زمان را دوباره بگویید؟"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "boka om (bokar om, bokade om, bokat om)",
+      "word_class": "verb",
+      "translation_fa": "تغییر زمان نوبت دادن، دوباره رزرو کردن",
+      "example_sentence_sv": "Jag skulle vilja boka om min tid hos tandläkaren.",
+      "example_sentence_fa": "می‌خواستم وقت دندان‌پزشکی‌ام را تغییر بدهم."
+    },
+    {
+      "word": "avboka (avbokar, avbokade, avbokat)",
+      "word_class": "verb",
+      "translation_fa": "لغو کردن نوبت",
+      "example_sentence_sv": "Kan jag avboka tiden på fredag istället?",
+      "example_sentence_fa": "آیا می‌توانم به‌جای آن نوبت جمعه را لغو کنم؟"
+    },
+    {
+      "word": "en akuttid (akuttider)",
+      "word_class": "substantiv",
+      "translation_fa": "نوبت اورژانسی",
+      "example_sentence_sv": "Har ni någon akuttid idag, det gör så ont i tanden.",
+      "example_sentence_fa": "آیا امروز نوبت اورژانسی دارید، دندانم خیلی درد می‌کند."
+    },
+    {
+      "word": "en påminnelse (påminnelser)",
+      "word_class": "substantiv",
+      "translation_fa": "یادآوری",
+      "example_sentence_sv": "Vi skulle vilja ha en påminnelse via sms.",
+      "example_sentence_fa": "ما می‌خواستیم یادآوری از طریق پیامک داشته باشیم."
+    },
+    {
+      "word": "passa (passar, passade, passat)",
+      "word_class": "verb",
+      "translation_fa": "مناسب بودن، جور بودن",
+      "example_sentence_sv": "Skulle det passa dig på torsdag istället?",
+      "example_sentence_fa": "آیا پنجشنبه برایت مناسب است؟"
+    },
+    {
+      "word": "en undersökning (undersökningar)",
+      "word_class": "substantiv",
+      "translation_fa": "معاینه",
+      "example_sentence_sv": "Det är dags för din årliga undersökning.",
+      "example_sentence_fa": "وقتش رسیده برای معاینه سالانه‌ات."
+    },
+    {
+      "word": "krocka (krockar, krockade, krockat)",
+      "word_class": "verb",
+      "translation_fa": "تداخل زمانی داشتن (به معنای مجازی)",
+      "example_sentence_sv": "Tiden krockar tyvärr med mitt jobb.",
+      "example_sentence_fa": "متأسفانه آن زمان با کارم تداخل دارد."
+    },
+    {
+      "word": "ett personnummer (personnummer)",
+      "word_class": "substantiv",
+      "translation_fa": "کد ملی سوئدی",
+      "example_sentence_sv": "Kan jag få ditt personnummer, är du snäll?",
+      "example_sentence_fa": "می‌شود کد ملی‌تان را بفرمایید؟"
+    },
+    {
+      "word": "en tandläkarmottagning (tandläkarmottagningar)",
+      "word_class": "substantiv",
+      "translation_fa": "مطب دندان‌پزشکی",
+      "example_sentence_sv": "Du har ringt till tandläkarmottagningen Söder.",
+      "example_sentence_fa": "شما با مطب دندان‌پزشکی سودر تماس گرفته‌اید."
+    },
+    {
+      "word": "vara snäll (och göra något)",
+      "word_class": "fras",
+      "translation_fa": "لطف کردن (و انجام کاری)",
+      "example_sentence_sv": "Skulle du kunna upprepa tiden, är du snäll?",
+      "example_sentence_fa": "می‌شد لطفاً زمان را دوباره بگویید؟"
+    },
+    {
+      "word": "det gör ont",
+      "word_class": "fras",
+      "translation_fa": "درد می‌کند",
+      "example_sentence_sv": "Det gör så ont i tanden när jag äter något kallt.",
+      "example_sentence_fa": "وقتی چیز سردی می‌خورم دندانم خیلی درد می‌کند."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens lektion! Idag heter avsnittet \"Skulle jag kunna boka om min tid?\". Vi ska lyssna på ett telefonsamtal till en tandläkarmottagning. Mannen heter Erik och han ringer för att boka om en tid. Kvinnan som jobbar i receptionen heter Maria. Lyssna noga!\n\nERIK: Hej, mitt namn är Erik Lindqvist. Jag skulle vilja boka om min tid hos tandläkaren.\n\nMARIA: Hej Erik! Visst, det går bra. Kan jag få ditt personnummer, är du snäll?\n\nERIK: Ja, det är åttio-noll-fyra-tolv, och sedan fyra siffror till.\n\nMARIA: Tack så mycket. Jag ser att du har en tid imorgon klockan halv tre för en undersökning. Stämmer det?\n\nERIK: Ja, precis. Men tiden krockar tyvärr med mitt jobb. Skulle jag kunna få en annan tid nästa vecka istället?\n\nMARIA: Absolut. Låt mig titta... Skulle det passa dig på torsdag klockan kvart över två?\n\nERIK: Hmm, det blir lite svårt det med. Skulle det gå bra på fredag morgon istället?\n\nMARIA: Ja, det går jättebra. Då har vi en tid på fredag klockan nio.\n\nERIK: Perfekt, det passar mycket bättre.\n\n[paus]\n\nMARIA: Bra! Då bokar jag om din tid till fredag klockan nio. Är det något mer jag kan hjälpa dig med?\n\nERIK: Ja, faktiskt. Det gör så ont i en av mina tänder just nu. Har ni någon akuttid idag?\n\nMARIA: Oj, det låter inte så kul. Vänta lite, jag kollar schemat... Ja, vi har faktiskt en akuttid klockan kvart i fyra idag, om det passar.\n\nERIK: Ja, det skulle vara jättebra. Tack så mycket!\n\nMARIA: Ingen orsak. Vi skulle vilja ha din mejladress också, för att kunna skicka en bekräftelse.\n\nERIK: Självklart, det är erik-punkt-lindqvist-snabel-a-mejl-punkt-se.\n\nMARIA: Tack. Och vi skickar också en påminnelse via sms dagen innan, om det är okej.\n\nERIK: Jättebra, det uppskattar jag verkligen.\n\n[paus]\n\nMARIA: En sak till bara - skulle du kunna upprepa personnumret, är du snäll? Jag vill bara dubbelkolla.\n\nERIK: Absolut, det var åttio-noll-fyra-tolv, och sedan noll-noll-sju-sex.\n\nMARIA: Perfekt, nu stämmer allt. Då ses vi klockan kvart i fyra idag för akuttiden, och sedan på fredag klockan nio för undersökningen.\n\nERIK: Tack så hemskt mycket för hjälpen, Maria.\n\nMARIA: Ingen orsak alls, Erik. Välkommen hit!\n\nBERÄTTARE: Nu ska vi titta lite närmare på några viktiga fraser från samtalet. Först hörde vi Erik säga:\n\nBERÄTTARE: \"Jag skulle vilja boka om min tid.\"\n\n[paus]\n\nBERÄTTARE: Det är ett mycket artigt sätt att säga vad man vill göra. Sedan hörde vi Maria fråga:\n\nBERÄTTARE: \"Skulle det passa dig på torsdag?\"\n\n[paus]\n\nBERÄTTARE: Här använder hon \"skulle\" för att fråga artigt om en tid passar. Vi hörde också Erik säga:\n\nBERÄTTARE: \"Skulle jag kunna få en annan tid?\"\n\n[paus]\n\nBERÄTTARE: Det här är en mycket vanlig fras när man vill be om något artigt, till exempel i telefon eller i en affär. Och till sist hörde vi:\n\nBERÄTTARE: \"Skulle du kunna upprepa personnumret, är du snäll?\"\n\n[paus]\n\nBERÄTTARE: Den här frasen använder vi när vi ber någon göra något för oss, på ett mycket artigt sätt.\n\nBERÄTTARE: Nu ska vi prata lite om grammatiken. I svenskan använder vi ordet \"skulle\" tillsammans med \"vilja\" eller \"kunna\" för att vara extra artiga. Det fungerar ungefär som \"would like to\" på engelska. Till exempel säger vi inte bara \"jag vill boka en tid\", utan hellre \"jag skulle vilja boka en tid\". Det låter mycket mer artigt och passar bra i telefon, i affärer, eller när vi pratar med någon vi inte känner så väl.\n\nBERÄTTARE: Kom ihåg att efter \"skulle\" använder vi alltid grundformen av verbet, alltså \"vilja\" och inte \"vill\", och \"kunna\" och inte \"kan\". Vi säger till exempel \"jag skulle vilja ha en kaffe\", inte \"jag skulle vill ha en kaffe\". Ett annat exempel är frågan \"skulle du kunna hjälpa mig?\" där vi ber om hjälp på ett mjukt och artigt sätt. Och när vi frågar om tider passar, kan vi säga \"skulle det passa dig på fredag?\" istället för det mer direkta \"passar fredag?\".\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss hur man bokar om en tid hos tandläkaren, hur man ber om en akuttid, och framför allt hur man använder \"skulle vilja\" och \"skulle kunna\" för att vara artig i telefon. Öva gärna på att säga fraserna högt hemma. Vi hörs i morgon!\n",
+  "date": "2026-11-25",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0029_skulle-jag-kunna-boka-om-min-tid.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1VH7K_2mGP4DTNy2dFP8dVijz5FVPesW8",
+  "duration_sec": 335.0
+}

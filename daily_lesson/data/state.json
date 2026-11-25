@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 28,
+  "last_lesson_id": 29,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 27
+    "vardag": 28
   },
   "history": [
     {
@@ -285,6 +285,16 @@
       "title": "Jag måste boka tid på vårdcentralen",
       "audio": "audio/0028_jag-maste-boka-tid-pa-vardcentralen.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1kZgtmhKDwSygLcoTmyt80mG1iL426lq3"
+    },
+    {
+      "lesson_id": 29,
+      "date": "2026-11-25",
+      "source": "daily",
+      "topic_id": 2,
+      "topic": "Att boka tid hos tandläkaren i telefon",
+      "title": "Skulle jag kunna boka om min tid?",
+      "audio": "audio/0029_skulle-jag-kunna-boka-om-min-tid.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1VH7K_2mGP4DTNy2dFP8dVijz5FVPesW8"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
