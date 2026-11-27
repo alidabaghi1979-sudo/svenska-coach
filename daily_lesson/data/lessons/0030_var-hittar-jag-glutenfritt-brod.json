@@ -1,0 +1,124 @@
+{
+  "lesson_id": 30,
+  "title_sv": "Var hittar jag glutenfritt bröd?",
+  "topic": "Handla mat på ICA och fråga efter varor (be om hjälp att hitta specifika varor, t.ex. glutenfritt, kryddor, specialvaror)",
+  "grammar_focus": {
+    "rule_name": "Substantivets bestämda och obestämda form",
+    "explanation_fa": "در زبان سوئدی، اسم‌ها دو حالت دارند: نامعین (obestämd form) و معین (bestämd form). حالت نامعین با «en» یا «ett» قبل از اسم ساخته می‌شود، مثل «en limpa» (یک نان) یا «ett paket» (یک بسته). حالت معین وقتی استفاده می‌شود که چیزی مشخص و معلوم باشد، و در سوئدی این کار با اضافه کردن پسوند به آخر اسم انجام می‌شود، نه با یک کلمه جداگانه مثل «the» در انگلیسی. برای اسم‌های «en»، پسوند «-en» یا «-n» اضافه می‌شود: «limpan» (آن نان). برای اسم‌های «ett»، پسوند «-et» یا «-t» اضافه می‌شود: «paketet» (آن بسته). یک اشتباه رایج فارسی‌زبانان این است که فراموش می‌کنند سوئدی به جای کلمه جداگانه از پسوند استفاده می‌کند، و گاهی سعی می‌کنند یک کلمه مثل «den» را جلوی اسم بگذارند بدون پسوند. باید دقت کرد که آیا اسم از نوع «en» است یا «ett»، چون پسوند معین بستگی به این دارد. همچنین در جمع، پسوندها متفاوت‌اند، مثل «bröden» (آن نان‌ها).",
+    "examples": [
+      {
+        "sv": "Har ni glutenfritt bröd idag?",
+        "fa": "آیا امروز نان بدون گلوتن دارید؟"
+      },
+      {
+        "sv": "Brödet står på hyllan längst bort.",
+        "fa": "آن نان روی قفسه‌ی انتهایی قرار دارد."
+      },
+      {
+        "sv": "Jag hittar inte paketet med kanel.",
+        "fa": "من بسته‌ی دارچین را پیدا نمی‌کنم."
+      },
+      {
+        "sv": "Kryddan ligger bredvid saltet.",
+        "fa": "آن ادویه کنار نمک قرار دارد."
+      },
+      {
+        "sv": "Limporna är slut, tyvärr.",
+        "fa": "متاسفانه نان‌های لیمپا تمام شده‌اند."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "en hylla (hyllor)",
+      "word_class": "substantiv",
+      "translation_fa": "قفسه",
+      "example_sentence_sv": "Brödet står på hyllan längst bort.",
+      "example_sentence_fa": "آن نان روی قفسه‌ی انتهایی قرار دارد."
+    },
+    {
+      "word": "ett paket (paket)",
+      "word_class": "substantiv",
+      "translation_fa": "بسته، پاکت",
+      "example_sentence_sv": "Jag hittar inte paketet med kanel.",
+      "example_sentence_fa": "من بسته‌ی دارچین را پیدا نمی‌کنم."
+    },
+    {
+      "word": "en krydda (kryddor)",
+      "word_class": "substantiv",
+      "translation_fa": "ادویه",
+      "example_sentence_sv": "Kryddan ligger bredvid saltet.",
+      "example_sentence_fa": "آن ادویه کنار نمک قرار دارد."
+    },
+    {
+      "word": "glutenfri (glutenfritt, glutenfria)",
+      "word_class": "adjektiv",
+      "translation_fa": "بدون گلوتن",
+      "example_sentence_sv": "Har ni glutenfritt bröd idag?",
+      "example_sentence_fa": "آیا امروز نان بدون گلوتن دارید؟"
+    },
+    {
+      "word": "hitta (hittar, hittade, hittat)",
+      "word_class": "verb",
+      "translation_fa": "پیدا کردن",
+      "example_sentence_sv": "Jag kan inte hitta kanelen någonstans.",
+      "example_sentence_fa": "من نمی‌توانم دارچین را هیچ‌جا پیدا کنم."
+    },
+    {
+      "word": "slut",
+      "word_class": "adjektiv",
+      "translation_fa": "تمام‌شده",
+      "example_sentence_sv": "Limporna är slut, tyvärr.",
+      "example_sentence_fa": "متاسفانه نان‌های لیمپا تمام شده‌اند."
+    },
+    {
+      "word": "en avdelning (avdelningar)",
+      "word_class": "substantiv",
+      "translation_fa": "بخش (فروشگاه)",
+      "example_sentence_sv": "Kryddorna finns på avdelningen för bakning.",
+      "example_sentence_fa": "ادویه‌ها در بخش شیرینی‌پزی قرار دارند."
+    },
+    {
+      "word": "fråga efter",
+      "word_class": "fras",
+      "translation_fa": "سراغ چیزی را گرفتن، پرسیدن درباره چیزی",
+      "example_sentence_sv": "Jag ska fråga efter glutenfritt mjöl.",
+      "example_sentence_fa": "من می‌خواهم سراغ آرد بدون گلوتن را بگیرم."
+    },
+    {
+      "word": "ett mjöl (mjöl)",
+      "word_class": "substantiv",
+      "translation_fa": "آرد",
+      "example_sentence_sv": "Mjölet står längst ner på hyllan.",
+      "example_sentence_fa": "آن آرد پایین‌ترین قسمت قفسه قرار دارد."
+    },
+    {
+      "word": "en personal (personaler)",
+      "word_class": "substantiv",
+      "translation_fa": "کارمند، پرسنل",
+      "example_sentence_sv": "Personalen hjälpte mig att hitta varan.",
+      "example_sentence_fa": "پرسنل به من کمک کرد تا آن کالا را پیدا کنم."
+    },
+    {
+      "word": "en limpa (limpor)",
+      "word_class": "substantiv",
+      "translation_fa": "یک نوع نان سوئدی (قالبی)",
+      "example_sentence_sv": "Limporna är slut, tyvärr.",
+      "example_sentence_fa": "متاسفانه نان‌های لیمپا تمام شده‌اند."
+    },
+    {
+      "word": "bredvid",
+      "word_class": "fras",
+      "translation_fa": "کنار، در کنار",
+      "example_sentence_sv": "Kryddan ligger bredvid saltet.",
+      "example_sentence_fa": "آن ادویه کنار نمک قرار دارد."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens avsnitt! Idag heter avsnittet \"Var hittar jag glutenfritt bröd?\" och vi är i en ICA-butik. En kund letar efter specialvaror och frågar en anställd om hjälp. Lyssna noga!\n\nERIK: Hej, ursäkta mig. Jag letar efter glutenfritt bröd. Vet du var det ligger?\n\nMARIA: Ja, det ligger på avdelningen för bröd, längst bort i butiken. Brödet står på hyllan till vänster.\n\nERIK: Tack så mycket. Och vet du om ni har glutenfritt mjöl också? Jag hittar inte mjölet någonstans.\n\nMARIA: Ja, mjölet finns på samma avdelning, lite längre ner på hyllan. Vi har flera olika sorter idag.\n\nERIK: Perfekt. Jag letar faktiskt efter en speciell krydda också, kanel. Vanlig kanel, inte den dyra sorten.\n\nMARIA: Kryddan ligger på avdelningen för bakning. Kanelen brukar ligga bredvid saltet och sockret.\n\nERIK: Bra, tack! Förresten, jag såg att ni inte hade limpor idag. Är de slut?\n\nMARIA: Ja, tyvärr. Limporna är slut just nu, men vi får en ny leverans imorgon.\n\nERIK: Okej, ingen fara. Jag tar glutenfritt bröd istället. Var sa du att det stod igen?\n\nMARIA: Brödet står på hyllan längst bort, precis vid kassan på den sidan.\n\nERIK: Tack för hjälpen! Du är verkligen personalen man vill träffa i en butik.\n\nMARIA: Haha, tack! Säg till om du behöver fråga efter något mer.\n\nERIK: Jag tror det räcker för idag. Men en sak till - var ligger paketet med havregryn? Jag hittar det aldrig.\n\nMARIA: Paketet med havregryn står på avdelningen för frukost, bredvid müslin.\n\nERIK: Perfekt, tack ska du ha!\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga fraser från dialogen igen, lite långsammare.\n\nBERÄTTARE: Jag letar efter glutenfritt bröd.\n[paus]\n\nBERÄTTARE: Brödet står på hyllan längst bort.\n[paus]\n\nBERÄTTARE: Jag hittar inte mjölet någonstans.\n[paus]\n\nBERÄTTARE: Kryddan ligger bredvid saltet.\n[paus]\n\nBERÄTTARE: Limporna är slut, tyvärr.\n[paus]\n\nBERÄTTARE: Var ligger paketet med havregryn?\n[paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatik. Dagens grammatik handlar om substantivets bestämda och obestämda form. På svenska finns det två former av substantiv: obestämd form och bestämd form. Obestämd form använder vi när vi pratar om något allmänt, till exempel \"ett bröd\" eller \"en krydda\". Bestämd form använder vi när vi pratar om något specifikt, något som lyssnaren redan vet vilket det är. Då lägger vi till en ändelse på slutet av ordet, istället för att använda ett separat ord som \"the\" på engelska.\n\nBERÄTTARE: Till exempel säger vi \"en hylla\" i obestämd form, men \"hyllan\" i bestämd form. Vi säger \"ett paket\" i obestämd form, men \"paketet\" i bestämd form. Lägg märke till att ord som slutar på \"en\" får bestämd form med \"-en\" eller bara \"-n\", medan ord som slutar på \"ett\" får bestämd form med \"-et\" eller bara \"-t\".\n\nBERÄTTARE: Här är några exempel från vår dialog. \"Brödet står på hyllan\" - här använder vi bestämd form eftersom vi pratar om ett specifikt bröd och en specifik hylla som vi redan vet vilka är. \"Jag letar efter glutenfritt bröd\" - här använder vi obestämd form eftersom vi pratar om bröd i allmänhet, inte ett specifikt bröd.\n\nBERÄTTARE: Ett tredje exempel: \"Kryddan ligger bredvid saltet\" - båda orden är i bestämd form, eftersom vi vet exakt vilken krydda och vilket salt vi pratar om. Det är viktigt att öva på detta, eftersom det är en stor skillnad mellan svenska och persiska i hur vi uttrycker bestämdhet.\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss att fråga efter varor i en butik, och vi har övat på bestämd och obestämd form av substantiv. Kom ihåg: obestämd form för allmänna saker, bestämd form med ändelse för specifika saker. Öva gärna på att säga meningarna högt hemma. Vi hörs i morgon!",
+  "date": "2026-11-27",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0030_var-hittar-jag-glutenfritt-brod.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1KoZPYJWV21DNXntDhcN5ClM-haaeX7aK",
+  "duration_sec": 303.1
+}

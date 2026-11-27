@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 29,
+  "last_lesson_id": 30,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 28
+    "vardag": 29
   },
   "history": [
     {
@@ -295,6 +295,16 @@
       "title": "Skulle jag kunna boka om min tid?",
       "audio": "audio/0029_skulle-jag-kunna-boka-om-min-tid.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1VH7K_2mGP4DTNy2dFP8dVijz5FVPesW8"
+    },
+    {
+      "lesson_id": 30,
+      "date": "2026-11-27",
+      "source": "daily",
+      "topic_id": 3,
+      "topic": "Handla mat på ICA och fråga efter varor",
+      "title": "Var hittar jag glutenfritt bröd?",
+      "audio": "audio/0030_var-hittar-jag-glutenfritt-brod.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1KoZPYJWV21DNXntDhcN5ClM-haaeX7aK"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
