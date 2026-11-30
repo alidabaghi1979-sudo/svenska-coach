@@ -1,0 +1,117 @@
+{
+  "lesson_id": 31,
+  "title_sv": "Diskmaskinen har gått sönder",
+  "topic": "Hyresrätt och felanmälan till hyresvärden - att ringa felanmälan när diskmaskinen i lägenheten har slutat fungera och vatten har läckt ut på golvet",
+  "grammar_focus": {
+    "rule_name": "Presens perfekt (har + supinum)",
+    "explanation_fa": "پرفکت ساده (presens perfekt) زمانی استفاده می‌شود که درباره‌ی اتفاقی صحبت می‌کنیم که در گذشته رخ داده اما نتیجه یا تأثیرش به حال حاضر مربوط است، یا وقتی دقیق نمی‌دانیم یا مهم نیست که دقیقاً چه زمانی اتفاق افتاده. ساختار آن این‌گونه است: فاعل + har + سوپینوم فعل. سوپینوم معمولاً با افزودن -t یا -tt به ریشه‌ی فعل ساخته می‌شود (مثلاً gå می‌شود gått، se می‌شود sett). نکته‌ی مهم برای فارسی‌زبانان: در فارسی ما اغلب از ماضی ساده یا ماضی نقلی به شکل متفاوتی استفاده می‌کنیم و ترتیب کلمات فرق دارد؛ در سوئدی har همیشه بلافاصله بعد از فاعل می‌آید و سوپینوم در پایان جمله قرار می‌گیرد، حتی اگر مفعول یا قید وجود داشته باشد. اشتباه رایج این است که فعل کمکی har را فراموش می‌کنند یا به‌جای سوپینوم از شکل پرتیسیپ یا ماضی ساده (preteritum) استفاده می‌کنند. در منفی، inte بعد از har می‌آید: har inte gjort. در سؤال، har به ابتدای جمله می‌رود: Har du ringt?",
+    "examples": [
+      {
+        "sv": "Diskmaskinen har gått sönder.",
+        "fa": "ماشین ظرفشویی خراب شده است."
+      },
+      {
+        "sv": "Jag har redan ringt felanmälan.",
+        "fa": "من قبلاً به بخش گزارش خرابی زنگ زده‌ام."
+      },
+      {
+        "sv": "Vattnet har läckt ut på golvet.",
+        "fa": "آب روی کف زمین نشت کرده است."
+      },
+      {
+        "sv": "Har ni skickat någon reparatör än?",
+        "fa": "آیا شما تاکنون تعمیرکاری فرستاده‌اید؟"
+      },
+      {
+        "sv": "Hon har inte fått något svar från hyresvärden.",
+        "fa": "او هنوز از صاحب‌خانه پاسخی دریافت نکرده است."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "en felanmälan (felanmälningar)",
+      "word_class": "substantiv",
+      "translation_fa": "گزارش خرابی",
+      "example_sentence_sv": "Jag måste göra en felanmälan till hyresvärden.",
+      "example_sentence_fa": "باید یک گزارش خرابی برای صاحب‌خانه ثبت کنم."
+    },
+    {
+      "word": "en hyresvärd (hyresvärdar)",
+      "word_class": "substantiv",
+      "translation_fa": "صاحب‌خانه (موجر)",
+      "example_sentence_sv": "Hyresvärden har inte svarat ännu.",
+      "example_sentence_fa": "صاحب‌خانه هنوز جواب نداده است."
+    },
+    {
+      "word": "gå sönder (går sönder, gick sönder, gått sönder)",
+      "word_class": "verb",
+      "translation_fa": "خراب شدن",
+      "example_sentence_sv": "Diskmaskinen har gått sönder igen.",
+      "example_sentence_fa": "ماشین ظرفشویی دوباره خراب شده است."
+    },
+    {
+      "word": "läcka (läcker, läckte, läckt)",
+      "word_class": "verb",
+      "translation_fa": "نشت کردن",
+      "example_sentence_sv": "Vattnet har läckt ut under diskbänken.",
+      "example_sentence_fa": "آب زیر سینک نشت کرده است."
+    },
+    {
+      "word": "reparera (reparerar, reparerade, reparerat)",
+      "word_class": "verb",
+      "translation_fa": "تعمیر کردن",
+      "example_sentence_sv": "Har de reparerat kylskåpet än?",
+      "example_sentence_fa": "آیا آن‌ها تا حالا یخچال را تعمیر کرده‌اند؟"
+    },
+    {
+      "word": "en reparatör (reparatörer)",
+      "word_class": "substantiv",
+      "translation_fa": "تعمیرکار",
+      "example_sentence_sv": "En reparatör kommer imorgon bitti.",
+      "example_sentence_fa": "یک تعمیرکار فردا صبح می‌آید."
+    },
+    {
+      "word": "akut",
+      "word_class": "adjektiv",
+      "translation_fa": "اورژانسی، فوری",
+      "example_sentence_sv": "Det här är ett akut fel, vattnet rinner överallt.",
+      "example_sentence_fa": "این یک خرابی فوری است، آب همه‌جا را گرفته."
+    },
+    {
+      "word": "boka (bokar, bokade, bokat)",
+      "word_class": "verb",
+      "translation_fa": "رزرو کردن",
+      "example_sentence_sv": "Jag har bokat en tid för reparation på torsdag.",
+      "example_sentence_fa": "من برای پنج‌شنبه یک وقت برای تعمیر رزرو کرده‌ام."
+    },
+    {
+      "word": "ett golv (golv)",
+      "word_class": "substantiv",
+      "translation_fa": "کف (زمین)",
+      "example_sentence_sv": "Det är vatten på hela golvet i köket.",
+      "example_sentence_fa": "تمام کف آشپزخانه آب است."
+    },
+    {
+      "word": "stänga av (stänger av, stängde av, stängt av)",
+      "word_class": "verb",
+      "translation_fa": "خاموش کردن / قطع کردن",
+      "example_sentence_sv": "Har du stängt av vattnet till diskmaskinen?",
+      "example_sentence_fa": "آیا شیر آب ماشین ظرفشویی را بسته‌ای؟"
+    },
+    {
+      "word": "en kvittens (kvittenser)",
+      "word_class": "substantiv",
+      "translation_fa": "رسید",
+      "example_sentence_sv": "Du får en kvittens på felanmälan i mejlen.",
+      "example_sentence_fa": "یک رسید برای گزارش خرابی در ایمیل دریافت می‌کنی."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkommen till dagens svensklektion! Titeln på dagens avsnitt är \"Diskmaskinen har gått sönder\". Idag ska vi lyssna på ett samtal mellan en granne och en kvinna som jobbar på hyresvärdens felanmälan. Situationen är enkel men viktig: något har gått sönder hemma, och vi måste ringa och berätta vad som har hänt.\n\n[paus]\n\nMARTIN: Hej, jag heter Martin Andersson och bor på Storgatan nummer tolv. Jag ringer för att göra en felanmälan.\n\nLINA: Hej Martin! Vad har hänt?\n\nMARTIN: Diskmaskinen har gått sönder. Den har stått och läckt vatten i hela köket sedan i morse.\n\nLINA: Åh nej, det låter akut. Har du stängt av vattnet?\n\nMARTIN: Ja, jag har redan stängt av vattnet till diskmaskinen. Men golvet är fortfarande blött.\n\nLINA: Bra att du har tänkt på det. Har du torkat upp vattnet lite?\n\nMARTIN: Ja, jag har torkat golvet med handdukar, men det kommer mer vatten hela tiden.\n\nLINA: Okej, jag förstår. Har du haft problem med diskmaskinen tidigare?\n\nMARTIN: Nej, det här är första gången. Den har fungerat bra i tre år.\n\nLINA: Jag ser i systemet att ingen reparatör har varit hos er förut. Jag bokar en akut tid åt dig redan idag.\n\nMARTIN: Tack, det vore jättebra. Hur snabbt kan någon komma?\n\nLINA: Eftersom det är akut med vattenläckage skickar vi en reparatör inom några timmar. Har du fått något meddelande från oss tidigare idag?\n\nMARTIN: Nej, jag har inte fått något meddelande alls.\n\nLINA: Okej, då skickar jag en bekräftelse nu. Du kommer att få en kvittens på felanmälan i mejlen.\n\nMARTIN: Perfekt. Och vad händer om reparatören inte kan laga diskmaskinen idag?\n\nLINA: Om han inte har kunnat fixa den på plats, får du en ny tid inom två dagar. Men oftast har våra reparatörer löst sånt här problem direkt.\n\nMARTIN: Det låter bra. Jag har redan flyttat allt från golvet, så det ska vara enkelt för reparatören att komma åt diskmaskinen.\n\nLINA: Perfekt, Martin. Du har gjort precis rätt. Har du några fler frågor?\n\nMARTIN: Nej, jag tror det var allt. Tack för hjälpen!\n\nLINA: Varsågod! Vi hörs om reparatören behöver mer information.\n\n[paus]\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga fraser från samtalet. Först:\n\nBERÄTTARE: \"Diskmaskinen har gått sönder.\"\n\n[paus]\n\nBERÄTTARE: Sedan säger Martin:\n\nBERÄTTARE: \"Jag har redan stängt av vattnet.\"\n\n[paus]\n\nBERÄTTARE: Lina frågar:\n\nBERÄTTARE: \"Har du torkat upp vattnet lite?\"\n\n[paus]\n\nBERÄTTARE: Och Martin svarar:\n\nBERÄTTARE: \"Jag har inte fått något meddelande alls.\"\n\n[paus]\n\nBERÄTTARE: Till sist säger Lina:\n\nBERÄTTARE: \"Du kommer att få en kvittens på felanmälan i mejlen.\"\n\n[paus]\n\nBERÄTTARE: Bra jobbat! Nu ska vi prata lite om grammatiken i dagens lektion: presens perfekt, alltså \"har plus supinum\". Vi använder den här formen när något har hänt i det förflutna, men resultatet är viktigt nu, i nuet. Till exempel: \"Diskmaskinen har gått sönder\" betyder att den gick sönder tidigare, men problemet finns kvar nu. Ett annat exempel är \"Jag har stängt av vattnet\" - jag gjorde det tidigare, men vattnet är fortfarande avstängt nu.\n\nBERÄTTARE: Strukturen är alltid subjekt plus har plus supinum. Supinumformen slutar oftast på -t eller -tt, till exempel gå blir gått, se blir sett, och göra blir gjort. I negation sätter vi inte direkt efter har, som i \"Jag har inte fått något meddelande.\" I frågor flyttar vi har till första platsen, som i \"Har du torkat golvet?\"\n\nBERÄTTARE: Kom ihåg: har kommer alltid direkt efter subjektet, och supinumet kommer sist i meningen, även om det finns andra ord emellan, som till exempel \"redan\" eller \"inte\".\n\n[paus]\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss hur man gör en felanmälan när något i lägenheten går sönder, och vi har övat på presens perfekt med har och supinum. Kom ihåg orden felanmälan, hyresvärd, läcka och reparatör - de är användbara i vardagen om du bor i en hyresrätt. Tack för idag, och vi hörs i morgon!\n",
+  "date": "2026-11-30",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0031_diskmaskinen-har-gatt-sonder.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1dZnJL9HPlRSHth9oSrlG3vN0OF5BLzJt",
+  "duration_sec": 312.7
+}

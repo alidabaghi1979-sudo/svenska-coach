@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 30,
+  "last_lesson_id": 31,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 29
+    "vardag": 30
   },
   "history": [
     {
@@ -305,6 +305,16 @@
       "title": "Var hittar jag glutenfritt bröd?",
       "audio": "audio/0030_var-hittar-jag-glutenfritt-brod.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1KoZPYJWV21DNXntDhcN5ClM-haaeX7aK"
+    },
+    {
+      "lesson_id": 31,
+      "date": "2026-11-30",
+      "source": "daily",
+      "topic_id": 4,
+      "topic": "Hyresrätt och felanmälan till hyresvärden",
+      "title": "Diskmaskinen har gått sönder",
+      "audio": "audio/0031_diskmaskinen-har-gatt-sonder.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1dZnJL9HPlRSHth9oSrlG3vN0OF5BLzJt"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
