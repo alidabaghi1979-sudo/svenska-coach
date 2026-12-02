@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 31,
+  "last_lesson_id": 32,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 30
+    "vardag": 31
   },
   "history": [
     {
@@ -315,6 +315,16 @@
       "title": "Diskmaskinen har gått sönder",
       "audio": "audio/0031_diskmaskinen-har-gatt-sonder.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1dZnJL9HPlRSHth9oSrlG3vN0OF5BLzJt"
+    },
+    {
+      "lesson_id": 32,
+      "date": "2026-12-02",
+      "source": "daily",
+      "topic_id": 5,
+      "topic": "Fika och kallprat med grannen",
+      "title": "Fika och kallprat med grannen",
+      "audio": "audio/0032_fika-och-kallprat-med-grannen.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1JpI7ietMUuhXqbSC4xLFLR02MhWPj4ji"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
