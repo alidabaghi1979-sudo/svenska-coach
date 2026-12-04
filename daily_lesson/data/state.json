@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 32,
+  "last_lesson_id": 33,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 31
+    "vardag": 32
   },
   "history": [
     {
@@ -325,6 +325,16 @@
       "title": "Fika och kallprat med grannen",
       "audio": "audio/0032_fika-och-kallprat-med-grannen.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1JpI7ietMUuhXqbSC4xLFLR02MhWPj4ji"
+    },
+    {
+      "lesson_id": 33,
+      "date": "2026-12-04",
+      "source": "daily",
+      "topic_id": 6,
+      "topic": "Ta bussen och pendeltåget – SL och Västtrafik",
+      "title": "På väg till jobbet med SL",
+      "audio": "audio/0033_pa-vag-till-jobbet-med-sl.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1th6zMjgFCl5Nu0PS4_2F39gcNeHenw9L"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"

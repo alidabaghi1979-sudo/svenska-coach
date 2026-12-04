@@ -1,0 +1,124 @@
+{
+  "lesson_id": 33,
+  "title_sv": "På väg till jobbet med SL",
+  "topic": "Ta bussen och pendeltåget – SL och Västtrafik",
+  "grammar_focus": {
+    "rule_name": "Prepositioner för tid och plats: i, på, till, från",
+    "explanation_fa": "در سوئدی، حروف اضافه i، på، till و från برای نشان دادن زمان و مکان استفاده می‌شوند و اغلب قابل پیش‌بینی نیستند، پس باید حفظ شوند. på معمولاً برای وسایل نقلیه به کار می‌رود، مثل på tåget (روی قطار) یا på bussen. till نشان‌دهنده جهت یا مقصد است، مثل till Stockholm (به استکهلم). från نقطه شروع یا مبدا را نشان می‌دهد، مثل från hemmet (از خانه). i برای زمان‌هایی مثل فصل‌ها، ماه‌ها و برخی روزها به کار می‌رود، مثل i sommar (تابستان امسال) یا i morgon (فردا). یک اشتباه رایج فارسی‌زبانان این است که همیشه از 'در' فارسی برای ترجمه i استفاده می‌کنند، در حالی که برای بخشی از روز باید på به کار رود، مثل på morgonen (صبح‌ها) نه i morgonen. بهترین راه یادگیری این حروف اضافه، حفظ کردن آن‌ها همراه با عبارات کامل است، نه تک‌تک کلمات.",
+    "examples": [
+      {
+        "sv": "Jag åker på pendeltåget till Stockholm.",
+        "fa": "من با قطار حومه‌ای به استکهلم می‌روم."
+      },
+      {
+        "sv": "Tåget går från spår tre.",
+        "fa": "قطار از سکوی شماره سه حرکت می‌کند."
+      },
+      {
+        "sv": "I sommar ska jag resa till Göteborg.",
+        "fa": "تابستان امسال قرار است به گوتنبرگ سفر کنم."
+      },
+      {
+        "sv": "Jag checkar in vid spärren på morgonen.",
+        "fa": "صبح‌ها از گیت ورودی چک-این می‌کنم."
+      },
+      {
+        "sv": "Jag går från stationen till kontoret.",
+        "fa": "من از ایستگاه تا دفتر پیاده می‌روم."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "ett pendeltåg (pendeltåg)",
+      "word_class": "substantiv",
+      "translation_fa": "قطار حومه‌ای (قطار پاندولی)",
+      "example_sentence_sv": "Jag brukar ta pendeltåget klockan sju och tio.",
+      "example_sentence_fa": "من معمولاً ساعت هفت و ده دقیقه قطار حومه‌ای را سوار می‌شوم."
+    },
+    {
+      "word": "ett spår (spår)",
+      "word_class": "substantiv",
+      "translation_fa": "سکوی قطار / خط ریل",
+      "example_sentence_sv": "Det står på tavlan att det går från spår tre.",
+      "example_sentence_fa": "روی تابلو نوشته که از سکوی شماره سه حرکت می‌کند."
+    },
+    {
+      "word": "en spärr (spärrar)",
+      "word_class": "substantiv",
+      "translation_fa": "گیت ورودی/بازرسی بلیط",
+      "example_sentence_sv": "Jag checkar in med kortet vid spärren.",
+      "example_sentence_fa": "من با کارتم از گیت ورودی چک-این می‌کنم."
+    },
+    {
+      "word": "en reskassa (reskassor)",
+      "word_class": "substantiv",
+      "translation_fa": "اعتبار سفر (موجودی روی کارت حمل‌ونقل)",
+      "example_sentence_sv": "Jag har bara en reskassa, så jag måste fylla på pengar ibland.",
+      "example_sentence_fa": "من فقط اعتبار سفر دارم، پس باید گاهی پول شارژ کنم."
+    },
+    {
+      "word": "ett månadskort (månadskort)",
+      "word_class": "substantiv",
+      "translation_fa": "کارت بلیط ماهانه",
+      "example_sentence_sv": "Jag har ett månadskort, så jag behöver bara checka in.",
+      "example_sentence_fa": "من کارت ماهانه دارم، پس فقط باید چک-این کنم."
+    },
+    {
+      "word": "checka in (checkar in, checkade in, checkat in)",
+      "word_class": "verb",
+      "translation_fa": "چک-این کردن (ثبت ورود با کارت)",
+      "example_sentence_sv": "Jag behöver bara checka in med kortet vid spärren.",
+      "example_sentence_fa": "من فقط باید با کارتم از گیت ورودی چک-این کنم."
+    },
+    {
+      "word": "fylla på (fyller på, fyllde på, fyllt på)",
+      "word_class": "verb",
+      "translation_fa": "شارژ کردن (پول روی کارت)",
+      "example_sentence_sv": "I helgen glömde jag att fylla på reskassan.",
+      "example_sentence_fa": "آخر هفته فراموش کردم اعتبار سفرم را شارژ کنم."
+    },
+    {
+      "word": "kliva på (kliver på, klev på, klivit på)",
+      "word_class": "verb",
+      "translation_fa": "سوار شدن (قطار/اتوبوس)",
+      "example_sentence_sv": "Vi kliver på tåget och sätter oss vid fönstret.",
+      "example_sentence_fa": "ما سوار قطار می‌شویم و کنار پنجره می‌نشینیم."
+    },
+    {
+      "word": "gå av (går av, gick av, gått av)",
+      "word_class": "verb",
+      "translation_fa": "پیاده شدن (از قطار/اتوبوس)",
+      "example_sentence_sv": "Vilken station ska du gå av på?",
+      "example_sentence_fa": "در کدام ایستگاه می‌خواهی پیاده شوی؟"
+    },
+    {
+      "word": "försenad (försenat, försenade)",
+      "word_class": "adjektiv",
+      "translation_fa": "تأخیر دار / دیرکرده",
+      "example_sentence_sv": "Idag är tåget fem minuter försenat.",
+      "example_sentence_fa": "امروز قطار پنج دقیقه تأخیر دارد."
+    },
+    {
+      "word": "en rulltrappa (rulltrappor)",
+      "word_class": "substantiv",
+      "translation_fa": "پله برقی",
+      "example_sentence_sv": "Jag tar rulltrappan upp till tunnelbanan.",
+      "example_sentence_fa": "من از پله برقی بالا تا مترو می‌روم."
+    },
+    {
+      "word": "till fots",
+      "word_class": "fras",
+      "translation_fa": "پیاده (با پای پیاده)",
+      "example_sentence_sv": "Jag går från stationen till kontoret till fots.",
+      "example_sentence_fa": "من از ایستگاه تا دفتر پیاده می‌روم."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens avsnitt! Idag heter lektionen \"På väg till jobbet med SL\". Vi ska höra om Erik och Lina, som båda ska ta pendeltåget från en förort in till Stockholm city. Det är morgon, det är kallt, och tåget är nästan försenat. Lyssna noga!\n\nERIK: Hej! Står du också och väntar på pendeltåget till Stockholm?\n\nLINA: Ja, jag brukar ta tåget klockan sju och tio, men idag är det visst fem minuter försenat.\n\nERIK: Typiskt. Jag ska till ett möte på jobbet klockan åtta, så jag måste vara där i tid.\n\nLINA: Var jobbar du då?\n\nERIK: Jag jobbar på ett kontor på Kungsholmen. Jag brukar gå från stationen till kontoret, det tar bara tio minuter till fots.\n\nLINA: Åh, vad bra. Jag ska byta till tunnelbanan vid T-Centralen och sedan åka vidare till Söder.\n\nERIK: Reser du så här varje dag?\n\nLINA: Ja, varje morgon och varje eftermiddag. Jag bor i en förort, så jag måste alltid åka från hemmet till stationen, sedan på pendeltåget till stan, och till sist på bussen till jobbet.\n\nERIK: Det låter som en lång resa.\n\nLINA: Det tar ungefär en timme, men på tåget kan jag läsa eller lyssna på musik, så det är okej.\n\nERIK: Jag ser att tåget kommer nu. Det står på tavlan att det går från spår tre.\n\nLINA: Ja, precis, vi måste gå dit snabbt!\n\n[paus]\n\nERIK: Vi kliver på tåget och sätter oss där borta, vid fönstret.\n\nLINA: Bra idé. Har du en biljett, eller har du en reskassa på ditt SL-kort?\n\nERIK: Jag har ett månadskort, så jag behöver bara checka in med kortet vid spärren.\n\nLINA: Jag har bara en reskassa, så jag måste fylla på pengar ibland. I helgen glömde jag att fylla på, och då blev det problem vid spärren.\n\nERIK: Åh nej, vad gjorde du?\n\nLINA: Jag fick köpa en enkel biljett i appen i stället. Det var dyrare, men det gick bra.\n\nERIK: Jaha, nästa gång kanske du ska ladda ner appen Västtrafik också, om du reser till Göteborg ibland?\n\nLINA: Ja, faktiskt, i sommar ska jag resa till Göteborg på semester. Då måste jag ladda ner den appen innan jag åker dit.\n\nERIK: Bra plan. Förresten, vilken station ska du gå av på?\n\nLINA: Jag går av vid T-Centralen, och sedan tar jag rulltrappan upp till tunnelbanan. Och du då, var går du av?\n\nERIK: Jag går av vid nästa station, Stockholm City. Sedan går jag till fots till kontoret.\n\nLINA: Då önskar jag dig en bra dag på jobbet!\n\nERIK: Tack detsamma! Hoppas mötet inte blir försenat som tåget.\n\n[paus]\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga fraser från samtalet igen, långsamt. Först: \"på pendeltåget till Stockholm\".\n[paus]\nSedan: \"jag måste vara där i tid\".\n[paus]\nVidare: \"det går från spår tre\".\n[paus]\nOch: \"jag checkar in vid spärren\".\n[paus]\nTill sist: \"i sommar ska jag resa till Göteborg\".\n[paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatik. Idag handlar det om prepositioner för tid och plats: i, på, till och från. Vi använder \"på\" när vi talar om transportmedel, till exempel \"på tåget\" eller \"på bussen\". Vi använder \"till\" för att visa riktning, mot en plats, till exempel \"till Stockholm\" eller \"till jobbet\". Vi använder \"från\" när något har sin startpunkt, till exempel \"från hemmet\" eller \"från spår tre\". Och vi använder \"i\" för tider som dagar, månader och årstider, till exempel \"i sommar\" eller \"i morgon\". Lyssna på exemplen igen: \"Jag åker på pendeltåget från hemmet till stationen.\" Eller: \"I sommar ska jag resa till Göteborg.\" Ett vanligt misstag är att blanda ihop \"i\" och \"på\" med tider, så kom ihåg: vi säger \"på morgonen\" men \"i sommar\".\n\nBERÄTTARE: Bra jobbat idag! Vi har hört om Erik och Lina som pendlar med tåg, tunnelbana och buss, och vi har övat på prepositionerna i, på, till och från. Öva gärna på fraserna igen innan du somnar i kväll. Vi hörs i morgon!",
+  "date": "2026-12-04",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0033_pa-vag-till-jobbet-med-sl.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1th6zMjgFCl5Nu0PS4_2F39gcNeHenw9L",
+  "duration_sec": 311.3
+}
