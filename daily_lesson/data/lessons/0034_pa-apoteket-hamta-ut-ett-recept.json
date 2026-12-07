@@ -1,0 +1,117 @@
+{
+  "lesson_id": 34,
+  "title_sv": "På apoteket: hämta ut ett recept",
+  "topic": "På apoteket – receptfritt och recept",
+  "grammar_focus": {
+    "rule_name": "Imperativ och artiga uppmaningar",
+    "explanation_fa": "در سوئدی برای دستور دادن یا درخواست کردن از حالت امری (imperativ) استفاده می‌شود. برای اکثر فعل‌ها، امری همان ریشهٔ فعل بدون پایانه است، یعنی شکلی شبیه به infinitiv منهای -a. مثلاً از 'ta' می‌شود 'ta!'، از 'visa' می‌شود 'visa!'، از 'skriva' می‌شود 'skriv!'. برای فعل‌هایی که ریشه‌شان به دو صامت ختم می‌شود مثل 'hämta'، امری می‌شود 'hämta!' (بدون تغییر چون ریشه با a تمام نمی‌شود اینجا کامل می‌ماند). نکتهٔ مهم: در سوئدی محاوره‌ای، برای مؤدبانه بودن معمولاً کلمهٔ 'du' یا 'ni' اضافه نمی‌شود بلکه از کلماتی مثل 'kan du...', 'skulle du kunna...', یا اضافه کردن 'gärna' و 'tack' استفاده می‌شود تا لحن نرم‌تر شود. اشتباه رایج فارسی‌زبانان این است که جملهٔ امری را خیلی مستقیم و دستوری می‌گویند، در حالی که سوئدی‌ها ترجیح می‌دهند با 'kan du' یا 'skulle du kunna' شروع کنند تا مؤدبانه‌تر به نظر برسد. مثال: به‌جای 'Visa legitimation!' بهتر است بگوییم 'Kan du visa din legitimation, tack?'",
+    "examples": [
+      {
+        "sv": "Kan du visa din legitimation, tack?",
+        "fa": "می‌تونی کارت شناساییت رو نشون بدی، لطفاً؟"
+      },
+      {
+        "sv": "Skriv under här, tack.",
+        "fa": "اینجا امضا کن، لطفاً."
+      },
+      {
+        "sv": "Vänta ett ögonblick, så kollar jag i systemet.",
+        "fa": "یک لحظه صبر کن، تا من توی سیستم چک کنم."
+      },
+      {
+        "sv": "Ta två tabletter på morgonen och två på kvällen.",
+        "fa": "دو قرص صبح و دو قرص شب بخور."
+      },
+      {
+        "sv": "Skulle du kunna upprepa namnet?",
+        "fa": "می‌تونی اسم رو تکرار کنی؟"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "en remiss (remisser)",
+      "word_class": "substantiv",
+      "translation_fa": "درخواست ارجاع پزشکی (ریمیس)",
+      "example_sentence_sv": "Jag har fått en remiss från doktorn.",
+      "example_sentence_fa": "من از دکتر یک ریمیس گرفته‌ام."
+    },
+    {
+      "word": "ett recept (recept)",
+      "word_class": "substantiv",
+      "translation_fa": "نسخه پزشکی",
+      "example_sentence_sv": "Jag ska hämta ut ett recept.",
+      "example_sentence_fa": "من می‌خواهم یک نسخه را تحویل بگیرم."
+    },
+    {
+      "word": "hämta ut (hämtar ut, hämtade ut, hämtat ut)",
+      "word_class": "verb",
+      "translation_fa": "تحویل گرفتن (دارو)",
+      "example_sentence_sv": "Kan jag hämta ut mitt recept här?",
+      "example_sentence_fa": "می‌توانم نسخه‌ام را اینجا تحویل بگیرم؟"
+    },
+    {
+      "word": "en legitimation (legitimationer)",
+      "word_class": "substantiv",
+      "translation_fa": "کارت شناسایی",
+      "example_sentence_sv": "Kan du visa din legitimation, tack?",
+      "example_sentence_fa": "می‌توانی کارت شناسایی‌ات را نشان بدهی، لطفاً؟"
+    },
+    {
+      "word": "en biverkning (biverkningar)",
+      "word_class": "substantiv",
+      "translation_fa": "عارضه جانبی",
+      "example_sentence_sv": "Har den här medicinen några biverkningar?",
+      "example_sentence_fa": "این دارو عارضه جانبی دارد؟"
+    },
+    {
+      "word": "en tablett (tabletter)",
+      "word_class": "substantiv",
+      "translation_fa": "قرص",
+      "example_sentence_sv": "Ta två tabletter på morgonen.",
+      "example_sentence_fa": "دو قرص صبح بخور."
+    },
+    {
+      "word": "receptfri (receptfritt, receptfria)",
+      "word_class": "adjektiv",
+      "translation_fa": "بدون نیاز به نسخه (داروی آزاد)",
+      "example_sentence_sv": "Finns det något receptfritt mot huvudvärk?",
+      "example_sentence_fa": "چیزی بدون نسخه برای سردرد وجود دارد؟"
+    },
+    {
+      "word": "doseringen",
+      "word_class": "substantiv",
+      "translation_fa": "میزان مصرف، دوز",
+      "example_sentence_sv": "Följ doseringen noga.",
+      "example_sentence_fa": "دوز مصرف را دقیق رعایت کن."
+    },
+    {
+      "word": "skriva under (skriver under, skrev under, skrivit under)",
+      "word_class": "verb",
+      "translation_fa": "امضا کردن",
+      "example_sentence_sv": "Skriv under här, tack.",
+      "example_sentence_fa": "اینجا امضا کن، لطفاً."
+    },
+    {
+      "word": "en högkostnadsskydd (högkostnadsskydd)",
+      "word_class": "substantiv",
+      "translation_fa": "سقف هزینه درمانی (معافیت هزینه بالا)",
+      "example_sentence_sv": "Har du högkostnadsskydd sedan tidigare?",
+      "example_sentence_fa": "آیا قبلاً سقف هزینه درمانی داشته‌ای؟"
+    },
+    {
+      "word": "upprepa (upprepar, upprepade, upprepat)",
+      "word_class": "verb",
+      "translation_fa": "تکرار کردن",
+      "example_sentence_sv": "Skulle du kunna upprepa namnet?",
+      "example_sentence_fa": "می‌توانی اسم را تکرار کنی؟"
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens lektion! Idag heter avsnittet \"På apoteket: hämta ut ett recept\". Vi ska höra Karim som kommer till apoteket för att hämta ut medicin som läkaren har skrivit ut till honom. Lyssna noga på hur personalen ber honom göra olika saker.\n\nKARIM: Hej! Jag ska hämta ut ett recept.\nLINDA: Hej! Visst, vad heter du?\nKARIM: Jag heter Karim Hosseini.\nLINDA: Okej, kan du visa din legitimation, tack?\nKARIM: Ja, självklart. Varsågod.\nLINDA: Tack. Vänta ett ögonblick, så kollar jag i systemet.\n[paus]\nLINDA: Ja, nu ser jag det. Du har fått en remiss från doktorn, och nu finns det ett recept registrerat också.\nKARIM: Toppen. Vad är det för medicin egentligen?\nLINDA: Det är tabletter mot blodtryck. Du ska ta en tablett på morgonen och en på kvällen.\nKARIM: Okej. Finns det några biverkningar jag ska tänka på?\nLINDA: Ibland kan man bli lite trött i början, men det brukar gå över. Läs gärna bipacksedeln hemma.\nKARIM: Ska göra. Och hur mycket kostar det?\nLINDA: Har du högkostnadsskydd sedan tidigare?\nKARIM: Nej, det har jag inte.\nLINDA: Då börjar vi registrera det nu. Det blir billigare nästa gång du handlar medicin.\nKARIM: Åh, vad bra, tack!\nLINDA: Skriv under här, tack, så är allt klart.\n[paus]\nKARIM: Så här?\nLINDA: Perfekt, precis så. Följ doseringen noga, en på morgonen och en på kvällen, varje dag.\nKARIM: Jag ska komma ihåg det. Förresten, jag har också lite huvudvärk ibland. Finns det något receptfritt jag kan köpa samtidigt?\nLINDA: Javisst, vi har både tabletter och brustabletter mot huvudvärk. Vill du ha något speciellt?\nKARIM: Nej, vad som helst som fungerar bra.\nLINDA: Då rekommenderar jag de här. Ta en till två tabletter vid behov, men max tre gånger om dagen.\nKARIM: Perfekt, jag tar dem också.\nLINDA: Bra. Skulle du kunna upprepa namnet en gång till, bara för att jag ska vara säker på stavningen?\nKARIM: Visst, Karim, K-A-R-I-M, Hosseini, H-O-S-S-E-I-N-I.\nLINDA: Tack så mycket. Då är allt klart. Här har du din medicin och ditt kvitto.\nKARIM: Tack för hjälpen!\nLINDA: Varsågod, och tveka inte att höra av dig om du undrar något. Ha en bra dag!\nKARIM: Detsamma, hej då!\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga uttryck från samtalet. Först: \"Kan du visa din legitimation, tack?\"\n[paus]\nSedan: \"Vänta ett ögonblick, så kollar jag i systemet.\"\n[paus]\nVidare: \"Ta en tablett på morgonen och en på kvällen.\"\n[paus]\nOckså: \"Skriv under här, tack.\"\n[paus]\nOch till sist: \"Skulle du kunna upprepa namnet en gång till?\"\n[paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatiken i dagens avsnitt: imperativ, alltså uppmaningsform, och hur man gör den artig på svenska. När vi vill be någon göra något använder vi ofta imperativ. För de flesta verb bildar man imperativ genom att ta bort -a från infinitiv. Till exempel: \"visa\" blir \"visa!\", \"vänta\" blir \"vänta!\", och \"skriva\" blir \"skriv!\". Men i vardagligt tal säger svenskar sällan bara en kort uppmaning, eftersom det kan låta för direkt och oartigt. Istället använder man fraser som \"kan du...\", \"skulle du kunna...\" eller lägger till ordet \"tack\" i slutet. Till exempel: \"Kan du visa din legitimation, tack?\" istället för bara \"Visa din legitimation!\". Ett annat exempel är \"Skriv under här, tack\" som låter vänligt tack vare ordet \"tack\" på slutet. Och \"Skulle du kunna upprepa namnet?\" är ett mycket artigt sätt att be om samma sak igen. Kom ihåg: imperativformen i sig är inte oartig, men hur vi använder den i meningen avgör tonen.\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss hur man hämtar ut recept, pratar om biverkningar och dosering, och hur man använder artiga uppmaningar på svenska. Öva gärna på fraserna vi hörde idag, och försök använda dem nästa gång du besöker apoteket. Tack för att ni lyssnade. Vi hörs i morgon!",
+  "date": "2026-12-07",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0034_pa-apoteket-hamta-ut-ett-recept.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=10yMZCmMZzLX17F6krDYa813M1VrS7h3B",
+  "duration_sec": 335.3
+}
