@@ -1,0 +1,117 @@
+{
+  "lesson_id": 35,
+  "title_sv": "Hur går det för Arman i skolan?",
+  "topic": "Föräldramöte och utvecklingssamtal i skolan",
+  "grammar_focus": {
+    "rule_name": "Bisatser med att och om",
+    "explanation_fa": "در زبان سوئدی، وقتی می‌خواهیم چیزی را گزارش کنیم یا نظر بدهیم، از کلمه att (که) استفاده می‌کنیم، مثل جمله: Jag tror att han trivs (فکر می‌کنم که او راضی است). اما وقتی سوالی غیرمستقیم می‌پرسیم یا نسبت به چیزی نامطمئن هستیم، از om (آیا) استفاده می‌کنیم، مثل: Jag undrar om han har svårt med matte (نمی‌دانم که آیا او در ریاضی مشکل دارد). نکته مهم در مورد ترتیب کلمات این است که در جمله پیرو (bisats)، کلمه inte (نه) قبل از فعل اصلی می‌آید، نه بعد از آن مثل جمله اصلی. برای مثال درست است: Jag tycker att han inte pratar så mycket و اشتباه است: Jag tycker att han pratar inte så mycket. این یک اشتباه رایج برای فارسی‌زبانان است، چون در فارسی ساختار جمله متفاوت است و ترتیب کلمات را به این شکل دقیق رعایت نمی‌کنیم. تمرین این ساختار با جملات واقعی کمک می‌کند تا به طور طبیعی یاد بگیرید.",
+    "examples": [
+      {
+        "sv": "Jag undrar om allt är okej.",
+        "fa": "نمی‌دانم که آیا همه چیز خوب است."
+      },
+      {
+        "sv": "Jag tror att han klarar matten bra.",
+        "fa": "فکر می‌کنم که او ریاضی را خوب انجام می‌دهد."
+      },
+      {
+        "sv": "Det är viktigt att han känner att han kan.",
+        "fa": "مهم است که او احساس کند می‌تواند."
+      },
+      {
+        "sv": "Jag tycker att han inte pratar så mycket.",
+        "fa": "به نظرم او خیلی زیاد صحبت نمی‌کند."
+      },
+      {
+        "sv": "Vi undrar om läraren kommer imorgon.",
+        "fa": "نمی‌دانیم که آیا معلم فردا می‌آید."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "ett utvecklingssamtal (utvecklingssamtal)",
+      "word_class": "substantiv",
+      "translation_fa": "جلسه گفتگوی پیشرفت تحصیلی",
+      "example_sentence_sv": "Vi ska lyssna på ett utvecklingssamtal mellan en lärare och en pappa.",
+      "example_sentence_fa": "ما به یک جلسه گفتگوی پیشرفت تحصیلی بین یک معلم و یک پدر گوش می‌دهیم."
+    },
+    {
+      "word": "en mentor (mentorer)",
+      "word_class": "substantiv",
+      "translation_fa": "معلم راهنما",
+      "example_sentence_sv": "Jag heter Lina och är Armans mentor.",
+      "example_sentence_fa": "اسم من لیناست و معلم راهنمای آرمان هستم."
+    },
+    {
+      "word": "trivas (trivs, trivdes, trivts)",
+      "word_class": "verb",
+      "translation_fa": "احساس راحتی و رضایت کردن",
+      "example_sentence_sv": "Arman säger själv att han trivs i klassen.",
+      "example_sentence_fa": "آرمان خودش می‌گوید که در کلاس احساس راحتی می‌کند."
+    },
+    {
+      "word": "orolig (orolig, oroligt, oroliga)",
+      "word_class": "adjektiv",
+      "translation_fa": "نگران",
+      "example_sentence_sv": "Jag har varit lite orolig.",
+      "example_sentence_fa": "من کمی نگران بوده‌ام."
+    },
+    {
+      "word": "ett bråk (bråk)",
+      "word_class": "substantiv",
+      "translation_fa": "کسر (ریاضی)",
+      "example_sentence_sv": "Han tycker att det är lite svårt med bråk just nu.",
+      "example_sentence_fa": "او فکر می‌کند که کسرها در حال حاضر کمی سخت هستند."
+    },
+    {
+      "word": "frustrerad (frustrerad, frustrerat, frustrerade)",
+      "word_class": "adjektiv",
+      "translation_fa": "ناامید و کلافه",
+      "example_sentence_sv": "Vi märker att han blir frustrerad när han inte förstår direkt.",
+      "example_sentence_fa": "ما متوجه می‌شویم که او وقتی سریع متوجه نمی‌شود، کلافه می‌شود."
+    },
+    {
+      "word": "omtyckt (omtyckt, omtyckt, omtyckta)",
+      "word_class": "adjektiv",
+      "translation_fa": "محبوب، دوست‌داشتنی",
+      "example_sentence_sv": "Jag har sett att han är omtyckt i klassen.",
+      "example_sentence_fa": "من دیده‌ام که او در کلاس محبوب است."
+    },
+    {
+      "word": "blyg (blyg, blygt, blyga)",
+      "word_class": "adjektiv",
+      "translation_fa": "خجالتی",
+      "example_sentence_sv": "Han är lite blyg hemma också.",
+      "example_sentence_fa": "او در خانه هم کمی خجالتی است."
+    },
+    {
+      "word": "modig (modig, modigt, modiga)",
+      "word_class": "adjektiv",
+      "translation_fa": "شجاع",
+      "example_sentence_sv": "Jag tror att han blir modigare för varje vecka som går.",
+      "example_sentence_fa": "فکر می‌کنم او هر هفته که می‌گذرد شجاع‌تر می‌شود."
+    },
+    {
+      "word": "stavning (stavningar)",
+      "word_class": "substantiv",
+      "translation_fa": "املا، هجی کردن",
+      "example_sentence_sv": "Jag ser att läsningen har hjälpt honom med stavningen.",
+      "example_sentence_fa": "می‌بینم که خواندن به او در املا کمک کرده است."
+    },
+    {
+      "word": "föreslå (föreslår, föreslog, föreslagit)",
+      "word_class": "verb",
+      "translation_fa": "پیشنهاد دادن",
+      "example_sentence_sv": "Jag föreslår att ni övar lite hemma.",
+      "example_sentence_fa": "پیشنهاد می‌کنم کمی در خانه تمرین کنید."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens svensklektion! Idag ska vi lyssna på en podd som heter \"Utvecklingssamtal med fröken Lind\". Situationen är ett utvecklingssamtal i skolan, mellan en lärare och en pappa. Hans son heter Arman och går i fyran. Låt oss lyssna!\n[paus]\nMIKAEL: Hej! Jag heter Mikael, jag är Armans pappa. Jag undrar om allt är okej med honom i skolan.\nLINA: Hej Mikael, välkommen! Jag heter Lina och är Armans mentor. Jag tycker att vi har mycket att prata om idag, men mest bra saker!\nMIKAEL: Åh, vad skönt att höra att det går bra. Jag har varit lite orolig.\nLINA: Jag förstår att du är orolig, men du behöver inte vara det. Arman säger själv att han trivs i klassen.\nMIKAEL: Vet du om han har svårt med matte? Han klagar ibland hemma.\nLINA: Jag tror att han klarar matten bra, men han tycker att det är lite svårt med bråk just nu. Vi märker att han blir frustrerad när han inte förstår direkt.\n[paus]\nMIKAEL: Jaha. Vad tror du att vi kan göra för att hjälpa honom?\nLINA: Jag föreslår att ni övar lite hemma, kanske tio minuter varje dag. Det är viktigt att han känner att han kan.\nMIKAEL: Okej, det ska vi göra. Vet du om han är kompis med de andra barnen? Han pratar inte så mycket om skolan hemma.\nLINA: Ja, jag kan säga att han leker mycket med Elias och Noa på rasterna. Jag har sett att han är omtyckt i klassen.\nMIKAEL: Det gör mig glad att höra! Jag undrar om han pratar tillräckligt på lektionerna. Han är lite blyg hemma också.\nLINA: Jag tycker att han vågar prata mer och mer. Förra veckan berättade han faktiskt om sin resa till Iran inför hela klassen!\nMIKAEL: Wow, det visste jag inte! Han sa inget om det hemma.\nLINA: Ja, han var jätteduktig. Jag tror att han blir modigare för varje vecka som går.\n[paus]\nMIKAEL: Det är skönt att höra. Jag undrar också om han läser tillräckligt. Vi läser lite på kvällarna.\nLINA: Bra! Jag föreslår att ni fortsätter med det. Jag ser att läsningen har hjälpt honom med stavningen.\nMIKAEL: Okej, bra. Finns det något annat jag borde veta om?\nLINA: Nej, jag tycker att allt ser bra ut just nu. Men hör av dig om du undrar något mer, eller om något förändras hemma.\nMIKAEL: Tack så mycket, Lina. Det känns mycket bättre nu när jag vet att han trivs.\nLINA: Ingen orsak! Jag lovar att jag hör av mig om något händer på skolan också.\nBERÄTTARE: Vad bra att samtalet gick bra för Mikael och Lina! Nu ska vi titta lite närmare på några viktiga fraser från samtalet.\nBERÄTTARE: Först: \"Jag undrar om allt är okej.\"\n[paus]\nBERÄTTARE: Sedan: \"Jag tror att han klarar matten bra.\"\n[paus]\nBERÄTTARE: Och: \"Det är viktigt att han känner att han kan.\"\n[paus]\nBERÄTTARE: Även: \"Jag ser att läsningen har hjälpt honom.\"\n[paus]\nBERÄTTARE: Och sist: \"Hör av dig om du undrar något mer.\"\n[paus]\nBERÄTTARE: Bra jobbat! Nu ska vi prata lite om grammatiken i dagens lektion: bisatser med att och om.\nBERÄTTARE: På svenska använder vi \"att\" när vi berättar eller tycker något, till exempel: \"Jag tror att han trivs.\" Vi använder \"om\" när vi frågar eller är osäkra på något, till exempel: \"Jag undrar om han har svårt med matte.\"\nBERÄTTARE: Lägg märke till ordföljden! I en bisats kommer \"inte\" före verbet, inte efter som i huvudsatsen. Till exempel: \"Jag tycker att han inte pratar så mycket.\" Vi säger inte \"att han pratar inte\".\nBERÄTTARE: Här är fler exempel: \"Hon säger att hon är trött.\" \"Vi undrar om läraren kommer imorgon.\" \"Jag hoppas att allt blir bra.\"\nBERÄTTARE: Nu ska vi sammanfatta dagens lektion. Vi har lyssnat på ett utvecklingssamtal mellan en lärare och en pappa. Vi har lärt oss nya ord om skolan, och vi har övat på bisatser med att och om. Kom ihåg: \"att\" när du berättar något, \"om\" när du undrar eller frågar något osäkert.\nBERÄTTARE: Tack för idag, och grattis till er som lyssnat hela vägen! Öva gärna på fraserna igen innan imorgon. Vi hörs i morgon!\n",
+  "date": "2026-12-09",
+  "category": "vardag",
+  "level": "B1",
+  "audio_path": "audio/0035_hur-gar-det-for-arman-i-skolan.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1qxnWTcpPIwiScMxAY1w1Ad7j4KYHOavb",
+  "duration_sec": 324.4
+}

@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 34,
+  "last_lesson_id": 35,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 33
+    "vardag": 34
   },
   "history": [
     {
@@ -345,6 +345,16 @@
       "title": "På apoteket: hämta ut ett recept",
       "audio": "audio/0034_pa-apoteket-hamta-ut-ett-recept.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=10yMZCmMZzLX17F6krDYa813M1VrS7h3B"
+    },
+    {
+      "lesson_id": 35,
+      "date": "2026-12-09",
+      "source": "daily",
+      "topic_id": 8,
+      "topic": "Föräldramöte och utvecklingssamtal i skolan",
+      "title": "Hur går det för Arman i skolan?",
+      "audio": "audio/0035_hur-gar-det-for-arman-i-skolan.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1qxnWTcpPIwiScMxAY1w1Ad7j4KYHOavb"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
