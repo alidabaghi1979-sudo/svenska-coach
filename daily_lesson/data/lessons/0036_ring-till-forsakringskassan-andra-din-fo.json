@@ -1,0 +1,113 @@
+{
+  "lesson_id": 36,
+  "title_sv": "Ring till Försäkringskassan: Ändra din föräldrapenning",
+  "topic": "Samtal med Försäkringskassan om föräldrapenning",
+  "grammar_focus": {
+    "rule_name": "Bisatsinledare: eftersom, när, om, medan",
+    "explanation_fa": "در زبان سوئدی، کلماتی مثل eftersom (چون/زیرا)، när (وقتی که)، om (اگر) و medan (در حالی که) جمله‌واره‌ی پیرو (bisats) می‌سازند. جمله‌واره‌ی پیرو به تنهایی معنای کامل ندارد و به یک جمله‌واره‌ی اصلی (huvudsats) نیاز دارد. نکته‌ی مهم دستوری این است: اگر جمله‌واره‌ی پیرو در ابتدای جمله بیاید، در جمله‌واره‌ی اصلی بعد از آن باید ترتیب کلمات معکوس شود، یعنی فعل قبل از فاعل می‌آید. مثلاً: 'Eftersom min fru börjar jobba, vill jag ta ut fler dagar' - اینجا 'vill jag' به جای 'jag vill' آمده. اما اگر جمله‌واره‌ی پیرو بعد از جمله‌واره‌ی اصلی بیاید، نیازی به این تغییر نیست. اشتباه رایج فارسی‌زبانان این است که ترتیب کلمات معمولی (فاعل قبل از فعل) را حتی وقتی جمله‌واره‌ی پیرو اول می‌آید حفظ می‌کنند، که در سوئدی اشتباه است.",
+    "examples": [
+      {
+        "sv": "Eftersom min fru börjar jobba igen, vill jag ta ut fler dagar själv.",
+        "fa": "چون همسرم دوباره شروع به کار می‌کند، می‌خواهم خودم روزهای بیشتری مرخصی بگیرم."
+      },
+      {
+        "sv": "När du loggar in på Mina sidor, ser du hur många dagar du har kvar.",
+        "fa": "وقتی وارد 'صفحات من' می‌شوی، می‌بینی چند روز برایت مانده است."
+      },
+      {
+        "sv": "Om du har dagar kvar innan barnet fyller fyra år, kan du spara dem.",
+        "fa": "اگر قبل از اینکه کودک چهار ساله شود روز باقی‌مانده داشته باشی، می‌توانی آن‌ها را ذخیره کنی."
+      },
+      {
+        "sv": "Kan jag jobba deltid medan jag tar ut föräldrapenning?",
+        "fa": "آیا می‌توانم پاره‌وقت کار کنم در حالی که مرخصی والدین می‌گیرم؟"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "föräldrapenning (föräldrapenningen)",
+      "word_class": "substantiv",
+      "translation_fa": "مرخصی والدین (مستمری)",
+      "example_sentence_sv": "Jag undrar om jag kan ändra mina föräldrapenningdagar.",
+      "example_sentence_fa": "می‌پرسم که آیا می‌توانم روزهای مرخصی والدین خود را تغییر دهم."
+    },
+    {
+      "word": "handläggare (handläggaren, handläggare)",
+      "word_class": "substantiv",
+      "translation_fa": "کارشناس رسیدگی‌کننده",
+      "example_sentence_sv": "Lina, handläggaren som svarar.",
+      "example_sentence_fa": "لینا، کارشناسی که پاسخ می‌دهد."
+    },
+    {
+      "word": "ansöka (ansöker, ansökte, ansökt)",
+      "word_class": "verb",
+      "translation_fa": "درخواست دادن",
+      "example_sentence_sv": "Du måste ansöka minst en vecka innan.",
+      "example_sentence_fa": "باید حداقل یک هفته قبل درخواست بدهی."
+    },
+    {
+      "word": "ärende (ärendet, ärenden)",
+      "word_class": "substantiv",
+      "translation_fa": "پرونده، مورد",
+      "example_sentence_sv": "Vi behöver tid att handlägga ärendet.",
+      "example_sentence_fa": "ما به زمان نیاز داریم تا پرونده را رسیدگی کنیم."
+    },
+    {
+      "word": "deltid (deltiden)",
+      "word_class": "substantiv",
+      "translation_fa": "پاره‌وقت",
+      "example_sentence_sv": "Kan jag jobba deltid medan jag tar ut föräldrapenning?",
+      "example_sentence_fa": "آیا می‌توانم پاره‌وقت کار کنم در حالی که مرخصی والدین می‌گیرم؟"
+    },
+    {
+      "word": "dagpenning (dagpenningen)",
+      "word_class": "substantiv",
+      "translation_fa": "مستمری روزانه",
+      "example_sentence_sv": "Du tar ut hälften av din vanliga dagpenning.",
+      "example_sentence_fa": "تو نیمی از مستمری روزانه‌ی معمولی خود را دریافت می‌کنی."
+    },
+    {
+      "word": "vård av barn",
+      "word_class": "fras",
+      "translation_fa": "مراقبت از کودک (مرخصی استعلاجی برای کودک)",
+      "example_sentence_sv": "Jag var hemma med vård av barn.",
+      "example_sentence_fa": "من به دلیل مراقبت از کودک در خانه بودم."
+    },
+    {
+      "word": "anmäla (anmäler, anmälde, anmält)",
+      "word_class": "verb",
+      "translation_fa": "اعلام کردن، ثبت کردن",
+      "example_sentence_sv": "Du måste anmäla det separat.",
+      "example_sentence_fa": "باید آن را جداگانه اعلام کنی."
+    },
+    {
+      "word": "spara (sparar, sparade, sparat)",
+      "word_class": "verb",
+      "translation_fa": "ذخیره کردن، پس‌انداز کردن",
+      "example_sentence_sv": "Om jag vill spara dagar till i sommar, går det?",
+      "example_sentence_fa": "اگر بخواهم روزها را برای تابستان ذخیره کنم، امکان‌پذیر است؟"
+    },
+    {
+      "word": "villkor (villkoret, villkor)",
+      "word_class": "substantiv",
+      "translation_fa": "شرط",
+      "example_sentence_sv": "Det finns några villkor du måste känna till.",
+      "example_sentence_fa": "چند شرط وجود دارد که باید بدانی."
+    },
+    {
+      "word": "komplicerad (komplicerat, komplicerade)",
+      "word_class": "adjektiv",
+      "translation_fa": "پیچیده",
+      "example_sentence_sv": "Det var mer komplicerat än jag trodde!",
+      "example_sentence_fa": "این پیچیده‌تر از چیزی بود که فکر می‌کردم!"
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till svenska podden! Idag heter avsnittet \"Samtal med Försäkringskassan om föräldrapenning\". Vi ska lyssna på ett telefonsamtal mellan en pappa och en handläggare på Försäkringskassan. Han vill ändra sina dagar med föräldrapenning. Lyssna noga!\n\nBERÄTTARE: Först hör ni Daniel. Han ringer till Försäkringskassan. Sedan hör ni Lina, handläggaren som svarar.\n\nDANIEL: Hej, jag heter Daniel Petrovic och jag undrar om jag kan ändra mina föräldrapenningdagar.\n\nLINA: Hej Daniel! Ja, det går oftast bra. Berätta, vad vill du ändra?\n\nDANIEL: Jo, eftersom min fru börjar jobba igen nästa månad, vill jag ta ut fler dagar själv.\n\nLINA: Okej, det låter bra. När vill du att ändringen ska börja gälla?\n\nDANIEL: Jag tänkte från första mars, om det går.\n\nLINA: Ja, det ska gå bra. Men du måste komma ihåg att ansöka minst en vecka innan, eftersom vi behöver tid att handlägga ärendet.\n\n[paus]\n\nDANIEL: Okej, jag förstår. Och en annan fråga - kan jag jobba deltid medan jag tar ut föräldrapenning?\n\nLINA: Ja, det kan du. Men du får bara föräldrapenning för de timmar du faktiskt är ledig från jobbet. Så om du jobbar halvtid, kan du bara ta ut halv föräldrapenning de dagarna.\n\nDANIEL: Jaha, jag förstod inte riktigt det där med halv dag.\n\nLINA: Det betyder att du tar ut hälften av din vanliga dagpenning. Du kan välja mellan hel, tre fjärdedels, halv, en fjärdedels eller en åttondels dag.\n\nDANIEL: Okej, det var mer komplicerat än jag trodde!\n\nLINA: Ja, många tycker det. Men när du väl loggar in på \"Mina sidor\", blir det tydligare. Där ser du precis hur många dagar du har kvar.\n\n[paus]\n\nDANIEL: Bra. En sak till - min son blev sjuk förra veckan, och jag var hemma med vård av barn. Påverkar det föräldrapenningen?\n\nLINA: Nej, vård av barn är en annan ersättning, så det påverkar inte dina föräldrapenningdagar. Men du måste anmäla det separat, om du inte redan har gjort det.\n\nDANIEL: Jag gjorde det samma dag, eftersom jag ville vara säker på att allt blev rätt.\n\nLINA: Perfekt, då finns det redan registrerat hos oss.\n\nDANIEL: Toppen. Och sista frågan - om jag vill spara dagar till i sommar, går det?\n\nLINA: Ja, det går bra, om du har dagar kvar innan barnet fyller fyra år. Efter det blir det svårare, eftersom reglerna ändras.\n\nDANIEL: Jag förstår. Tack så mycket för hjälpen, Lina!\n\nLINA: Varsågod, Daniel! Hör av dig igen om du har fler frågor.\n\nBERÄTTARE: Vad bra att Daniel fick svar på alla sina frågor! Nu ska vi lyssna på några viktiga fraser från samtalet. Jag läser långsamt, och ni upprepar efter mig.\n\nBERÄTTARE: Eftersom min fru börjar jobba igen.\n[paus]\n\nBERÄTTARE: När vill du att ändringen ska börja gälla?\n[paus]\n\nBERÄTTARE: Om det går.\n[paus]\n\nBERÄTTARE: Kan jag jobba deltid medan jag tar ut föräldrapenning?\n[paus]\n\nBERÄTTARE: Du måste anmäla det separat, om du inte redan har gjort det.\n[paus]\n\nBERÄTTARE: Nu ska vi prata om grammatiken i dagens avsnitt: bisatsinledare. Orden eftersom, när, om och medan inleder en bisats. En bisats är en del av meningen som inte kan stå ensam. Den behöver en huvudsats.\n\nBERÄTTARE: Ordet eftersom betyder ungefär \"därför att\" och förklarar en orsak. Till exempel: \"Eftersom min fru börjar jobba, vill jag ta ut fler dagar.\" Här kommer bisatsen först, och sedan kommer huvudsatsen med omvänd ordföljd, alltså verbet före subjektet: \"vill jag\".\n\nBERÄTTARE: Ordet när handlar om tid. Till exempel: \"När du loggar in, ser du dina dagar.\" Igen, bisatsen kommer först och huvudsatsen har omvänd ordföljd.\n\nBERÄTTARE: Ordet om uttrycker ett villkor. Till exempel: \"Om du har dagar kvar, kan du spara dem.\" Och ordet medan visar att två saker händer samtidigt: \"Jag kan jobba deltid medan jag tar ut föräldrapenning.\" Här kommer bisatsen efter huvudsatsen, och då behövs ingen omvänd ordföljd.\n\nBERÄTTARE: Kom ihåg: om bisatsen kommer först i meningen, måste huvudsatsen ha omvänd ordföljd. Det är en viktig regel i svenskan!\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss om föräldrapenning och om bisatsinledare som eftersom, när, om och medan. Öva gärna på att göra egna meningar hemma. Tack för att ni lyssnade, och vi hörs i morgon!",
+  "date": "2026-12-11",
+  "category": "vardag",
+  "level": "B1",
+  "audio_path": "audio/0036_ring-till-forsakringskassan-andra-din-fo.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1KDVxH6rK8c13sBt6h0cfPqTJ-V8ajaba",
+  "duration_sec": 344.2
+}

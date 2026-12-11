@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 35,
+  "last_lesson_id": 36,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 34
+    "vardag": 35
   },
   "history": [
     {
@@ -355,6 +355,16 @@
       "title": "Hur går det för Arman i skolan?",
       "audio": "audio/0035_hur-gar-det-for-arman-i-skolan.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1qxnWTcpPIwiScMxAY1w1Ad7j4KYHOavb"
+    },
+    {
+      "lesson_id": 36,
+      "date": "2026-12-11",
+      "source": "daily",
+      "topic_id": 9,
+      "topic": "Samtal med Försäkringskassan om föräldrapenning",
+      "title": "Ring till Försäkringskassan: Ändra din föräldrapenning",
+      "audio": "audio/0036_ring-till-forsakringskassan-andra-din-fo.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1KDVxH6rK8c13sBt6h0cfPqTJ-V8ajaba"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
