@@ -61,7 +61,7 @@ def analyze_page(img_bytes):
         return json.loads(m.group(0))
 
 
-def _row(deck, r):
+def _row(deck, r, note="(از عکس کتاب)"):
     """ردیف Ordbank: جمله‌ی کتاب اول (برای مرور جمله‌ای)، جمله‌های روزمره در جملات_تمرینی."""
     wc = str(r["نوع"]).strip() or "fras"
     bsv, bfa = str(r["جمله_کتاب"]).strip(), str(r["ترجمه_کتاب"]).strip()
@@ -69,7 +69,7 @@ def _row(deck, r):
     daily = [d for d in daily if d[0]]
     lines = [x for x in [bsv, bfa] if x]
     lines += [f"(روزمره) {sv} = {fa}" for sv, fa in daily]
-    lines.append("(از عکس کتاب)")
+    lines.append(note)
     practice = [x for x in [bsv] + [d[0] for d in daily] if x]
     return [str(datetime.date.today()), str(r["کلمه"]).strip(),
             f"{str(r['معنی']).strip()} ({wc})", "\n".join(lines), 0, "",
@@ -113,76 +113,83 @@ def render(sh, recs):
         st.button("📚 این متن را به بخش خواندن بفرست (رنگ‌بندی و صدا)", key="ph_to_read",
                   on_click=_send_to_reader, args=(text,))
 
-        n = st.session_state.get("ph_n", 0)
-        words = []
-        for w in res.get("words", []):
-            word = str(w.get("word", "")).strip()
-            if not word:
-                continue
-            d = (w.get("daily") or []) + [{}, {}]
-            words.append({
-                "کلمه": word, "معنی": str(w.get("translation_fa", "")),
-                "نوع": str(w.get("word_class", "fras")),
-                "جمله_کتاب": str(w.get("book_sv", "")), "ترجمه_کتاب": str(w.get("book_fa", "")),
-                "روزمره1_sv": str(d[0].get("sv", "")), "روزمره1_fa": str(d[0].get("fa", "")),
-                "روزمره2_sv": str(d[1].get("sv", "")), "روزمره2_fa": str(d[1].get("fa", "")),
-                "تکراری": srs.normalize_word_answer(str(w.get("word", ""))) in existing,
-            })
-        if not words:
-            st.info("کلمه‌ای پیشنهاد نشد.")
-            return
+        render_words(sh, recs, res)
 
-        def _set_all(val):
-            for i, w in enumerate(words):
-                st.session_state[f"ph_sel_{n}_{i}"] = val and not w["تکراری"]
 
-        st.markdown("### 🔑 کلمه‌های مهم")
-        b1, b2 = st.columns(2)
-        b1.button("☑️ همه", key="ph_all", on_click=_set_all, args=(True,), use_container_width=True)
-        b2.button("⬜ هیچ‌کدام", key="ph_none", on_click=_set_all, args=(False,), use_container_width=True)
+def render_words(sh, recs, res, kp="ph", note="(از عکس کتاب)"):
+    """کارت‌های کلمه (انتخاب، ویرایش، افزودن به Ordbank) — مشترک بین عکس کتاب و پادکست."""
+    decks = sorted({srs.deck_of(x) for x in recs})
+    existing = {srs.normalize_word_answer(x.get("کلمه", "")) for x in recs}
+    n = st.session_state.get(f"{kp}_n", 0)
+    words = []
+    for w in res.get("words", []):
+        word = str(w.get("word", "")).strip()
+        if not word:
+            continue
+        d = (w.get("daily") or []) + [{}, {}]
+        words.append({
+            "کلمه": word, "معنی": str(w.get("translation_fa", "")),
+            "نوع": str(w.get("word_class", "fras")),
+            "جمله_کتاب": str(w.get("book_sv", "")), "ترجمه_کتاب": str(w.get("book_fa", "")),
+            "روزمره1_sv": str(d[0].get("sv", "")), "روزمره1_fa": str(d[0].get("fa", "")),
+            "روزمره2_sv": str(d[1].get("sv", "")), "روزمره2_fa": str(d[1].get("fa", "")),
+            "تکراری": srs.normalize_word_answer(str(w.get("word", ""))) in existing,
+        })
+    if not words:
+        st.info("کلمه‌ای پیشنهاد نشد.")
+        return
 
-        def _val(i, field, default):
-            return st.session_state.get(f"ph_{field}_{n}_{i}", default)
-
+    def _set_all(val):
         for i, w in enumerate(words):
-            with st.container(border=True):
-                st.session_state.setdefault(f"ph_sel_{n}_{i}", not w["تکراری"])
-                st.checkbox(f"**{w['کلمه']}** — {w['معنی']}  ·  {w['نوع']}", key=f"ph_sel_{n}_{i}")
-                if w["تکراری"]:
-                    st.caption("از قبل در بانک کلمات هست.")
-                if w["جمله_کتاب"]:
-                    st.markdown(f"📖 {w['جمله_کتاب']}")
-                    st.caption(w["ترجمه_کتاب"])
-                for k in (1, 2):
-                    if w[f"روزمره{k}_sv"]:
-                        st.markdown(f"💬 {w[f'روزمره{k}_sv']}")
-                        st.caption(w[f"روزمره{k}_fa"])
-                if st.button("🔊", key=f"ph_snd_{n}_{i}"):
-                    mp3 = shadowing_view._tts(srs.normalize_word_answer(w["کلمه"]) or w["کلمه"])
-                    if mp3:
-                        st.audio(mp3, format="audio/mp3")
-                with st.expander("✏️ ویرایش"):
-                    for field, label in [("کلمه", "کلمه"), ("معنی", "معنی"), ("جمله_کتاب", "جمله‌ی کتاب"),
-                                         ("ترجمه_کتاب", "ترجمه‌ی جمله‌ی کتاب"),
-                                         ("روزمره1_sv", "روزمره ۱"), ("روزمره1_fa", "ترجمه ۱"),
-                                         ("روزمره2_sv", "روزمره ۲"), ("روزمره2_fa", "ترجمه ۲")]:
-                        st.text_input(label, w[field], key=f"ph_{field}_{n}_{i}")
+            st.session_state[f"{kp}_sel_{n}_{i}"] = val and not w["تکراری"]
 
-        deck = kort_view._deck_picker(decks, "ph_deck")
-        if st.button("💾 افزودن تیک‌خورده‌ها به کارت‌ها", key="ph_save", type="primary"):
-            out = []
-            for i, w in enumerate(words):
-                if not st.session_state.get(f"ph_sel_{n}_{i}"):
-                    continue
-                r = {k: _val(i, k, w[k]) for k in w if k != "تکراری"}
-                if str(r["کلمه"]).strip():
-                    out.append(_row(deck, r))
-            if not out:
-                st.warning("هیچ کلمه‌ای تیک نخورده.")
-            else:
-                try:
-                    sh.append_rows("ordbank", out)
-                    st.session_state.pop("ph_res", None)
-                    st.success(f"✅ {len(out)} کارت به دسته‌ی «{deck}» اضافه شد.")
-                except Exception as e:
-                    st.error(f"ذخیره شکست خورد: {e}")
+    st.markdown("### 🔑 کلمه‌های مهم")
+    b1, b2 = st.columns(2)
+    b1.button("☑️ همه", key=f"{kp}_all", on_click=_set_all, args=(True,), use_container_width=True)
+    b2.button("⬜ هیچ‌کدام", key=f"{kp}_none", on_click=_set_all, args=(False,), use_container_width=True)
+
+    def _val(i, field, default):
+        return st.session_state.get(f"{kp}_{field}_{n}_{i}", default)
+
+    for i, w in enumerate(words):
+        with st.container(border=True):
+            st.session_state.setdefault(f"{kp}_sel_{n}_{i}", not w["تکراری"])
+            st.checkbox(f"**{w['کلمه']}** — {w['معنی']}  ·  {w['نوع']}", key=f"{kp}_sel_{n}_{i}")
+            if w["تکراری"]:
+                st.caption("از قبل در بانک کلمات هست.")
+            if w["جمله_کتاب"]:
+                st.markdown(f"📖 {w['جمله_کتاب']}")
+                st.caption(w["ترجمه_کتاب"])
+            for k in (1, 2):
+                if w[f"روزمره{k}_sv"]:
+                    st.markdown(f"💬 {w[f'روزمره{k}_sv']}")
+                    st.caption(w[f"روزمره{k}_fa"])
+            if st.button("🔊", key=f"{kp}_snd_{n}_{i}"):
+                mp3 = shadowing_view._tts(srs.normalize_word_answer(w["کلمه"]) or w["کلمه"])
+                if mp3:
+                    st.audio(mp3, format="audio/mp3")
+            with st.expander("✏️ ویرایش"):
+                for field, label in [("کلمه", "کلمه"), ("معنی", "معنی"), ("جمله_کتاب", "جمله‌ی کتاب"),
+                                     ("ترجمه_کتاب", "ترجمه‌ی جمله‌ی کتاب"),
+                                     ("روزمره1_sv", "روزمره ۱"), ("روزمره1_fa", "ترجمه ۱"),
+                                     ("روزمره2_sv", "روزمره ۲"), ("روزمره2_fa", "ترجمه ۲")]:
+                    st.text_input(label, w[field], key=f"{kp}_{field}_{n}_{i}")
+
+    deck = kort_view._deck_picker(decks, f"{kp}_deck")
+    if st.button("💾 افزودن تیک‌خورده‌ها به کارت‌ها", key=f"{kp}_save", type="primary"):
+        out = []
+        for i, w in enumerate(words):
+            if not st.session_state.get(f"{kp}_sel_{n}_{i}"):
+                continue
+            r = {k: _val(i, k, w[k]) for k in w if k != "تکراری"}
+            if str(r["کلمه"]).strip():
+                out.append(_row(deck, r, note))
+        if not out:
+            st.warning("هیچ کلمه‌ای تیک نخورده.")
+        else:
+            try:
+                sh.append_rows("ordbank", out)
+                st.session_state.pop(f"{kp}_res", None)
+                st.success(f"✅ {len(out)} کارت به دسته‌ی «{deck}» اضافه شد.")
+            except Exception as e:
+                st.error(f"ذخیره شکست خورد: {e}")

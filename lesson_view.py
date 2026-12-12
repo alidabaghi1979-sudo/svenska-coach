@@ -204,8 +204,10 @@ def _render_karaoke(row, variant_map):
     کامپوننتِ HTML سفارشی نشون می‌ده (هایلایتِ کارائوکه). برمی‌گردونه True اگه
     کارائوکه نمایش داده شد، وگرنه False (یعنی باید fallback معمولی رو نشون بدی).
     """
+    st.session_state["_karaoke_why"] = ""
     timings = _json_list(row.get("تایم‌استمپ_جمله‌ها", ""))
     if not timings:
+        st.session_state["_karaoke_why"] = "این درس تایم‌استمپ جمله‌ها را ندارد (احتمالاً قبل از افزودن قابلیت کارائوکه ساخته شده)."
         return False
 
     file_id = str(row.get("شناسه_فایل", "") or "").strip()
@@ -216,10 +218,12 @@ def _render_karaoke(row, variant_map):
         except Exception:
             audio_bytes = None
     if not audio_bytes:
+        st.session_state["_karaoke_why"] = "فایل صدا از Drive خوانده نشد."
         return False
 
     lines = _build_karaoke_lines(str(row.get("متن", "")), timings)
     if not any(ln["start"] is not None for ln in lines):
+        st.session_state["_karaoke_why"] = "زمان‌بندی جمله‌ها با متن درس جور درنیامد."
         return False  # هیچ خطی جور درنیومد — کارائوکه فایده‌ای نداره
 
     b64 = base64.b64encode(audio_bytes).decode("ascii")
@@ -269,6 +273,24 @@ def _render_karaoke(row, variant_map):
     components.html(page, height=520, scrolling=False)
     st.caption("🎤 متن هم‌زمان با پخش صدا هایلایت می‌شه.")
     return True
+
+
+def _plain_text_html(row, variant_map):
+    lines = []
+    for raw in str(row.get("متن", "")).splitlines():
+        line = raw.strip()
+        if not line or line.lower() == "[paus]":
+            continue
+        line = line.replace("[paus]", "").replace("[PAUS]", "")
+        m = SPEAKER_RE.match(line)
+        if m:
+            lines.append(
+                f"<p dir='ltr'><b>{html.escape(m.group(1).title())}:</b> "
+                f"{_hover_html(m.group(2), variant_map)}</p>"
+            )
+        else:
+            lines.append(f"<p dir='ltr'>{_hover_html(line, variant_map)}</p>")
+    return "".join(lines)
 
 
 # ---------------- Anki ----------------
@@ -411,7 +433,11 @@ def render(sh, can_fetch=False):
         karaoke_shown = _render_karaoke(row, variant_map)
         if not karaoke_shown:
             _play_audio(row)
-        text_expanded = not karaoke_shown
+            why = st.session_state.get("_karaoke_why", "")
+            st.caption("ℹ️ هایلایت هم‌زمان برای این درس در دسترس نیست" + (f": {why}" if why else ".") + " متن بدون هایلایت اینجاست:")
+            with st.container(border=True):
+                st.markdown(_plain_text_html(row, variant_map), unsafe_allow_html=True)
+        text_expanded = False
     elif mode == MODE_AUDIO:
         _play_audio(row)
         text_expanded = False

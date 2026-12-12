@@ -30,6 +30,8 @@ SHEET_TABS = {
     # (باید با EXERCISES_HEADER در daily_lesson/sheets_sync.py یکی باشه)
     "exercises": ["شماره_درس", "تاریخ", "گرامر", "درک_مطلب", "واژگان"],
     # اسناد اسکن‌شده (نامه/متن) از تب مربی — متن و ترجمه (بدون خودِ عکس؛ اطلاعات شخصی پوشیده)
+    # قسمت‌های پادکستِ پردازش‌شده (متن + خلاصه + کلمه‌ها) — از بخش 🎙 پادکست
+    "podcast": ["شناسه", "تاریخ", "پادکست", "عنوان", "لینک_صدا", "متن", "خلاصه_فارسی", "واژه‌ها"],
     "dokument": ["شناسه", "تاریخ", "عنوان", "نوع", "فرستنده", "متن_سوئدی", "ترجمه_فارسی",
                  "نکات", "مهلت‌ها", "واژه‌ها"],
 }
@@ -43,9 +45,14 @@ def get_client():
     return gspread.authorize(creds)
 
 
+@st.cache_resource
 def get_spreadsheet():
+    # یک بار باز می‌شود (قبلاً هر خواندن یک درخواست API اضافه می‌زد)
     client = get_client()
     return client.open_by_key(st.secrets["svenska_sheet_id"])
+
+
+_WS_CACHE = {}  # نام تب → worksheet (هدر فقط یک بار در هر اجرای سرور بررسی می‌شود)
 
 
 def get_or_create_tab(tab_name):
@@ -55,6 +62,8 @@ def get_or_create_tab(tab_name):
     فقط وقتی که هدر فعلی دقیقاً پیشوندِ هدر جدیده (یعنی چیزی جابه‌جا/حذف نشده، فقط اضافه شده)،
     هدر رو خودکار تکمیل می‌کنه — بدون دست‌زدن به داده‌های موجود.
     """
+    if tab_name in _WS_CACHE:
+        return _WS_CACHE[tab_name]
     ss = get_spreadsheet()
     expected_header = SHEET_TABS[tab_name]
     try:
@@ -63,14 +72,16 @@ def get_or_create_tab(tab_name):
         if current_header and current_header != expected_header:
             if expected_header[: len(current_header)] == current_header:
                 ws.update("A1", [expected_header])
+        _WS_CACHE[tab_name] = ws
         return ws
     except gspread.WorksheetNotFound:
         ws = ss.add_worksheet(title=tab_name, rows=1000, cols=len(expected_header))
         ws.append_row(expected_header)
+        _WS_CACHE[tab_name] = ws
         return ws
 
 
-@st.cache_data(ttl=60)
+@st.cache_data(ttl=180)
 def read_tab(tab_name):
     """محتوای یه تب رو به‌صورت DataFrame برمی‌گردونه."""
     ws = get_or_create_tab(tab_name)

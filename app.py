@@ -19,7 +19,9 @@ import framstegstest_view
 import exercise_view
 import horforstaelse_view
 import irregular_verbs
+import judge
 import kort_view
+import podcast_view
 import read_view
 import lesson_view
 import quick_translate
@@ -135,6 +137,7 @@ NAV_OPTIONS = {
     "vocab": "📖 Ordbank · کلمات",
     "cards": "🃏 Kort · کارت‌ها",
     "read": "📚 Läs · خواندن",
+    "pod": "🎙 Pod · پادکست",
     "listening": "🎧 Lyssna · شنیداری",
     "selftest": "📝 Prov · خودآزمایی",
     "exercises": "✏️ Övningar · تمرین درس",
@@ -585,6 +588,9 @@ if nav == "cards":
 if nav == "read":
     read_view.render(sh)
 
+if nav == "pod":
+    podcast_view.render(sh)
+
 if nav == "vocab":
     st.subheader("📖 بانک کلمات")
     vocab_df = sh.read_tab("ordbank")
@@ -765,11 +771,20 @@ if nav == "vocab":
                 st.markdown(f"<div dir='rtl' style='font-size:22px;line-height:1.9;font-weight:600'>{html.escape(_fa)}</div>",
                             unsafe_allow_html=True)
                 st.caption(f"کلید: {card.get('کلمه', '')}")
+                _jkey = f"{idx}_{card.get('کلمه', '')}"
                 if not st.session_state.srs_show_answer:
+                    _jr = judge.answer_box(_jkey, _fa, _sv)
+                    if _jr:
+                        st.session_state.srs_show_answer = True
+                        st.rerun()
                     if st.button("🔍 جمله‌ی سوئدی رو نشون بده", key=f"fa2sent_show_{idx}"):
                         st.session_state.srs_show_answer = True
                         st.rerun()
                 else:
+                    _jr = st.session_state.get(f"judge_{_jkey}")
+                    if _jr:
+                        st.markdown(f"جواب تو: **{html.escape(_jr['answer'])}**")
+                        judge.show(_jr)
                     st.markdown(f"<div dir='ltr' style='font-size:22px;line-height:1.8;font-weight:700;color:#006AA7'>{html.escape(_sv)}</div>",
                                 unsafe_allow_html=True)
                     _mp3 = word_audio.synth_swedish(_sv)
