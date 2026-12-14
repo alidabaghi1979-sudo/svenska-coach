@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 36,
+  "last_lesson_id": 37,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 35
+    "vardag": 36
   },
   "history": [
     {
@@ -365,6 +365,16 @@
       "title": "Ring till Försäkringskassan: Ändra din föräldrapenning",
       "audio": "audio/0036_ring-till-forsakringskassan-andra-din-fo.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1KDVxH6rK8c13sBt6h0cfPqTJ-V8ajaba"
+    },
+    {
+      "lesson_id": 37,
+      "date": "2026-12-14",
+      "source": "daily",
+      "topic_id": 10,
+      "topic": "Skatteverket – adressändring och personbevis",
+      "title": "Ny adress, nytt personbevis",
+      "audio": "audio/0037_ny-adress-nytt-personbevis.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1USxF8pQzyvHvDylywQXn9wTpe6V28BgB"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"

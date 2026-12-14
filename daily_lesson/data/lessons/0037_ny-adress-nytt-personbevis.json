@@ -1,0 +1,113 @@
+{
+  "lesson_id": 37,
+  "title_sv": "Ny adress, nytt personbevis",
+  "topic": "Skatteverket – adressändring och personbevis (uppföljningssituation, Farbod har precis flyttat till ett nytt boende och behöver göra en adressändring samt beställa personbevis för sitt nya hyreskontrakt)",
+  "grammar_focus": {
+    "rule_name": "Passiv form med -s (t.ex. ansöks, skickas, görs)",
+    "explanation_fa": "در زبان سوئدی یکی از رایج‌ترین روش‌های ساخت جمله مجهول (passiv) اضافه کردن -s به انتهای فعل در شکل ساده (infinitiv) است. این شکل خیلی در زبان اداری و رسمی مثل متن‌های Skatteverket دیده می‌شود، چون در این جملات مهم «چه کاری انجام می‌شود» است، نه «چه کسی آن را انجام می‌دهد». برای ساختن passiv با -s، فعل را به شکل اصلی (infinitiv بدون att) می‌گیریم و -s اضافه می‌کنیم: anmäla → anmäls، skicka → skickas، göra → görs. نکته مهم: اگر فعل به -r یا مصوت ختم شود معمولاً فقط -s اضافه می‌شود، و اگر فعل به -er ختم شود، گاهی -er حذف و فقط -s اضافه می‌گردد (مثل skickar → skickas). اشتباه رایج فارسی‌زبانان این است که سعی می‌کنند جمله مجهول را با فعل komma یا بلیر بسازند (مثل انگلیسی has been sent)، در حالی که سوئدی اغلب فقط با -s این کار را می‌کند و فاعل اصلاً ذکر نمی‌شود. مثلاً به‌جای «Skatteverket skickar brevet» می‌توان گفت «Brevet skickas» بدون نیاز به گفتن اینکه چه کسی می‌فرستد.",
+    "examples": [
+      {
+        "sv": "Adressändringen görs direkt på Skatteverkets webbplats.",
+        "fa": "تغییر آدرس مستقیماً در وب‌سایت اداره مالیات انجام می‌شود."
+      },
+      {
+        "sv": "Personbeviset skickas hem till din nya adress.",
+        "fa": "گواهی هویت به آدرس جدید شما ارسال می‌شود."
+      },
+      {
+        "sv": "Ansökan ansöks digitalt med BankID.",
+        "fa": "درخواست به‌صورت دیجیتال با BankID ثبت می‌شود."
+      },
+      {
+        "sv": "Nya uppgifter uppdateras automatiskt i folkbokföringen.",
+        "fa": "اطلاعات جدید به‌صورت خودکار در ثبت‌احوال به‌روزرسانی می‌شود."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "en adressändring (adressändringar)",
+      "word_class": "substantiv",
+      "translation_fa": "تغییر آدرس",
+      "example_sentence_sv": "Adressändringen görs direkt på Skatteverkets webbplats.",
+      "example_sentence_fa": "تغییر آدرس مستقیماً در وب‌سایت اداره مالیات انجام می‌شود."
+    },
+    {
+      "word": "ett personbevis (personbevis)",
+      "word_class": "substantiv",
+      "translation_fa": "گواهی هویت/اقامت رسمی",
+      "example_sentence_sv": "Jag behöver ett personbevis till mitt nya hyreskontrakt.",
+      "example_sentence_fa": "من برای قرارداد اجاره جدیدم به یک گواهی هویت نیاز دارم."
+    },
+    {
+      "word": "folkbokföringen",
+      "word_class": "substantiv",
+      "translation_fa": "ثبت‌احوال (سامانه ثبت ساکنین سوئد)",
+      "example_sentence_sv": "Nya uppgifter uppdateras automatiskt i folkbokföringen.",
+      "example_sentence_fa": "اطلاعات جدید به‌صورت خودکار در ثبت‌احوال به‌روزرسانی می‌شود."
+    },
+    {
+      "word": "anmäla (anmäler, anmälde, anmält)",
+      "word_class": "verb",
+      "translation_fa": "اعلام کردن، ثبت کردن",
+      "example_sentence_sv": "Flytten anmäls inom en vecka.",
+      "example_sentence_fa": "نقل‌مکان باید ظرف یک هفته اعلام شود."
+    },
+    {
+      "word": "ansöka (ansöker, ansökte, ansökt)",
+      "word_class": "verb",
+      "translation_fa": "درخواست دادن",
+      "example_sentence_sv": "Ansökan ansöks digitalt med BankID.",
+      "example_sentence_fa": "درخواست به‌صورت دیجیتال با BankID ثبت می‌شود."
+    },
+    {
+      "word": "skicka (skickar, skickade, skickat)",
+      "word_class": "verb",
+      "translation_fa": "فرستادن",
+      "example_sentence_sv": "Personbeviset skickas hem till din nya adress.",
+      "example_sentence_fa": "گواهی هویت به آدرس جدید شما فرستاده می‌شود."
+    },
+    {
+      "word": "ett hyreskontrakt (hyreskontrakt)",
+      "word_class": "substantiv",
+      "translation_fa": "قرارداد اجاره",
+      "example_sentence_sv": "Jag ska visa hyreskontraktet för min nya lägenhet.",
+      "example_sentence_fa": "باید قرارداد اجاره‌ی آپارتمان جدیدم را نشان دهم."
+    },
+    {
+      "word": "digital (digitalt, digitala)",
+      "word_class": "adjektiv",
+      "translation_fa": "دیجیتال",
+      "example_sentence_sv": "Det går snabbt att göra det digitalt istället för på papper.",
+      "example_sentence_fa": "انجام آن به‌صورت دیجیتال به‌جای کاغذی سریع‌تر است."
+    },
+    {
+      "word": "en legitimation (legitimationer)",
+      "word_class": "substantiv",
+      "translation_fa": "کارت شناسایی",
+      "example_sentence_sv": "Du måste logga in med din legitimation.",
+      "example_sentence_fa": "باید با کارت شناسایی خود وارد شوید."
+    },
+    {
+      "word": "uppdatera (uppdaterar, uppdaterade, uppdaterat)",
+      "word_class": "verb",
+      "translation_fa": "به‌روزرسانی کردن",
+      "example_sentence_sv": "Adressen uppdateras direkt i systemet.",
+      "example_sentence_fa": "آدرس مستقیماً در سیستم به‌روزرسانی می‌شود."
+    },
+    {
+      "word": "en väntetid (väntetider)",
+      "word_class": "substantiv",
+      "translation_fa": "زمان انتظار",
+      "example_sentence_sv": "Väntetiden för personbeviset är ungefär en vecka.",
+      "example_sentence_fa": "زمان انتظار برای گواهی هویت حدود یک هفته است."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkommen tillbaka till vår podcast! Idag heter avsnittet \"Ny adress, nytt personbevis\". Farbod har precis flyttat till en ny lägenhet i Uppsala, och nu sitter han hemma hos sin vän Elin för att få hjälp med Skatteverkets webbplats. Vi lyssnar.\n\nFARBOD: Hej Elin, tack för att jag får komma hit. Jag förstår inte riktigt hur man gör en adressändring hos Skatteverket.\n\nELIN: Ingen fara! Det är faktiskt ganska enkelt. Adressändringen görs direkt på Skatteverkets webbplats, du behöver bara logga in med din legitimation, alltså med BankID.\n\nFARBOD: Okej. Så jag loggar in, och sen då?\n\nELIN: Sen fyller du i din nya adress. När du har skickat in anmälan uppdateras uppgifterna automatiskt i folkbokföringen.\n\nFARBOD: Vad betyder folkbokföringen egentligen?\n\nELIN: Det är registret där alla som bor i Sverige är skrivna, med namn, adress och personnummer. Allt sparas där.\n\n[paus]\n\nFARBOD: Jaha, okej. Men jag behöver också ett personbevis till mitt nya hyreskontrakt. Hyresvärden ville ha det.\n\nELIN: Ja, det är vanligt. Personbeviset beställs också digitalt, på samma webbplats. Du väljer vilken typ av personbevis du behöver.\n\nFARBOD: Finns det olika typer?\n\nELIN: Ja, till exempel ett för hyreskontrakt, ett för skola, ett för bank. De innehåller lite olika information.\n\nFARBOD: Aha, smart. Och hur lång tid tar det innan jag får det?\n\nELIN: Väntetiden är oftast ungefär en vecka. Personbeviset skickas hem till din nya adress med posten.\n\nFARBOD: Till min nya adress? Men jag har ju inte flyttat adressen ännu i systemet!\n\nELIN: Just därför måste du göra adressändringen först. Flytten anmäls innan du beställer personbeviset, annars skickas det till din gamla adress.\n\nFARBOD: Smart att du säger det. Jag hade nästan gjort fel ordning.\n\n[paus]\n\nELIN: Det är lätt att missa. Många glömmer det. Men kom ihåg: först anmäls flytten, sen ansöks personbeviset.\n\nFARBOD: Okej, så ordningen är viktig. Och allt görs digitalt, inget papper behövs?\n\nELIN: Nästan allt. Ansökan ansöks digitalt med BankID, och sen skickas dokumentet hem i brevlådan efter ungefär en vecka.\n\nFARBOD: Perfekt. Tack så mycket, Elin, nu förstår jag mycket bättre.\n\nELIN: Ingen orsak! Lycka till med flytten.\n\nBERÄTTARE: Vad bra att Farbod fick hjälp! Nu ska vi lyssna på några viktiga fraser från samtalet. Först:\n\nBERÄTTARE: \"Adressändringen görs direkt på Skatteverkets webbplats.\"\n\n[paus]\n\nBERÄTTARE: Sen:\n\nBERÄTTARE: \"Personbeviset skickas hem till din nya adress.\"\n\n[paus]\n\nBERÄTTARE: Och den här:\n\nBERÄTTARE: \"Flytten anmäls innan du beställer personbeviset.\"\n\n[paus]\n\nBERÄTTARE: Och till sist:\n\nBERÄTTARE: \"Ansökan ansöks digitalt med BankID.\"\n\n[paus]\n\nBERÄTTARE: Bra jobbat! Nu ska vi prata lite om grammatiken i dagens avsnitt: passiv form med -s. På svenska använder vi ofta ett verb plus -s när vi vill säga att något görs, men utan att säga exakt vem som gör det. Till exempel: istället för att säga \"Skatteverket skickar personbeviset\" säger vi ofta \"Personbeviset skickas\". Det är kortare och mycket vanligt i formellt och administrativt språk.\n\nBERÄTTARE: Vi tar fler exempel. \"Man ansöker om personbevis\" blir på passiv form \"Personbevis ansöks\". \"Man anmäler flytten\" blir \"Flytten anmäls\". Och \"man uppdaterar adressen\" blir \"Adressen uppdateras\".\n\nBERÄTTARE: Lägg märke till att verbet ändrar form lite olika beroende på hur det ser ut i grundform. Om verbet redan slutar på -r, som skickar, tar man bort -r och lägger till -s: skickar blir skickas. Om verbet slutar på en konsonant, som i anmäler, lägger man ofta bara till -s: anmäler blir anmäls.\n\nBERÄTTARE: Kom ihåg att i den här passiva formen behöver vi inte säga vem som gör handlingen. Det är själva handlingen som är viktig, inte vem som utför den. Det är därför den här formen används så mycket på myndigheters hemsidor, precis som hos Skatteverket.\n\nBERÄTTARE: Nu har vi lärt oss om adressändring, personbevis och den viktiga passiva formen med -s. Kom ihåg: anmäl flytten först, sen beställ personbeviset! Tack för att ni lyssnade idag. Öva gärna på fraserna igen, och vi hörs i morgon!",
+  "date": "2026-12-14",
+  "category": "vardag",
+  "level": "B1",
+  "audio_path": "audio/0037_ny-adress-nytt-personbevis.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1USxF8pQzyvHvDylywQXn9wTpe6V28BgB",
+  "duration_sec": 339.7
+}
