@@ -1,11 +1,8 @@
-# تم مینیمال و مدرن — رنگ اصلی آبیِ سوئدی، زمینه‌ی خاکستریِ روشن
+# تم آبی و زرد سوئدی — روشن و شاد
 [theme]
-base = "dark"
-primaryColor = "#7C6CFF"
-backgroundColor = "#070B18"
-secondaryBackgroundColor = "#101731"
-textColor = "#E8ECF8"
+base = "light"
+primaryColor = "#006AA7"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF5FB"
+textColor = "#14293D"
 font = "sans serif"
-
-[server]
-headless = true

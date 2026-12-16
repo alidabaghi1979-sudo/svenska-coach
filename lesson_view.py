@@ -91,7 +91,7 @@ def _hover_html(text, variant_map):
             if tooltip:
                 out.append(
                     f'<span title="{html.escape(tooltip)}" '
-                    f'style="border-bottom:1px dotted #94A3C0; cursor:help;">{html.escape(part)}</span>'
+                    f'style="border-bottom:1px dotted #888; cursor:help;">{html.escape(part)}</span>'
                 )
                 continue
         out.append(html.escape(part))
@@ -237,7 +237,7 @@ def _render_karaoke(row, variant_map):
         rows_html.append(f'<p class="kline" dir="ltr"{attrs}>{prefix}{text_html}</p>')
 
     page = f"""
-    <div style="font-family: Inter, Vazirmatn, system-ui, sans-serif; color: #E8ECF8;">
+    <div style="font-family: inherit; color: inherit;">
       <audio id="kaudio" controls style="width:100%;" src="data:audio/mp3;base64,{b64}"></audio>
       <div id="ktext" style="direction:ltr; line-height:1.9; margin-top:10px; max-height:420px;
                               overflow-y:auto; padding:4px;">
@@ -246,9 +246,7 @@ def _render_karaoke(row, variant_map):
     </div>
     <style>
       .kline {{ transition: background-color .15s ease; padding:2px 4px; border-radius:4px; }}
-      .kline.active {{ background-color: rgba(124, 108, 255, 0.35); box-shadow: 0 0 0 1px rgba(124,108,255,.6); }}
-      body {{ margin:0; color:#E8ECF8; font-family: Inter, Vazirmatn, system-ui, sans-serif; background: transparent; }}
-      b {{ color:#A5B4FF; }}
+      .kline.active {{ background-color: rgba(255, 213, 79, 0.45); }}
     </style>
     <script>
       const audio = document.getElementById('kaudio');
