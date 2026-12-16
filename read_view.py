@@ -81,9 +81,9 @@ def analyze(text, look):
 
 
 _STYLE = {
-    "known": "background:#c8e6c9;color:#1b3a1e;",
-    "learning": "background:#fff59d;color:#4a3f00;",
-    "unknown": "border-bottom:2px dotted #888;",
+    "known": "background:rgba(34,197,94,.28);color:#BBF7D0;",
+    "learning": "background:rgba(250,204,21,.28);color:#FDE68A;",
+    "unknown": "border-bottom:2px dotted #94A3C0;",
 }
 
 
@@ -96,7 +96,7 @@ def render_html(tokens, highlight=None):
             continue
         style = _STYLE[kind]
         if highlight and _norm(txt) == highlight:
-            style += "outline:2px solid #e53935;"
+            style += "outline:2px solid #FB7185;"
         out.append(f'<span style="{style}border-radius:4px;padding:0 2px;">{e}</span>')
     return (
         '<div dir="ltr" style="font-size:1.15rem;line-height:2;text-align:left;">'

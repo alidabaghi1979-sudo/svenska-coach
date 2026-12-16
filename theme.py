@@ -150,6 +150,23 @@ audio { width: 100%; border-radius: 12px; color-scheme: dark; }
 [data-testid="stSidebar"] { background: var(--surface-solid); }
 [data-testid="stStatusWidget"] { border-radius: 14px; }
 
+/* ---------- تضمین خوانایی: رنگ‌ها صریح، مستقل از تم Streamlit ---------- */
+.stApp h1, .stApp h2, .stApp h3, .stApp h4, .stApp h5, .stApp h6 { color: var(--ink) !important; }
+.stApp p, .stApp label, .stApp li, .stApp summary, .stApp [data-testid="stMarkdownContainer"],
+.stApp [data-testid="stWidgetLabel"] p { color: var(--ink); }
+.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] p { color: var(--muted) !important; }
+[data-testid="stExpander"], [data-testid="stExpander"] details, [data-testid="stExpander"] summary,
+[data-testid="stExpanderDetails"], [data-testid="stForm"] {
+  background: rgba(16,23,49,.72) !important; color: var(--ink) !important;
+}
+[data-testid="stExpander"] summary p, [data-testid="stExpander"] summary span { color: var(--ink) !important; }
+[data-testid="stForm"] { border: 1px solid var(--line) !important; border-radius: var(--radius) !important; }
+div[data-baseweb="select"] *, div[data-baseweb="input"] * , .stTextArea textarea, .stTextInput input { color: var(--ink) !important; }
+div[data-baseweb="popover"] ul, div[data-baseweb="popover"] li { background: #121A36 !important; color: var(--ink) !important; }
+.stApp [data-testid="stMetricValue"], .stApp [data-testid="stMetricLabel"] { color: var(--ink) !important; }
+.stApp a { color: #8FB4FF; }
+.stApp code { background: rgba(255,255,255,.08); color: #C9D6FF; }
+
 /* ---------- موبایل ---------- */
 @media (max-width: 640px) {
   div[data-testid="stVerticalBlockBorderWrapper"] h3 { margin: 0; padding: 0; font-size: 1.05rem; }

@@ -29,13 +29,13 @@ def player(tracks, repeat=1, gap=4, loop=True, height=330, gap_factor=0):
 _TEMPLATE = """<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
- body{margin:0;font-family:system-ui,sans-serif;background:#F7FBFE;color:#14293D;text-align:center}
+ body{margin:0;font-family:system-ui,sans-serif;background:transparent;color:#E8ECF8;text-align:center}
  #label{white-space:pre-line;font-size:18px;margin:14px 8px 4px;min-height:48px;direction:auto}
- #status{font-size:14px;color:#5b6b7a;margin-bottom:10px;min-height:20px}
- #play{width:140px;height:140px;border-radius:50%;border:5px solid #FECC02;background:#006AA7;color:#fff;font-size:56px;box-shadow:0 4px 12px rgba(0,106,167,.35)}
+ #status{font-size:14px;color:#94A3C0;margin-bottom:10px;min-height:20px}
+ #play{width:140px;height:140px;border-radius:50%;border:3px solid rgba(255,255,255,.25);background:linear-gradient(135deg,#7C6CFF,#22D3EE);color:#fff;font-size:56px;box-shadow:0 0 28px rgba(124,108,255,.55)}
  .row{display:flex;justify-content:center;gap:14px;align-items:center;margin-top:14px}
- .sm{width:64px;height:64px;border-radius:50%;border:1.5px solid #006AA7;background:#fff;color:#006AA7;font-size:26px}
- select{background:#fff;color:#14293D;border:1.5px solid #006AA7;border-radius:8px;padding:8px;font-size:15px}
+ .sm{width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#E8ECF8;font-size:26px}
+ select{background:#121A36;color:#E8ECF8;border:1.5px solid rgba(255,255,255,.2);border-radius:8px;padding:8px;font-size:15px}
 </style></head><body>
 <div id="label">آماده</div><div id="status"></div>
 <button id="play">▶</button>
