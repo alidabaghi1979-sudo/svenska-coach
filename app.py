@@ -152,6 +152,11 @@ nav = st.radio(
 # نکته‌ی عملکردی: هر بخش فقط وقتی انتخاب شده کدش اجرا می‌شه (نه همه‌ی بخش‌ها هر بار)
 # که باعث می‌شه جابه‌جایی بین بخش‌ها سریع‌تر بشه (قبلاً با st.tabs هر ۵ بخش هر بار اجرا می‌شدن).
 
+# فعالیت‌های غیرکارتی که روز را برای استریک فعال می‌کنند (یک‌بار در هر روز/نشست)
+_ACT_NAV = {"pod": "پادکست", "listening": "شنیداری"}
+if nav in _ACT_NAV:
+    sh.log_activity(_ACT_NAV[nav])
+
 # ---------------- تب امروز ----------------
 
 DAILY_GOAL = 20  # کارت مرور در روز
@@ -216,8 +221,10 @@ def _home_cards():
             for d, c in zip(log["تاریخ"].astype(str), counts):
                 per_day[d[:10]] = per_day.get(d[:10], 0) + int(c)
 
+        act_days = sh.activity_days()
+
         def active(day):
-            return per_day.get(day.isoformat(), 0) > 0
+            return per_day.get(day.isoformat(), 0) > 0 or day.isoformat() in act_days
 
         one = datetime.timedelta(days=1)
         day = today if active(today) else today - one
@@ -226,10 +233,9 @@ def _home_cards():
             streak += 1
             day -= one
         active_days = []
-        for k, v in per_day.items():
+        for k in set(k for k, v in per_day.items() if v > 0) | set(act_days):
             try:
-                if v > 0:
-                    active_days.append(datetime.date.fromisoformat(k))
+                active_days.append(datetime.date.fromisoformat(k))
             except ValueError:
                 pass
         best = run = 0
@@ -248,6 +254,10 @@ def _home_cards():
         with st.container(border=True):
             st.markdown(f"### 🔥 {streak}")
             st.caption(f"روز پشت‌سرهم · بهترین: {max(best, streak)}")
+            if not active(today):
+                if st.button("✅ امروز مطالعه کردم", key="act_manual", use_container_width=True):
+                    sh.log_activity("دستی")
+                    st.rerun()
     with c2:
         with st.container(border=True):
             st.markdown(f"### 🎯 {min(today_count, DAILY_GOAL)}/{DAILY_GOAL}")
@@ -1076,6 +1086,7 @@ if nav == "progress":
         for d_str, cnt in zip(review_log_df["تاریخ"].astype(str), counts_series):
             daily_counts[d_str] = daily_counts.get(d_str, 0) + cnt
 
+    act_days_h = sh.activity_days()
     z = [[0] * N_WEEKS for _ in range(7)]
     hover = [[""] * N_WEEKS for _ in range(7)]
     for week in range(N_WEEKS):
@@ -1085,6 +1096,10 @@ if nav == "progress":
                 hover[wd][week] = ""
                 continue
             cnt = int(daily_counts.get(d.isoformat(), 0))
+            if cnt == 0 and d.isoformat() in act_days_h:
+                z[wd][week] = 1
+                hover[wd][week] = f"{d.isoformat()} ({WEEKDAY_LABELS_FA[wd]})<br>فعالیت: {act_days_h[d.isoformat()]}"
+                continue
             z[wd][week] = cnt
             hover[wd][week] = f"{d.isoformat()} ({WEEKDAY_LABELS_FA[wd]})<br>{cnt} کارت مرور شد"
 
@@ -1114,7 +1129,7 @@ if nav == "progress":
         paper_bgcolor="rgba(0,0,0,0)",
     )
     st.plotly_chart(heat_fig, use_container_width=True)
-    st.caption("هر خونه یه روزه؛ رنگ تیره‌تر یعنی تو اون روز کلمات بیشتری مرور کردی.")
+    st.caption("هر خونه یه روزه؛ رنگ تیره‌تر یعنی کارت بیشتری مرور کردی؛ خونه‌ی کم‌رنگ = روزی که فقط پادکست/شنیداری/مطالعه داشتی.")
 
 # ---------------- تب مربی ----------------
 if nav == "coach":

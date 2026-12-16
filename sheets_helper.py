@@ -18,6 +18,8 @@ SHEET_TABS = {
     "mina_fel": ["اولین_بار", "نوع_خطا", "غلط", "درست", "تعداد"],
     "progress": ["تاریخ", "موضوع", "درصد_فهم", "نکته"],
     "review_log": ["تاریخ", "تعداد_کارت", "تعداد_درست"],
+    # فعالیت‌های غیر از کارت (پادکست، شنیداری، مطالعه‌ی دستی…) — فقط برای فعال حساب شدن روز در استریک
+    "activity_log": ["تاریخ", "نوع", "جزئیات"],
     "pronunciation_log": ["تاریخ", "جمله", "نمره_کلی", "دقت", "روانی", "کامل_بودن", "کلمه‌های_ضعیف"],
     "coach_log": ["تاریخ", "نقش", "پیام"],
     "audio_log": ["تاریخ", "منبع", "عنوان", "مسیر_محلی", "رونوشت", "لینک_درایو"],
@@ -194,3 +196,38 @@ def increment_review_log(date_str, add_cards, add_correct):
                 return 0
         ws.update(range_name=f"B{row}:C{row}", values=[[_num(1) + int(add_cards), _num(2) + int(add_correct)]])
     read_tab.clear("review_log")
+
+
+def log_activity(kind, detail=""):
+    """
+    ثبت «امروز فعال بودم» در تب activity_log (برای استریک). هر نوع فعالیت در هر روز
+    فقط یک‌بار در هر نشست ثبت می‌شود تا شیت شلوغ نشود. خطا هرگز صفحه را خراب نمی‌کند.
+    """
+    import datetime
+    today = datetime.date.today().isoformat()
+    done = st.session_state.setdefault("_act_done", set())
+    key = (today, kind)
+    if key in done:
+        return False
+    try:
+        append_row("activity_log", [today, kind, detail])
+        read_tab.clear("activity_log")
+    except Exception:
+        return False
+    done.add(key)
+    return True
+
+
+def activity_days():
+    """مجموعه‌ی روزهایی (YYYY-MM-DD) که فعالیت غیرکارتی ثبت شده: activity_log + تب progress."""
+    days = {}
+    for tab, col in (("activity_log", "نوع"), ("progress", "موضوع")):
+        try:
+            df = read_tab(tab)
+        except Exception:
+            continue
+        if df.empty or "تاریخ" not in df.columns:
+            continue
+        for d, k in zip(df["تاریخ"].astype(str), df[col].astype(str) if col in df.columns else [""] * len(df)):
+            days.setdefault(d[:10], k)
+    return days
