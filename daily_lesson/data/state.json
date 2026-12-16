@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 37,
+  "last_lesson_id": 38,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 36
+    "vardag": 37
   },
   "history": [
     {
@@ -375,6 +375,16 @@
       "title": "Ny adress, nytt personbevis",
       "audio": "audio/0037_ny-adress-nytt-personbevis.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1USxF8pQzyvHvDylywQXn9wTpe6V28BgB"
+    },
+    {
+      "lesson_id": 38,
+      "date": "2026-12-16",
+      "source": "daily",
+      "topic_id": 11,
+      "topic": "Att öppna ett bankkonto och BankID",
+      "title": "Att öppna ett bankkonto och BankID",
+      "audio": "audio/0038_att-oppna-ett-bankkonto-och-bankid.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1SVgiwBDkKjQPGWrNwl4Mq2XVjME5MQ12"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"

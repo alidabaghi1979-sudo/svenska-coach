@@ -1,0 +1,124 @@
+{
+  "lesson_id": 38,
+  "title_sv": "Att öppna ett bankkonto och BankID",
+  "topic": "Att öppna ett bankkonto och BankID (vardag)",
+  "grammar_focus": {
+    "rule_name": "Reflexiva verb (sätta sig, logga in sig)",
+    "explanation_fa": "در زبان سوئدی برخی فعل‌ها «بازتابی» (reflexiva verb) هستند، یعنی فاعل کاری را روی خودش انجام می‌دهد، مثل sätta sig (نشستن) و logga in sig (وارد سیستم شدن). این فعل‌ها همیشه به یک ضمیر بازتابی نیاز دارند که با فاعل تغییر می‌کند: jag sätter mig، du sätter dig، han/hon sätter sig، vi sätter oss، ni sätter er، de sätter sig. همین الگو برای logga in sig هم صدق می‌کند: jag loggar in mig، du loggar in dig. یک اشتباه رایج برای فارسی‌زبانان این است که ضمیر بازتابی را حذف می‌کنند، چون در فارسی معمولاً نیازی به آن نیست (مثلاً فقط می‌گوییم «می‌نشینم»). اما در سوئدی باید حتماً ضمیر را بیاورید، وگرنه جمله ناقص یا نادرست می‌شود. ترتیب کلمات هم مهم است: فعل و ضمیر بازتابی معمولاً بلافاصله بعد از فاعل می‌آیند.",
+    "examples": [
+      {
+        "sv": "Sätt dig där borta.",
+        "fa": "آنجا بنشین."
+      },
+      {
+        "sv": "Jag sätter mig här.",
+        "fa": "من اینجا می‌نشینم."
+      },
+      {
+        "sv": "Loggar du in dig varje gång?",
+        "fa": "آیا هر بار وارد سیستم می‌شوی؟"
+      },
+      {
+        "sv": "Du ska logga in dig innan du betalar.",
+        "fa": "باید قبل از پرداخت وارد سیستم شوی."
+      },
+      {
+        "sv": "Vi slår oss ner och väntar.",
+        "fa": "ما می‌نشینیم و منتظر می‌مانیم."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "sätta sig (sätter, satte, satt)",
+      "word_class": "verb",
+      "translation_fa": "نشستن",
+      "example_sentence_sv": "Sätt dig där borta, så börjar vi direkt.",
+      "example_sentence_fa": "آنجا بنشین، تا فوراً شروع کنیم."
+    },
+    {
+      "word": "logga in sig (loggar, loggade, loggat)",
+      "word_class": "verb",
+      "translation_fa": "وارد سیستم شدن",
+      "example_sentence_sv": "Loggar du in dig varje gång du öppnar appen?",
+      "example_sentence_fa": "آیا هر بار که اپلیکیشن را باز می‌کنی وارد سیستم می‌شوی؟"
+    },
+    {
+      "word": "slå sig ner (slår, slog, slagit)",
+      "word_class": "verb",
+      "translation_fa": "نشستن، جا خوش کردن",
+      "example_sentence_sv": "Vill du slå dig ner några minuter till?",
+      "example_sentence_fa": "می‌خواهی چند دقیقه دیگر بنشینی؟"
+    },
+    {
+      "word": "ett bankkonto (bankkonton)",
+      "word_class": "substantiv",
+      "translation_fa": "حساب بانکی",
+      "example_sentence_sv": "Jag skulle vilja öppna ett bankkonto.",
+      "example_sentence_fa": "می‌خواستم یک حساب بانکی باز کنم."
+    },
+    {
+      "word": "en legitimation (legitimationer)",
+      "word_class": "substantiv",
+      "translation_fa": "کارت شناسایی",
+      "example_sentence_sv": "Nu behöver jag se din legitimation.",
+      "example_sentence_fa": "حالا باید کارت شناسایی‌ات را ببینم."
+    },
+    {
+      "word": "ett personnummer (personnummer)",
+      "word_class": "substantiv",
+      "translation_fa": "شماره ملی سوئدی",
+      "example_sentence_sv": "Har du ett personnummer?",
+      "example_sentence_fa": "آیا شماره ملی داری؟"
+    },
+    {
+      "word": "ett sparkonto (sparkonton)",
+      "word_class": "substantiv",
+      "translation_fa": "حساب پس‌انداز",
+      "example_sentence_sv": "Vi kan öppna ett sparkonto, om du vill.",
+      "example_sentence_fa": "اگر بخواهی می‌توانیم یک حساب پس‌انداز باز کنیم."
+    },
+    {
+      "word": "identifiera sig (identifierar, identifierade, identifierat)",
+      "word_class": "verb",
+      "translation_fa": "خود را شناسایی/احراز هویت کردن",
+      "example_sentence_sv": "Du använder BankID för att identifiera dig på internet.",
+      "example_sentence_fa": "از بنک‌آیدی برای احراز هویت خودت در اینترنت استفاده می‌کنی."
+    },
+    {
+      "word": "en nätbank (nätbanker)",
+      "word_class": "substantiv",
+      "translation_fa": "بانکداری اینترنتی",
+      "example_sentence_sv": "Du kan sätta igång med nätbanken direkt hemma.",
+      "example_sentence_fa": "می‌توانی مستقیم در خانه با بانکداری اینترنتی شروع کنی."
+    },
+    {
+      "word": "ett fingeravtryck (fingeravtryck)",
+      "word_class": "substantiv",
+      "translation_fa": "اثر انگشت",
+      "example_sentence_sv": "Du loggar in dig med kod eller med fingeravtryck.",
+      "example_sentence_fa": "با کد یا با اثر انگشت وارد سیستم می‌شوی."
+    },
+    {
+      "word": "en ansökan (ansökningar)",
+      "word_class": "substantiv",
+      "translation_fa": "درخواست‌نامه",
+      "example_sentence_sv": "Sedan fyller vi i en ansökan tillsammans.",
+      "example_sentence_fa": "سپس با هم یک درخواست‌نامه پر می‌کنیم."
+    },
+    {
+      "word": "enkel (enkelt, enkla)",
+      "word_class": "adjektiv",
+      "translation_fa": "ساده",
+      "example_sentence_sv": "Det var enklare än jag trodde.",
+      "example_sentence_fa": "آن ساده‌تر از چیزی بود که فکر می‌کردم."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkommen tillbaka! Idag ska vi lyssna på \"Att öppna ett bankkonto och BankID\". Situationen är att en man heter Daniel och han sitter på en bank i Malmö. Han ska öppna ett nytt bankkonto och skaffa BankID. En bankrådgivare som heter Linda hjälper honom. Lyssna noga, och kom ihåg: idag pratar vi om reflexiva verb, som \"sätta sig\" och \"logga in sig\".\n\n[paus]\n\nDANIEL: Hej! Jag skulle vilja öppna ett bankkonto, och jag behöver också BankID.\nLINDA: Hej, välkommen! Var snäll och sätt dig där borta, så börjar vi direkt.\nDANIEL: Tack. Var ska jag sätta mig, här eller där?\nLINDA: Du kan sätta dig precis här, framför datorn.\nDANIEL: Okej, jag sätter mig här då.\n\n[paus]\n\nLINDA: Bra. Nu behöver jag se din legitimation, och sedan fyller vi i en ansökan tillsammans.\nDANIEL: Här är mitt pass. Jag har just flyttat till Sverige, så jag har inget svenskt bankkonto ännu.\nLINDA: Ingen fara, det löser vi nu. Har du ett personnummer?\nDANIEL: Ja, jag fick det förra veckan.\nLINDA: Perfekt. Då kan vi öppna ett personkonto och ett sparkonto, om du vill.\nDANIEL: Ja tack, det låter bra. Och BankID, hur fungerar det?\n\n[paus]\n\nLINDA: BankID använder du för att identifiera dig på internet, till exempel när du loggar in på nätbanken eller betalar räkningar.\nDANIEL: Måste jag logga in mig varje gång jag öppnar appen?\nLINDA: Ja, du loggar in dig med din kod eller med fingeravtryck, beroende på din telefon.\nDANIEL: Och hur skaffar jag BankID idag?\nLINDA: Vi kan göra det direkt här. Du behöver bara ladda ner appen och sedan identifiera dig med ditt pass hos mig.\nDANIEL: Okej, jag laddar ner den nu. Ska jag sätta mig närmare dig?\nLINDA: Ja, flytta dig gärna hit, så ser jag skärmen också.\n\n[paus]\n\nDANIEL: Klart. Vad gör jag nu?\nLINDA: Nu skapar du en kod som du kommer ihåg, men som ingen annan kan gissa.\nDANIEL: Jag skriver den nu... klart! Fungerar det?\nLINDA: Ja, perfekt! Nu har du BankID. Kom ihåg att du alltid ska logga in dig innan du gör en betalning.\nDANIEL: Tack så mycket, det var enklare än jag trodde.\nLINDA: Ingen orsak! Vill du slå dig ner några minuter till, så skriver jag ut dina kontouppgifter?\nDANIEL: Ja gärna, jag slår mig ner här igen.\nLINDA: Bra. Om en liten stund är allt klart, och du kan sätta igång med nätbanken direkt hemma.\nDANIEL: Toppen, tack för all hjälp idag!\nLINDA: Varsågod! Lycka till med ditt nya konto och ditt BankID.\n\n[paus]\n\nBERÄTTARE: Nu ska vi titta på några viktiga fraser från samtalet. Först: \"sätt dig där borta\".\nBERÄTTARE: Sätt dig där borta.\n[paus]\nBERÄTTARE: Sedan: \"jag sätter mig här\".\nBERÄTTARE: Jag sätter mig här.\n[paus]\nBERÄTTARE: Vidare: \"loggar du in dig varje gång\".\nBERÄTTARE: Loggar du in dig varje gång.\n[paus]\nBERÄTTARE: Och: \"du ska logga in dig innan du betalar\".\nBERÄTTARE: Du ska logga in dig innan du betalar.\n[paus]\nBERÄTTARE: Till sist: \"slå dig ner några minuter till\".\nBERÄTTARE: Slå dig ner några minuter till.\n[paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatiken. Idag handlar det om reflexiva verb, till exempel \"sätta sig\" och \"logga in sig\". Ett reflexivt verb beskriver att subjektet gör något med sig själv. Verbet behöver alltid ett reflexivt pronomen, och pronomenet ändras efter subjektet. Till exempel: jag sätter mig, du sätter dig, han sätter sig, vi sätter oss, ni sätter er, de sätter sig. Samma mönster gäller för \"logga in sig\": jag loggar in mig, du loggar in dig, hon loggar in sig. Ett vanligt fel för den som talar persiska är att glömma pronomenet, eftersom persiska ofta inte behöver det på samma sätt. På svenska måste pronomenet alltid finnas med. Lyssna igen: \"Jag sätter mig här.\" \"Du loggar in dig med kod.\" \"Vi slår oss ner och väntar.\"\n\n[paus]\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss hur man öppnar ett bankkonto, skaffar BankID, och hur reflexiva verb fungerar på svenska. Öva gärna hemma: sätt dig ner, säg meningarna högt, och försök logga in dig i din egen nätbank om du har ett konto. Tack för idag, och vi hörs i morgon!",
+  "date": "2026-12-16",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0038_att-oppna-ett-bankkonto-och-bankid.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1SVgiwBDkKjQPGWrNwl4Mq2XVjME5MQ12",
+  "duration_sec": 342.6
+}
