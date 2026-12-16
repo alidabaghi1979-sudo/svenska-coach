@@ -11,23 +11,34 @@ _CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg: #F6F7F9;
-  --surface: #FFFFFF;
-  --ink: #0F172A;
-  --muted: #64748B;
-  --line: #E6E9EF;
-  --brand: #006AA7;
-  --brand-soft: #E8F2F9;
+  --bg: #070B18;
+  --surface: rgba(255,255,255,.045);
+  --surface-solid: #101731;
+  --ink: #E8ECF8;
+  --muted: #94A3C0;
+  --line: rgba(255,255,255,.10);
+  --brand: #7C6CFF;
+  --brand2: #22D3EE;
+  --brand-soft: rgba(124,108,255,.16);
   --accent: #FECC02;
-  --ok: #16A34A;
-  --radius: 16px;
-  --shadow: 0 1px 2px rgba(15,23,42,.04), 0 4px 16px rgba(15,23,42,.05);
+  --grad: linear-gradient(135deg, #7C6CFF 0%, #3B82F6 55%, #22D3EE 100%);
+  --radius: 18px;
+  --shadow: 0 8px 30px rgba(0,0,0,.35);
+  --glow: 0 0 22px rgba(124,108,255,.45);
 }
 
 html, body, [class*="css"], .stApp, button, input, textarea, select {
   font-family: 'Inter', 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', sans-serif !important;
 }
-.stApp { background: var(--bg); color: var(--ink); }
+.stApp {
+  color: var(--ink);
+  background:
+    radial-gradient(900px 500px at 12% -8%, rgba(124,108,255,.28), transparent 60%),
+    radial-gradient(800px 480px at 105% 8%, rgba(34,211,238,.18), transparent 60%),
+    radial-gradient(700px 500px at 50% 115%, rgba(59,130,246,.16), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
 header[data-testid="stHeader"] { background: transparent; }
 #MainMenu, footer { visibility: hidden; }
 
@@ -50,15 +61,15 @@ hr { border-color: var(--line) !important; margin: 1.4rem 0 !important; }
   gap: 12px; margin: 0 0 .9rem 0; }
 .sc-brand { display: flex; align-items: center; gap: 12px; }
 .sc-logo { width: 40px; height: 40px; border-radius: 12px; position: relative; overflow: hidden;
-  background: var(--brand); box-shadow: var(--shadow); flex: none; }
+  background: var(--grad); box-shadow: var(--glow); flex: none; }
 .sc-logo::before { content: ""; position: absolute; left: 0; right: 0; top: 17px; height: 6px;
   background: var(--accent); }
 .sc-logo::after { content: ""; position: absolute; top: 0; bottom: 0; left: 13px; width: 6px;
   background: var(--accent); }
-.sc-title { font-size: 1.35rem; font-weight: 700; line-height: 1.1; color: var(--ink); }
+.sc-title { font-size: 1.4rem; font-weight: 800; line-height: 1.1; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .sc-sub { font-size: .8rem; color: var(--muted); margin-top: 2px; }
 .sc-chip { display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: .78rem;
-  background: var(--surface); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  background: var(--surface); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; backdrop-filter: blur(10px); }
 
 /* ---------- ناوبری (نوار بخش‌ها) — هم نسخه‌ی جدید و هم قدیمی Streamlit ---------- */
 div[role="radiogroup"] { gap: 6px !important; flex-wrap: wrap; }
@@ -67,14 +78,14 @@ div[role="radiogroup"] label, label[data-testid="stRadioOption"] {
   padding: 7px 14px !important; margin: 0 !important; cursor: pointer;
   transition: all .15s ease; box-shadow: none; width: auto;
 }
-div[role="radiogroup"] label:hover { border-color: var(--brand); }
+div[role="radiogroup"] label:hover { border-color: var(--brand); background: var(--brand-soft); }
 /* دایره‌ی رادیو را پنهان کن */
 label[data-testid="stRadioOption"] > div > div:first-child,
 div[role="radiogroup"] > label > div:first-child:not(:only-child) { display: none !important; }
 div[role="radiogroup"] label p { font-size: .88rem; font-weight: 500; color: var(--muted); margin: 0; }
 div[role="radiogroup"] label:has(input:checked), label[data-testid="stRadioOption"][data-selected="true"] {
-  background: var(--brand) !important; border-color: var(--brand) !important;
-  box-shadow: 0 4px 12px rgba(0,106,167,.28);
+  background: var(--grad) !important; border-color: transparent !important;
+  box-shadow: var(--glow);
 }
 div[role="radiogroup"] label:has(input:checked) p,
 label[data-testid="stRadioOption"][data-selected="true"] p { color: #fff !important; font-weight: 600; }
@@ -88,6 +99,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
   border-color: var(--line) !important;
   border-radius: var(--radius) !important;
   box-shadow: var(--shadow);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
 }
 div[data-testid="stMetric"] {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -102,7 +114,7 @@ div[data-testid="stMetric"] {
 
 /* ---------- دکمه‌ها ---------- */
 .stButton > button, .stDownloadButton > button, [data-testid="stFormSubmitButton"] > button {
-  border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,.06); color: var(--ink);
   font-weight: 550; padding: .55rem 1rem; transition: all .15s ease; box-shadow: none;
 }
 .stButton > button:hover, .stDownloadButton > button:hover,
@@ -111,30 +123,31 @@ div[data-testid="stMetric"] {
 }
 .stButton > button[kind="primary"], [data-testid="stFormSubmitButton"] > button[kind="primary"],
 .stButton > button[data-testid="stBaseButton-primary"] {
-  background: var(--brand); border-color: var(--brand); color: #fff;
-  box-shadow: 0 4px 12px rgba(0,106,167,.25);
+  background: var(--grad); border-color: transparent; color: #fff;
+  box-shadow: var(--glow);
 }
 .stButton > button[kind="primary"]:hover,
 .stButton > button[data-testid="stBaseButton-primary"]:hover {
-  background: #005a8e; border-color: #005a8e; color: #fff;
+  filter: brightness(1.12); border-color: transparent; color: #fff;
 }
 .stButton > button:disabled { opacity: .45; }
 
 /* ---------- فیلدها ---------- */
 .stTextInput input, .stTextArea textarea, .stNumberInput input,
 div[data-baseweb="select"] > div, div[data-baseweb="input"] {
-  border-radius: 12px !important; border-color: var(--line) !important; background: var(--surface) !important;
+  border-radius: 12px !important; border-color: var(--line) !important; background: rgba(255,255,255,.06) !important; color: var(--ink) !important;
 }
 .stTextInput input:focus, .stTextArea textarea:focus { border-color: var(--brand) !important;
-  box-shadow: 0 0 0 3px rgba(0,106,167,.15) !important; }
+  box-shadow: 0 0 0 3px rgba(124,108,255,.25) !important; }
 
 /* ---------- جدول، پیام‌ها، پیشرفت ---------- */
 [data-testid="stDataFrame"], [data-testid="stTable"] { border-radius: 12px; overflow: hidden;
   border: 1px solid var(--line); }
-div[data-testid="stAlert"] { border-radius: 14px; border: 1px solid var(--line); }
-.stProgress > div > div > div > div { background: var(--brand); border-radius: 999px; }
-.stProgress > div > div > div { background: var(--line); border-radius: 999px; }
-audio { width: 100%; border-radius: 12px; }
+div[data-testid="stAlert"] { border-radius: 14px; border: 1px solid var(--line); background: var(--surface); backdrop-filter: blur(10px); }
+.stProgress > div > div > div > div { background: var(--grad); border-radius: 999px; }
+.stProgress > div > div > div { background: rgba(255,255,255,.10); border-radius: 999px; }
+audio { width: 100%; border-radius: 12px; color-scheme: dark; }
+[data-testid="stSidebar"] { background: var(--surface-solid); }
 [data-testid="stStatusWidget"] { border-radius: 14px; }
 
 /* ---------- موبایل ---------- */

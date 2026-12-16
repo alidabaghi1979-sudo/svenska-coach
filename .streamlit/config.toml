@@ -1,9 +1,11 @@
 # تم مینیمال و مدرن — رنگ اصلی آبیِ سوئدی، زمینه‌ی خاکستریِ روشن
-# (جزئیات ظاهر تو theme.py)
 [theme]
-base = "light"
-primaryColor = "#006AA7"
-backgroundColor = "#F6F7F9"
-secondaryBackgroundColor = "#FFFFFF"
-textColor = "#0F172A"
+base = "dark"
+primaryColor = "#7C6CFF"
+backgroundColor = "#070B18"
+secondaryBackgroundColor = "#101731"
+textColor = "#E8ECF8"
 font = "sans serif"
+
+[server]
+headless = true

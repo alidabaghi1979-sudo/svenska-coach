@@ -1110,8 +1110,8 @@ if nav == "progress":
             y=WEEKDAY_LABELS_FA,
             x=[f"هفته‌ی {i + 1}" for i in range(N_WEEKS)],
             colorscale=[
-                [0.0, "#E8EEF4"], [0.01, "#CFE6F5"], [0.35, "#7CB8E0"],
-                [0.65, "#2E86C1"], [1.0, "#006AA7"],
+                [0.0, "#1A2240"], [0.01, "#2B3568"], [0.35, "#4F5BD5"],
+                [0.65, "#7C6CFF"], [1.0, "#22D3EE"],
             ],
             zmin=0,
             xgap=3, ygap=3,
