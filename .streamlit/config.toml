@@ -1,8 +1,9 @@
-# تم آبی و زرد سوئدی — روشن و شاد
+# تم مینیمال و مدرن — رنگ اصلی آبیِ سوئدی، زمینه‌ی خاکستریِ روشن
+# (جزئیات ظاهر تو theme.py)
 [theme]
 base = "light"
 primaryColor = "#006AA7"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#EEF5FB"
-textColor = "#14293D"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
 font = "sans serif"

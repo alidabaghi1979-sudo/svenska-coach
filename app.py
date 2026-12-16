@@ -26,6 +26,7 @@ import read_view
 import lesson_view
 import quick_translate
 import sheets_helper as sh
+import theme
 import random
 import srs
 import theme_css
@@ -34,6 +35,7 @@ import weekly_report
 import word_audio
 
 st.set_page_config(page_title="Svenska Coach", page_icon="🇸🇪", layout="wide")
+theme.apply()
 theme_css.inject()
 
 # چرخه‌ی هفتگی تمرکز — دوشنبه=0 ... یکشنبه=6
@@ -129,8 +131,7 @@ def level_sort_key(level):
 
 today_focus = WEEKDAY_FOCUS[datetime.date.today().weekday()]
 
-st.title("🇸🇪 Svenska Coach")
-st.caption(f"Idag: {datetime.date.today().strftime('%Y-%m-%d')} — Fokus: {today_focus}")
+theme.header(today_focus)
 
 NAV_OPTIONS = {
     "today": "📅 Idag · امروز",
