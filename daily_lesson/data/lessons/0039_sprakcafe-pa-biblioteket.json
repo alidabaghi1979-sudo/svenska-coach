@@ -1,0 +1,117 @@
+{
+  "lesson_id": 39,
+  "title_sv": "Språkcafé på biblioteket",
+  "topic": "På biblioteket – låna böcker och språkcafé",
+  "grammar_focus": {
+    "rule_name": "Possessiva pronomen och sin/sitt/sina",
+    "explanation_fa": "در سوئدی برای مالکیت از ضمایر ملکی مثل min/mitt/mina (مال من)، din/ditt/dina (مال تو)، hans (مال او-مرد)، hennes (مال او-زن) و vår/vårt/våra (مال ما) استفاده می‌کنیم. انتخاب min/mitt/dina و غیره بستگی به جنس و تعداد اسم دارد نه به گوینده: en-ord می‌گیرند min/din/vår، ett-ord می‌گیرند mitt/ditt/vårt، و جمع می‌گیرد mina/dina/våra. نکته مهم: وقتی فاعل جمله مالک چیزی در همان جمله است، به‌جای hans/hennes/deras از sin/sitt/sina استفاده می‌کنیم، اما فقط برای مفعول همان جمله، نه برای فاعل خودش. مثلاً 'Erik lånar sin bok' یعنی اریک کتاب خودش را قرض می‌گیرد، اما 'Erik lånar hans bok' یعنی کتاب شخص دیگری را قرض می‌گیرد. این نکته برای فارسی‌زبانان سخت است چون در فارسی فرقی بین 'مال خودش' و 'مال او (دیگری)' در ساختار دستوری ایجاد نمی‌شود و معمولاً فقط می‌گوییم 'کتابش'. اشتباه رایج این است که زبان‌آموزان همیشه hans/hennes می‌نویسند حتی وقتی مالک همان فاعل جمله است.",
+    "examples": [
+      {
+        "sv": "Erik glömde sin bok hemma igen.",
+        "fa": "اریک دوباره کتاب خودش را خانه جا گذاشت."
+      },
+      {
+        "sv": "Hon tar med sina barn till språkcaféet.",
+        "fa": "او بچه‌های خودش را به کافه زبان می‌آورد."
+      },
+      {
+        "sv": "Är det här din bok eller min?",
+        "fa": "این کتاب مال توست یا مال من؟"
+      },
+      {
+        "sv": "Maria letar efter sitt lånekort i väskan.",
+        "fa": "ماریا دنبال کارت عضویت خودش در کیف می‌گردد."
+      },
+      {
+        "sv": "De pratar om sina favoritböcker varje vecka.",
+        "fa": "آن‌ها هر هفته درباره کتاب‌های موردعلاقه خودشان صحبت می‌کنند."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "ett lånekort (lånekort)",
+      "word_class": "substantiv",
+      "translation_fa": "کارت عضویت کتابخانه",
+      "example_sentence_sv": "Maria letar efter sitt lånekort i väskan.",
+      "example_sentence_fa": "ماریا دنبال کارت عضویت خودش در کیف می‌گردد."
+    },
+    {
+      "word": "ett språkcafé (språkcaféer)",
+      "word_class": "substantiv",
+      "translation_fa": "کافه زبان (جلسه گفتگوی زبانی)",
+      "example_sentence_sv": "Vi har språkcafé på biblioteket varje torsdag.",
+      "example_sentence_fa": "ما هر پنجشنبه در کتابخانه کافه زبان داریم."
+    },
+    {
+      "word": "låna (lånar, lånade, lånat)",
+      "word_class": "verb",
+      "translation_fa": "قرض گرفتن، امانت گرفتن",
+      "example_sentence_sv": "Erik lånar sin bok för andra gången.",
+      "example_sentence_fa": "اریک کتاب خودش را برای بار دوم قرض می‌گیرد."
+    },
+    {
+      "word": "lämna tillbaka (lämnar, lämnade, lämnat)",
+      "word_class": "verb",
+      "translation_fa": "پس دادن، برگرداندن",
+      "example_sentence_sv": "Du måste lämna tillbaka boken om tre veckor.",
+      "example_sentence_fa": "باید کتاب را تا سه هفته دیگر پس بدهی."
+    },
+    {
+      "word": "en förseningsavgift (förseningsavgifter)",
+      "word_class": "substantiv",
+      "translation_fa": "جریمه تأخیر",
+      "example_sentence_sv": "Får man förseningsavgift om man är sen?",
+      "example_sentence_fa": "اگر دیر کنی جریمه تأخیر می‌گیری؟"
+    },
+    {
+      "word": "en hylla (hyllor)",
+      "word_class": "substantiv",
+      "translation_fa": "قفسه",
+      "example_sentence_sv": "Deckarna står på hyllan där borta.",
+      "example_sentence_fa": "رمان‌های پلیسی روی آن قفسه آنجا هستند."
+    },
+    {
+      "word": "en deckare (deckare)",
+      "word_class": "substantiv",
+      "translation_fa": "رمان پلیسی/جنایی",
+      "example_sentence_sv": "Jag gillar att läsa deckare på kvällen.",
+      "example_sentence_fa": "من دوست دارم شب‌ها رمان پلیسی بخوانم."
+    },
+    {
+      "word": "bekant (bekant, bekanta)",
+      "word_class": "adjektiv",
+      "translation_fa": "آشنا",
+      "example_sentence_sv": "Det känns bekant, har vi träffats förut?",
+      "example_sentence_fa": "آشنا به نظر می‌رسد، قبلاً همدیگر را دیده‌ایم؟"
+    },
+    {
+      "word": "diskutera (diskuterar, diskuterade, diskuterat)",
+      "word_class": "verb",
+      "translation_fa": "بحث کردن، گفتگو کردن",
+      "example_sentence_sv": "De diskuterar sina favoritböcker varje vecka.",
+      "example_sentence_fa": "آن‌ها هر هفته درباره کتاب‌های موردعلاقه‌شان بحث می‌کنند."
+    },
+    {
+      "word": "en favoritbok (favoritböcker)",
+      "word_class": "substantiv",
+      "translation_fa": "کتاب مورد علاقه",
+      "example_sentence_sv": "Vad är din favoritbok just nu?",
+      "example_sentence_fa": "الان کتاب موردعلاقه‌ات چیست؟"
+    },
+    {
+      "word": "nyfiken (nyfiket, nyfikna)",
+      "word_class": "adjektiv",
+      "translation_fa": "کنجکاو",
+      "example_sentence_sv": "Jag är nyfiken på den nya boken du har.",
+      "example_sentence_fa": "من کنجکاوم درباره کتاب جدیدی که داری."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens avsnitt! Idag heter vårt avsnitt Språkcafé på biblioteket. Vi ska träffa Erik och Maria på biblioteket, där det är språkcafé idag. Lyssna noga!\n\nERIK: Hej! Är du också här för språkcaféet?\n\nMARIA: Ja, det stämmer. Jag kommer varje torsdag. Vänta lite, jag måste hitta mitt lånekort först.\n\nERIK: Jag har precis lämnat tillbaka mina böcker. Jag var faktiskt lite sen, så jag fick betala en förseningsavgift.\n\nMARIA: Åh nej, hur mycket kostade det?\n\nERIK: Bara tjugo kronor. Inte så farligt. Men nu ska jag låna en ny bok. Jag gillar deckare.\n\nMARIA: Jaha, deckare! Jag också, faktiskt. Jag letar efter sitt lånekort i min väska... vänta, jag menar mitt lånekort.\n\nERIK: [paus]\n\nERIK: Ingen fara, det händer mig också ibland. Har du hittat det?\n\nMARIA: Ja, här är det! Okej, vilka böcker ska vi hitta? Deckarna står på hyllan där borta, tror jag.\n\nERIK: Precis, jag ser dem. Titta, den här boken känns bekant. Har jag läst den förut?\n\nMARIA: Kanske det! Den är väldigt populär just nu. Jag tänker ta med min bok till språkcaféet och prata om den.\n\nERIK: Bra idé. Jag tar med min också. Förresten, vem brukar leda språkcaféet?\n\nMARIA: Det är Lena. Hon tar alltid med sina egna böcker och sina förslag. Hon är jättebra på att få alla att prata.\n\nERIK: Låter trevligt. Jag är lite nyfiken på vad vi ska diskutera idag.\n\nMARIA: Jag tror vi ska diskutera våra favoritböcker. Vad är din favoritbok just nu?\n\nERIK: Just nu? Nog den här deckaren jag håller på att läsa. Och din?\n\nMARIA: Min favoritbok är faktiskt en bok om svensk historia. Den är jättespännande.\n\nERIK: [paus]\n\nERIK: Okej, nu går vi till språkcaféet. Glöm inte ditt lånekort igen!\n\nMARIA: Haha, jag lovar! Och du, glöm inte din bok hemma nästa gång.\n\nERIK: Det ska jag försöka. Erik glömde sin bok hemma förra veckan, och det var inte så kul.\n\nMARIA: Ja, jag minns att du berättade det. Nu går vi, Lena väntar nog på oss.\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga fraser från samtalet. Först: \"Jag måste hitta mitt lånekort.\"\n[paus]\nSedan: \"Erik glömde sin bok hemma.\"\n[paus]\nOch: \"Hon tar alltid med sina egna böcker.\"\n[paus]\nVidare: \"Vad är din favoritbok just nu?\"\n[paus]\nOch till sist: \"Glöm inte ditt lånekort igen!\"\n[paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatiken idag: possessiva pronomen och orden sin, sitt och sina. På svenska använder vi min, mitt, mina när något tillhör mig. Vi säger min bok, mitt lånekort, mina böcker. Det beror på om ordet är en-ord, ett-ord eller plural. Samma sak med din, ditt, dina för dig, och vår, vårt, våra för oss.\n\nBERÄTTARE: Men det finns en speciell regel: när subjektet i meningen äger något, och det är samma mening, använder vi sin, sitt eller sina istället för hans, hennes eller deras. Till exempel: \"Erik lånar sin bok\" betyder att Erik lånar sin egen bok. Men om vi säger \"Erik lånar hans bok\" betyder det att Erik lånar någon annans bok, till exempel en väns bok. Ett annat exempel: \"Maria letar efter sitt lånekort\" betyder att hon letar efter sitt eget kort. Och: \"De diskuterar sina favoritböcker\" betyder att de pratar om sina egna favoritböcker, inte någon annans.\n\nBERÄTTARE: Det här är ofta svårt för den som talar persiska, eftersom vi på persiska bara säger \"کتابش\" utan att skilja mellan \"sin egen bok\" och \"hans bok\". Så kom ihåg: om ägaren är subjektet i samma mening, använd sin, sitt eller sina.\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss om biblioteket, språkcaféet, och den viktiga skillnaden mellan din, hans, hennes och sin, sitt, sina. Öva gärna genom att säga meningarna högt igen. Tack för idag, och vi hörs i morgon!",
+  "date": "2026-12-18",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0039_sprakcafe-pa-biblioteket.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1kDNRgl44ERy5UBCNDbbaqr8OAFgxFEfC",
+  "duration_sec": 326.6
+}

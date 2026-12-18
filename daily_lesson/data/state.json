@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 38,
+  "last_lesson_id": 39,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 37
+    "vardag": 38
   },
   "history": [
     {
@@ -385,6 +385,16 @@
       "title": "Att öppna ett bankkonto och BankID",
       "audio": "audio/0038_att-oppna-ett-bankkonto-och-bankid.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1SVgiwBDkKjQPGWrNwl4Mq2XVjME5MQ12"
+    },
+    {
+      "lesson_id": 39,
+      "date": "2026-12-18",
+      "source": "daily",
+      "topic_id": 12,
+      "topic": "På biblioteket – låna böcker och språkcafé",
+      "title": "Språkcafé på biblioteket",
+      "audio": "audio/0039_sprakcafe-pa-biblioteket.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1kDNRgl44ERy5UBCNDbbaqr8OAFgxFEfC"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
