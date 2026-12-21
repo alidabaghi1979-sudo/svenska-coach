@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 39,
+  "last_lesson_id": 40,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 38
+    "vardag": 39
   },
   "history": [
     {
@@ -395,6 +395,16 @@
       "title": "Språkcafé på biblioteket",
       "audio": "audio/0039_sprakcafe-pa-biblioteket.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1kDNRgl44ERy5UBCNDbbaqr8OAFgxFEfC"
+    },
+    {
+      "lesson_id": 40,
+      "date": "2026-12-21",
+      "source": "daily",
+      "topic_id": 13,
+      "topic": "Sortera sopor och återvinning i bostadsområdet",
+      "title": "Var ska det här ta vägen?",
+      "audio": "audio/0040_var-ska-det-har-ta-vagen.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1zK3uUEPAo0NdhTRNMv-eZLJRyEfdOrY6"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"

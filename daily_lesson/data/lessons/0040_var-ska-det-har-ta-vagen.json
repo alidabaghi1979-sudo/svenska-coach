@@ -1,0 +1,124 @@
+{
+  "lesson_id": 40,
+  "title_sv": "Var ska det här ta vägen?",
+  "topic": "Sortera sopor och återvinning i bostadsområdet",
+  "grammar_focus": {
+    "rule_name": "Prepositionsuttryck med verb (slänga i, lägga i/på, hänga upp, sätta upp)",
+    "explanation_fa": "در زبان سوئدی بسیاری از فعل‌ها همیشه همراه با یک حرف اضافه خاص استفاده می‌شوند و این ترکیب معنای خاصی می‌سازد. این ترکیب‌ها را باید به صورت یک واحد یاد بگیرید، چون تغییر حرف اضافه معنا را کاملاً عوض می‌کند. مثلاً «slänga i» یعنی چیزی را داخل یک ظرف یا کانتینر انداختن، اما «slänga på» وجود ندارد به همین معنا. «lägga i» یعنی چیزی را با دقت داخل چیزی گذاشتن (مثل شیشه در ظرف بازیافت)، در حالی که «lägga på» یعنی روی سطحی گذاشتن (مثل روی میز). «hänga upp» یعنی با قلاب یا چوب‌لباسی آویزان کردن، و «sätta upp» یعنی چیزی را به دیوار یا یخچال نصب یا چسباندن. ترتیب کلمات معمولاً فعل + حرف اضافه + مفعول + مکان است. یک اشتباه رایج فارسی‌زبانان این است که فقط فعل را می‌گویند و حرف اضافه را حذف می‌کنند، چون در فارسی این مفهوم معمولاً با یک فعل ساده بیان می‌شود، مثلاً «بنداز» به‌جای «slänga i».",
+    "examples": [
+      {
+        "sv": "Du ska slänga pappret i den blå containern.",
+        "fa": "باید کاغذ را در کانتینر آبی بیندازی."
+      },
+      {
+        "sv": "Glas ska du lägga i glasbehållaren.",
+        "fa": "شیشه را باید در ظرف بازیافت شیشه بگذاری."
+      },
+      {
+        "sv": "Du kan hänga upp kläderna på stället där borta.",
+        "fa": "می‌توانی لباس‌ها را آنجا روی آن جایگاه آویزان کنی."
+      },
+      {
+        "sv": "Jag ska sätta upp lappen på kylskåpet.",
+        "fa": "می‌خواهم یادداشت را روی یخچال بچسبانم."
+      },
+      {
+        "sv": "Matavfall ska du lägga i den bruna papperspåsen.",
+        "fa": "پس‌مانده غذا را باید در کیسه کاغذی قهوه‌ای بگذاری."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "slänga (slänger, slängde, slängt)",
+      "word_class": "verb",
+      "translation_fa": "انداختن، دور انداختن",
+      "example_sentence_sv": "Du ska slänga pappret i den blå containern.",
+      "example_sentence_fa": "باید کاغذ را در کانتینر آبی بیندازی."
+    },
+    {
+      "word": "lägga (lägger, lade, lagt)",
+      "word_class": "verb",
+      "translation_fa": "گذاشتن",
+      "example_sentence_sv": "Glas ska du lägga i glasbehållaren.",
+      "example_sentence_fa": "شیشه را باید در ظرف بازیافت شیشه بگذاری."
+    },
+    {
+      "word": "hänga upp (hänger upp, hängde upp, hängt upp)",
+      "word_class": "verb",
+      "translation_fa": "آویزان کردن",
+      "example_sentence_sv": "Du kan hänga upp dem på stället där borta.",
+      "example_sentence_fa": "می‌توانی آن‌ها را آنجا آویزان کنی."
+    },
+    {
+      "word": "sätta upp (sätter upp, satte upp, satt upp)",
+      "word_class": "verb",
+      "translation_fa": "نصب کردن، چسباندن",
+      "example_sentence_sv": "Jag ska sätta upp en lapp i köket.",
+      "example_sentence_fa": "می‌خواهم یک یادداشت در آشپزخانه نصب کنم."
+    },
+    {
+      "word": "en container (containrar)",
+      "word_class": "substantiv",
+      "translation_fa": "کانتینر",
+      "example_sentence_sv": "Den här containern är för plast.",
+      "example_sentence_fa": "این کانتینر برای پلاستیک است."
+    },
+    {
+      "word": "en glasbehållare (glasbehållare)",
+      "word_class": "substantiv",
+      "translation_fa": "ظرف بازیافت شیشه",
+      "example_sentence_sv": "Glas ska du lägga i glasbehållaren, utanför huset.",
+      "example_sentence_fa": "شیشه را باید بیرون ساختمان در ظرف بازیافت شیشه بگذاری."
+    },
+    {
+      "word": "matavfall",
+      "word_class": "substantiv",
+      "translation_fa": "پس‌مانده غذا",
+      "example_sentence_sv": "Matavfall ska du lägga i den bruna papperspåsen.",
+      "example_sentence_fa": "پس‌مانده غذا را باید در کیسه کاغذی قهوه‌ای بگذاری."
+    },
+    {
+      "word": "restavfall",
+      "word_class": "substantiv",
+      "translation_fa": "زباله باقی‌مانده (غیرقابل بازیافت)",
+      "example_sentence_sv": "Restavfall slänger du i den svarta tunnan.",
+      "example_sentence_fa": "زباله باقی‌مانده را در سطل سیاه بینداز."
+    },
+    {
+      "word": "en tunna (tunnor)",
+      "word_class": "substantiv",
+      "translation_fa": "سطل زباله بزرگ",
+      "example_sentence_sv": "Sedan slänger du påsen i den bruna tunnan.",
+      "example_sentence_fa": "بعد کیسه را در سطل قهوه‌ای بینداز."
+    },
+    {
+      "word": "sortera (sorterar, sorterade, sorterat)",
+      "word_class": "verb",
+      "translation_fa": "دسته‌بندی کردن، جدا کردن",
+      "example_sentence_sv": "Man ska sortera: matavfall för sig, restavfall för sig.",
+      "example_sentence_fa": "باید جدا کرد: پس‌مانده غذا جدا، زباله باقی‌مانده جدا."
+    },
+    {
+      "word": "en galge (galgar)",
+      "word_class": "substantiv",
+      "translation_fa": "چوب‌لباسی",
+      "example_sentence_sv": "Ska jag bara hänga upp den på galgen?",
+      "example_sentence_fa": "فقط باید آن را روی چوب‌لباسی آویزان کنم؟"
+    },
+    {
+      "word": "full (fullt, fulla)",
+      "word_class": "adjektiv",
+      "translation_fa": "پر",
+      "example_sentence_sv": "Den ser full ut.",
+      "example_sentence_fa": "به نظر پر می‌رسد."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till svenska podden! Idag heter avsnittet \"Var ska det här ta vägen?\". Situationen är: det är flyttdags för Erik, och han och grannen Lina står vid återvinningsrummet i källaren med massor av skräp. Lyssna noga!\n\nERIK: Hej Lina! Oj, vad mycket du bär på.\nLINA: Ja, jag har städat hela lägenheten. Jag vet faktiskt inte var jag ska slänga allt det här.\nERIK: Vad har du i den där påsen?\nLINA: Gamla tidningar och kartonger. Jag tänkte slänga dem i containern för papper, men den ser full ut.\nERIK: Nej, titta, du ska slänga pappret i den blå containern där borta, inte i den här. Den här är för plast.\nLINA: Jaha, tack! Och de här glasflaskorna, var ska jag göra av dem?\nERIK: Glas ska du lägga i glasbehållaren, utanför huset. Det finns en för färgat glas och en för ofärgat.\nLINA: [paus]\nLINA: Okej. Och batterier? Jag har hittat gamla batterier i en låda.\nERIK: Batterier ska du lägga i den lilla röda lådan vid dörren, se du?\nLINA: Ja, jag ser den nu. Vad bra att det finns en särskild låda för det.\nERIK: Och om du har kläder du inte vill ha kvar, kan du hänga upp dem på stället där borta, för second hand.\nLINA: Jag har faktiskt en gammal jacka. Ska jag bara hänga upp den på galgen?\nERIK: Precis, du hänger upp den på stället, så hämtar second hand-butiken den senare.\nLINA: [paus]\nLINA: Och matavfallet? Jag har en hel påse med matrester.\nERIK: Matavfall ska du lägga i den bruna papperspåsen, och sedan slänger du påsen i den bruna tunnan.\nLINA: Jag trodde man skulle slänga allt i samma tunna.\nERIK: Nej, nej, det blir fel! Man ska sortera: matavfall för sig, restavfall för sig.\nLINA: Vad är restavfall då?\nERIK: Det är sånt som inte går att återvinna, till exempel smutsigt papper eller trasiga saker. Det slänger du i den svarta tunnan.\nLINA: Jaha, nu förstår jag bättre. Tack för hjälpen, Erik!\nERIK: Ingen fara! Det tog mig också lång tid att lära mig det här när jag flyttade hit.\nLINA: Jag ska skriva en lapp och sätta upp den i köket, så jag kommer ihåg.\nERIK: Bra idé! Du kan sätta upp den på kylskåpet, så ser du den varje dag.\nLINA: [paus]\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga uttryck från samtalet. Först: \"slänga i containern\".\nBERÄTTARE: Slänga i containern.\nBERÄTTARE: [paus]\nBERÄTTARE: Sedan: \"lägga i glasbehållaren\".\nBERÄTTARE: Lägga i glasbehållaren.\nBERÄTTARE: [paus]\nBERÄTTARE: Vidare: \"hänga upp på stället\".\nBERÄTTARE: Hänga upp på stället.\nBERÄTTARE: [paus]\nBERÄTTARE: Och: \"sätta upp på kylskåpet\".\nBERÄTTARE: Sätta upp på kylskåpet.\nBERÄTTARE: [paus]\nBERÄTTARE: Till sist: \"lägga i den bruna papperspåsen\".\nBERÄTTARE: Lägga i den bruna papperspåsen.\nBERÄTTARE: [paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatiken. I dagens avsnitt har vi använt prepositionsuttryck som \"slänga i\", \"lägga på\" och \"hänga upp\". Dessa är verb som alltid används tillsammans med en preposition, och tillsammans får de en speciell betydelse. Till exempel betyder \"slänga i\" att man kastar något in i något, som en container eller en tunna. \"Lägga i\" betyder att man placerar något försiktigt inuti något, till exempel glas i en behållare. \"Hänga upp\" betyder att man sätter upp något med en krok eller galge, till exempel kläder. Och \"sätta upp\" betyder att man fäster något på en vägg eller ett kylskåp, till exempel en lapp. Observera att prepositionen ändrar betydelsen av verbet. \"Lägga i\" och \"lägga på\" är inte samma sak! Till exempel: \"Jag lägger glaset i behållaren\" men \"Jag lägger lappen på bordet\". Ett vanligt fel är att använda fel preposition, eller att glömma prepositionen helt, eftersom man på persiska ofta uttrycker detta med bara ett verb.\n\nBERÄTTARE: Bra jobbat idag! Vi har lärt oss hur man sorterar sopor i ett svenskt bostadsområde, och vi har övat på prepositionsuttryck som \"slänga i\", \"lägga i\", \"hänga upp\" och \"sätta upp\". Kom ihåg att öva på att säga meningarna högt hemma. Vi hörs i morgon!",
+  "date": "2026-12-21",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0040_var-ska-det-har-ta-vagen.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1zK3uUEPAo0NdhTRNMv-eZLJRyEfdOrY6",
+  "duration_sec": 324.1
+}
