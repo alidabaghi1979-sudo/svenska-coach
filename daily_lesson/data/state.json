@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 40,
+  "last_lesson_id": 41,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 39
+    "vardag": 40
   },
   "history": [
     {
@@ -405,6 +405,16 @@
       "title": "Var ska det här ta vägen?",
       "audio": "audio/0040_var-ska-det-har-ta-vagen.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1zK3uUEPAo0NdhTRNMv-eZLJRyEfdOrY6"
+    },
+    {
+      "lesson_id": 41,
+      "date": "2026-12-23",
+      "source": "daily",
+      "topic_id": 14,
+      "topic": "Tvättstugan och bokningslistan",
+      "title": "Tvättstugan och bokningslistan",
+      "audio": "audio/0041_tvattstugan-och-bokningslistan.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1CX7El1v02PXxatlonWNd0-nEMZUs-OSx"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"

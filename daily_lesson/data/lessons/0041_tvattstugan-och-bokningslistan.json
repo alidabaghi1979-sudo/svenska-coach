@@ -1,0 +1,117 @@
+{
+  "lesson_id": 41,
+  "title_sv": "Tvättstugan och bokningslistan",
+  "topic": "vardag",
+  "grammar_focus": {
+    "rule_name": "Tidsuttryck: för...sedan / om... / i morgon / på + veckodag",
+    "explanation_fa": "در سوئدی برای صحبت درباره‌ی زمان نسبت به «اکنون» از عبارات خاصی استفاده می‌کنیم. برای اتفاقاتی که در گذشته رخ داده‌اند از ساختار «for ... sedan» استفاده می‌شود، مثل «för tre dagar sedan» (سه روز پیش). نکته‌ی مهم این است که کلمه‌ی «sedan» همیشه در پایان عبارت می‌آید، نه ابتدای آن. برای اتفاقاتی که در آینده نزدیک رخ خواهند داد از «om» استفاده می‌کنیم، مثل «om en vecka» (یک هفته‌ی دیگر). یک اشتباه رایج زبان‌آموزان فارسی‌زبان این است که «för» و «om» را با هم اشتباه می‌گیرند، چون در فارسی هر دو معمولاً با کلماتی مثل «پیش» یا «دیگر» بیان می‌شوند و تشخیص جهت زمانی از روی حرف اضافه دشوارتر است. همچنین برای روزهای نزدیک از «i morgon» (فردا) و «på + نام روز هفته» مثل «på lördag» (جمعه‌ی آینده/روز شنبه) استفاده می‌شود.",
+    "examples": [
+      {
+        "sv": "Jag flyttade in för tre dagar sedan.",
+        "fa": "من سه روز پیش اسباب‌کشی کردم."
+      },
+      {
+        "sv": "I morgon är passet klockan åtta till elva ledigt.",
+        "fa": "فردا نوبت ساعت هشت تا یازده خالی است."
+      },
+      {
+        "sv": "På lördag finns ett pass efter lunch.",
+        "fa": "روز شنبه یک نوبت بعد از ناهار وجود دارد."
+      },
+      {
+        "sv": "Jag bokade min tid för en vecka sedan.",
+        "fa": "من نوبتم را یک هفته پیش رزرو کردم."
+      },
+      {
+        "sv": "Om en vecka blir det den tjugoandra.",
+        "fa": "یک هفته‌ی دیگر می‌شود بیست و دوم."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "en tvättstuga (tvättstugor)",
+      "word_class": "substantiv",
+      "translation_fa": "اتاق لباسشویی مشترک",
+      "example_sentence_sv": "Jag förstår inte riktigt hur man bokar tvättstugan.",
+      "example_sentence_fa": "من واقعاً نمی‌فهمم چطور باید اتاق لباسشویی را رزرو کرد."
+    },
+    {
+      "word": "en bokningslista (bokningslistor)",
+      "word_class": "substantiv",
+      "translation_fa": "لیست رزرو",
+      "example_sentence_sv": "Du skriver ditt lägenhetsnummer på listan som hänger där borta.",
+      "example_sentence_fa": "شماره‌ی آپارتمانت را روی لیستی که آن طرف آویزان است بنویس."
+    },
+    {
+      "word": "ett pass (pass)",
+      "word_class": "substantiv",
+      "translation_fa": "نوبت/شیفت (زمانی)",
+      "example_sentence_sv": "Det finns tre pass varje dag.",
+      "example_sentence_fa": "هر روز سه نوبت وجود دارد."
+    },
+    {
+      "word": "boka (bokar, bokade, bokat)",
+      "word_class": "verb",
+      "translation_fa": "رزرو کردن",
+      "example_sentence_sv": "Jag bokade min tid för en vecka sedan.",
+      "example_sentence_fa": "من نوبتم را یک هفته پیش رزرو کردم."
+    },
+    {
+      "word": "flytta in (flyttar in, flyttade in, flyttat in)",
+      "word_class": "verb",
+      "translation_fa": "اسباب‌کشی کردن (به داخل)",
+      "example_sentence_sv": "Jag flyttade in för tre dagar sedan.",
+      "example_sentence_fa": "من سه روز پیش اسباب‌کشی کردم."
+    },
+    {
+      "word": "ledig (ledigt, lediga)",
+      "word_class": "adjektiv",
+      "translation_fa": "خالی/آزاد (زمان)",
+      "example_sentence_sv": "I morgon är passet klockan åtta till elva ledigt.",
+      "example_sentence_fa": "فردا نوبت ساعت هشت تا یازده خالی است."
+    },
+    {
+      "word": "i förväg",
+      "word_class": "fras",
+      "translation_fa": "از قبل، پیشاپیش",
+      "example_sentence_sv": "Folk bokar ofta långt i förväg.",
+      "example_sentence_fa": "مردم اغلب خیلی زود از قبل رزرو می‌کنند."
+    },
+    {
+      "word": "städa (städar, städade, städat)",
+      "word_class": "verb",
+      "translation_fa": "تمیز کردن",
+      "example_sentence_sv": "Man måste städa efter sig, annars blir grannarna arga.",
+      "example_sentence_fa": "باید بعد از خود تمیز کرد، وگرنه همسایه‌ها عصبانی می‌شوند."
+    },
+    {
+      "word": "missa (missar, missade, missat)",
+      "word_class": "verb",
+      "translation_fa": "از دست دادن (نوبت/زمان)",
+      "example_sentence_sv": "Om du missar din bokade tid, måste du vänta till nästa lediga pass.",
+      "example_sentence_fa": "اگر نوبت رزرو شده‌ات را از دست بدهی، باید تا نوبت خالی بعدی صبر کنی."
+    },
+    {
+      "word": "smutstvätt (smutstvätt)",
+      "word_class": "substantiv",
+      "translation_fa": "لباس‌های کثیف",
+      "example_sentence_sv": "Då slipper du oroa dig för smutstvätt igen.",
+      "example_sentence_fa": "آن وقت دیگر لازم نیست نگران لباس‌های کثیف باشی."
+    },
+    {
+      "word": "noga",
+      "word_class": "adjektiv",
+      "translation_fa": "دقیق، مواظب",
+      "example_sentence_sv": "Jag ska vara noga, jag lovar.",
+      "example_sentence_fa": "قول می‌دهم دقیق و مواظب باشم."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till svenska podden! Idag heter lektionen \"Tvättstugan och bokningslistan\". Situationen är vanlig i Sverige: man bor i ett hyreshus och måste boka tid i den gemensamma tvättstugan. Dagens personer heter Erik och Nadia. Nadia har precis flyttat in och förstår inte bokningslistan. Lyssna noga!\n\nERIK: Hej! Du är ny i huset, eller hur? Jag heter Erik, jag bor på andra våningen.\n\nNADIA: Ja, jag flyttade in för tre dagar sedan. Jag heter Nadia. Jag förstår inte riktigt hur man bokar tvättstugan.\n\nERIK: Ingen fara, det är lätt. Du skriver ditt lägenhetsnummer på listan som hänger där borta, bredvid dörren.\n\nNADIA: Okej. Men vilka tider finns det?\n\nERIK: Det finns tre pass varje dag. Till exempel, i morgon är passet klockan åtta till elva ledigt. Du kan ta det.\n\nNADIA: I morgon passar bra för mig faktiskt. Men jag har också mycket tvätt just nu, kan jag tvätta idag också?\n\nERIK: Idag är allt bokat, tyvärr. Men vänta... på lördag finns ett pass efter lunch, klockan tolv till femton. Det är ledigt.\n\nNADIA: Perfekt, jag tar den tiden på lördag. Och om jag glömmer boka nästa gång?\n\nERIK: Då får du vänta. Folk bokar ofta långt i förväg. Jag till exempel bokade min tid för en vecka sedan, för jag visste att jag skulle ha gäster.\n\nNADIA: Smart. Hur länge får man ha tvättstugan?\n\nERIK: Tre timmar per pass. Och man måste städa efter sig, annars blir grannarna arga.\n\nNADIA: Haha, jag förstår. Förresten, jag såg att någon hade bokat tvättstugan om en vecka, på en söndag. Är det långt i förväg?\n\nERIK: Nej, det är helt normalt. Jag bokar ofta en vecka i förväg, särskilt om det är helg. Folk är noga med listan här.\n\nNADIA: Okej, jag ska skriva mitt namn nu. Vänta, vilket datum är det idag?\n\nERIK: Idag är det den femtonde. Så om en vecka blir det den tjugoandra.\n\nNADIA: Bra, då bokar jag ett pass den tjugoandra också, på förmiddagen.\n\nERIK: Smart tänkt! Då slipper du oroa dig för smutstvätt igen.\n\nNADIA: Tack så mycket för hjälpen, Erik. Nu förstår jag systemet mycket bättre.\n\nERIK: Ingen orsak! Och kom ihåg, om du missar din bokade tid, måste du vänta till nästa lediga pass. Det kan ta flera dagar.\n\nNADIA: Jag ska vara noga, jag lovar. Tack igen!\n\nBERÄTTARE: Bra jobbat! Nu ska vi repetera några viktiga uttryck från samtalet. Lyssna och upprepa.\n\nBERÄTTARE: Första uttrycket: \"jag flyttade in för tre dagar sedan\".\n[paus]\n\nBERÄTTARE: Andra uttrycket: \"i morgon är passet ledigt\".\n[paus]\n\nBERÄTTARE: Tredje uttrycket: \"på lördag finns ett pass efter lunch\".\n[paus]\n\nBERÄTTARE: Fjärde uttrycket: \"jag bokade min tid för en vecka sedan\".\n[paus]\n\nBERÄTTARE: Femte uttrycket: \"om en vecka blir det den tjugoandra\".\n[paus]\n\nBERÄTTARE: Bra! Nu pratar vi lite om grammatiken idag, nämligen tidsuttryck. På svenska använder vi olika småord för att prata om tid i förhållande till nu.\n\nBERÄTTARE: Om något har hänt i det förflutna, alltså i dåtid, säger vi \"för... sedan\". Till exempel: \"jag flyttade in för tre dagar sedan\", eller \"han bokade tiden för en vecka sedan\". Ordet \"sedan\" kommer sist i meningen.\n\nBERÄTTARE: Om något ska hända snart i framtiden, säger vi \"om...\". Till exempel: \"om en vecka har jag gäster\", eller \"vi möts om tre dagar\". Lägg märke till att \"för\" blir \"om\" när vi pratar om framtiden istället för dåtid.\n\nBERÄTTARE: Vi använder också korta uttryck som \"i morgon\" för nästa dag, och \"på lördag\" för en specifik veckodag som kommer snart. Till exempel: \"i morgon är passet ledigt\", eller \"på lördag finns ett pass efter lunch\".\n\nBERÄTTARE: Ett vanligt misstag är att blanda ihop \"för\" och \"om\". Kom ihåg: dåtid använder \"för... sedan\", framtid använder \"om...\".\n\nBERÄTTARE: Bra jobbat idag! Vi har pratat om tvättstugan, bokningslistan, och tidsuttryck som \"i morgon\", \"på lördag\", \"om en vecka\" och \"för två dagar sedan\". Öva gärna genom att själv berätta när du senast tvättade, och när du ska tvätta nästa gång. Tack för att ni lyssnade, vi hörs i morgon!\n",
+  "date": "2026-12-23",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0041_tvattstugan-och-bokningslistan.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1CX7El1v02PXxatlonWNd0-nEMZUs-OSx",
+  "duration_sec": 339.3
+}
