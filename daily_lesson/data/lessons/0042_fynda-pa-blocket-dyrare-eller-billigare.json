@@ -1,0 +1,124 @@
+{
+  "lesson_id": 42,
+  "title_sv": "Fynda på Blocket: dyrare eller billigare?",
+  "topic": "Köpa begagnat på Blocket och Marketplace - jämföra priser och skick på en begagnad cykel",
+  "grammar_focus": {
+    "rule_name": "Komparation av adjektiv (positiv, komparativ, superlativ)",
+    "explanation_fa": "در زبان سوئدی صفت‌ها برای مقایسه تغییر شکل می‌دهند، درست مثل فارسی که می‌گوییم «ارزان، ارزان‌تر، ارزان‌ترین». قانون معمول این است که به صفت پسوند -are برای حالت تفضیلی (comparative) و -ast برای حالت عالی (superlative) اضافه می‌کنیم: billig → billigare → billigast. برخی صفت‌های پرکاربرد اما نامنظم هستند و باید حفظ شوند، مثل bra → bättre → bäst یا gammal → äldre → äldst. نکته مهم برای فارسی‌زبانان: در سوئدی هنگام مقایسه دو چیز از کلمه «än» (به معنای «از») استفاده می‌شود، نه «که» یا «از آن»: 'Den här cykeln är billigare än den andra' یعنی 'این دوچرخه ارزان‌تر است از آن یکی'. اشتباه رایج این است که فارسی‌زبانان کلمه än را فراموش می‌کنند یا به جای آن som می‌گذارند. همچنین در حالت عالی معمولاً از حرف تعریف معین استفاده می‌شود: den billigaste، det bästa.",
+    "examples": [
+      {
+        "sv": "Den här cykeln är billigare än den där.",
+        "fa": "این دوچرخه ارزان‌تر است از آن یکی."
+      },
+      {
+        "sv": "Vilken är billigast av dem här tre?",
+        "fa": "کدام یک از این سه تا ارزان‌ترین است؟"
+      },
+      {
+        "sv": "Min gamla cykel var bättre än den här, faktiskt.",
+        "fa": "دوچرخه قدیمی من در واقع بهتر از این بود."
+      },
+      {
+        "sv": "Det här är den finaste cykeln jag har sett på Blocket.",
+        "fa": "این بهترین (زیباترین) دوچرخه‌ای است که در بلاکت دیده‌ام."
+      },
+      {
+        "sv": "Säljaren ville ha mer pengar, men jag hittade en billigare på Marketplace.",
+        "fa": "فروشنده پول بیشتری می‌خواست، اما من یکی ارزان‌تر در مارکت‌پلیس پیدا کردم."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "begagnad (begagnat, begagnade)",
+      "word_class": "adjektiv",
+      "translation_fa": "دست دوم، استفاده شده",
+      "example_sentence_sv": "Jag vill köpa en begagnad cykel, inte en ny.",
+      "example_sentence_fa": "من می‌خواهم یک دوچرخه دست دوم بخرم، نه یک دوچرخه نو."
+    },
+    {
+      "word": "skicket (skick)",
+      "word_class": "substantiv",
+      "translation_fa": "وضعیت، حالت (کالا)",
+      "example_sentence_sv": "Hur är skicket på cykeln egentligen?",
+      "example_sentence_fa": "وضعیت دوچرخه واقعاً چطور است؟"
+    },
+    {
+      "word": "pruta (prutar, prutade, prutat)",
+      "word_class": "verb",
+      "translation_fa": "چانه زدن سر قیمت",
+      "example_sentence_sv": "Kan man pruta lite på priset?",
+      "example_sentence_fa": "می‌شود کمی روی قیمت چانه زد؟"
+    },
+    {
+      "word": "ett bud (bud)",
+      "word_class": "substantiv",
+      "translation_fa": "پیشنهاد قیمت",
+      "example_sentence_sv": "Jag kan lägga ett bud på femhundra kronor.",
+      "example_sentence_fa": "می‌توانم یک پیشنهاد پانصد کرونی بدهم."
+    },
+    {
+      "word": "en rost (roster)",
+      "word_class": "substantiv",
+      "translation_fa": "زنگ‌زدگی",
+      "example_sentence_sv": "Det finns lite rost på ramen, ser jag.",
+      "example_sentence_fa": "می‌بینم که روی فریم کمی زنگ‌زدگی هست."
+    },
+    {
+      "word": "dyr (dyrt, dyra)",
+      "word_class": "adjektiv",
+      "translation_fa": "گران",
+      "example_sentence_sv": "Tre tusen kronor är för dyrt för en gammal cykel.",
+      "example_sentence_fa": "سه هزار کرون برای یک دوچرخه قدیمی خیلی گران است."
+    },
+    {
+      "word": "billig (billigt, billiga)",
+      "word_class": "adjektiv",
+      "translation_fa": "ارزان",
+      "example_sentence_sv": "Den här cykeln är billigare än den andra.",
+      "example_sentence_fa": "این دوچرخه از آن یکی ارزان‌تر است."
+    },
+    {
+      "word": "hämta (hämtar, hämtade, hämtat)",
+      "word_class": "verb",
+      "translation_fa": "بردن، تحویل گرفتن",
+      "example_sentence_sv": "Kan jag hämta cykeln i kväll?",
+      "example_sentence_fa": "می‌توانم امشب دوچرخه را بیاورم (تحویل بگیرم)؟"
+    },
+    {
+      "word": "en annons (annonser)",
+      "word_class": "substantiv",
+      "translation_fa": "آگهی",
+      "example_sentence_sv": "Jag såg din annons på Blocket igår.",
+      "example_sentence_fa": "دیروز آگهی تو را در بلاکت دیدم."
+    },
+    {
+      "word": "en växel (växlar)",
+      "word_class": "substantiv",
+      "translation_fa": "دنده (دوچرخه)",
+      "example_sentence_sv": "Fungerar alla växlar bra på cykeln?",
+      "example_sentence_fa": "آیا همه دنده‌های دوچرخه خوب کار می‌کنند؟"
+    },
+    {
+      "word": "fin (fint, fina)",
+      "word_class": "adjektiv",
+      "translation_fa": "خوب، شیک، زیبا",
+      "example_sentence_sv": "Det här är den finaste cykeln jag har sett.",
+      "example_sentence_fa": "این بهترین دوچرخه‌ای است که دیده‌ام."
+    },
+    {
+      "word": "swisha (swishar, swishade, swishat)",
+      "word_class": "verb",
+      "translation_fa": "پرداخت کردن از طریق سوییش",
+      "example_sentence_sv": "Jag kan swisha pengarna direkt.",
+      "example_sentence_fa": "می‌توانم پول را فوراً از طریق سوییش بفرستم."
+    }
+  ],
+  "audio_script": "BERÄTTARE: Hej och välkomna till dagens avsnitt! Idag heter avsnittet \"Fynda på Blocket: dyrare eller billigare?\" Vi ska träffa Erik, som vill köpa en begagnad cykel, och Lisa, som säljer sin gamla cykel på Blocket. Lyssna noga på hur de jämför priser och skick.\n\nERIK: Hej, är det du som säljer cykeln? Jag såg din annons på Blocket igår.\n\nLISA: Ja, det är jag. Du är Erik, va? Vi skrev några meddelanden.\n\nERIK: Just det. Cykeln ser fin ut på bilderna. Hur är skicket egentligen?\n\nLISA: Den är i bra skick, tycker jag. Jag har haft den i tre år, men den är mycket bättre än min gamla cykel som jag hade innan.\n\nERIK: Okej. Fungerar alla växlar bra?\n\nLISA: Ja, alla sju växlar fungerar perfekt. Men jag måste säga en sak - det finns lite rost på ramen, där nere.\n\nERIK: Jaha, jag ser. Det är inte så farligt, tror jag. Vad kostar den?\n\nLISA: Jag tänkte tusen tvåhundra kronor.\n\nERIK: Hmm, det är lite dyrt för mig. Jag hittade faktiskt en liknande cykel på Marketplace för åtta hundra kronor, och den var nästan lika fin som din.\n\nLISA: Jaha, var den billigare än min?\n\nERIK: Ja, mycket billigare. Men din cykel är nog bättre, för den har fler växlar.\n\n[paus]\n\nLISA: Okej, kan man pruta lite, menar du?\n\nERIK: Ja, kan jag lägga ett bud på tusen kronor?\n\nLISA: Hmm... det är den lägsta summan jag kan ta. Men okej, tusen kronor går bra.\n\nERIK: Toppen! Det är verkligen det bästa priset jag har fått idag.\n\nLISA: Bra! Vill du hämta cykeln i kväll?\n\nERIK: Ja gärna, om det passar dig. Var bor du?\n\nLISA: Jag bor på Storgatan, inte så långt från centrum. Det är närmare för dig än för de andra som frågade.\n\nERIK: Perfekt, det är ju bättre för mig också. Kan jag swisha pengarna direkt när jag kommer?\n\nLISA: Ja, det går jättebra. Många swishar nuförtiden, det är mycket enklare än kontanter.\n\n[paus]\n\nERIK: En sak till - är sadeln bekväm? Min gamla cykel hade en jobbig sadel.\n\nLISA: Ja, den här sadeln är mycket bekvämare än en vanlig sadel. Jag har cyklat långa turer med den.\n\nERIK: Bra, då känns det som ett bra köp. Tack så mycket, Lisa!\n\nLISA: Tack själv, Erik! Vi ses i kväll då, runt sex kanske?\n\nERIK: Perfekt, vi hörs!\n\nBERÄTTARE: Nu ska vi lyssna på några viktiga fraser från samtalet igen, lite långsammare.\n\nBERÄTTARE: Hur är skicket på cykeln?\n\n[paus]\n\nBERÄTTARE: Den är mycket bättre än min gamla cykel.\n\n[paus]\n\nBERÄTTARE: Kan jag lägga ett bud?\n\n[paus]\n\nBERÄTTARE: Det är den lägsta summan jag kan ta.\n\n[paus]\n\nBERÄTTARE: Det är verkligen det bästa priset jag har fått idag.\n\n[paus]\n\nBERÄTTARE: Nu ska vi prata lite om grammatik. Idag handlar det om komparation av adjektiv, alltså hur vi jämför saker på svenska. På svenska har adjektiv tre former: grundform, komparativ och superlativ. Till exempel: billig, billigare, billigast. Vi säger \"Den här cykeln är billigare än den andra\" när vi jämför två saker, och vi använder alltid ordet \"än\" efter komparativ-formen. Många adjektiv följer samma mönster med -are och -ast, till exempel dyr, dyrare, dyrast. Men några adjektiv är oregelbundna och måste läras utantill, till exempel bra, bättre, bäst, och gammal, äldre, äldst. I vårt samtal hörde ni Lisa säga \"Den är mycket bättre än min gamla cykel\" och Erik säga \"Det är verkligen det bästa priset jag har fått idag\". Lägg märke till att i superlativ använder vi oftast bestämd form, som \"den bästa\" eller \"det bästa\".\n\nBERÄTTARE: Bra jobbat idag! Vi har pratat om att köpa begagnat på Blocket, lärt oss ord som pruta, bud, skick och rost, och övat på komparation av adjektiv som billig, billigare, billigast. Öva gärna på att jämföra olika saker hemma - kanske två stolar, två jackor eller två telefoner. Tack för att ni lyssnade idag. Vi hörs i morgon!",
+  "date": "2026-12-25",
+  "category": "vardag",
+  "level": "A2",
+  "audio_path": "audio/0042_fynda-pa-blocket-dyrare-eller-billigare.mp3",
+  "drive_link": "https://drive.google.com/uc?export=download&id=1FR6vTt6u_nx17_-Qx7vPehDphxTMDb6Z",
+  "duration_sec": 324.5
+}

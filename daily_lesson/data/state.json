@@ -1,9 +1,9 @@
 {
-  "last_lesson_id": 41,
+  "last_lesson_id": 42,
   "sequential_cursor": 0,
   "category_cursor": {
     "sfi_prov": 1,
-    "vardag": 40
+    "vardag": 41
   },
   "history": [
     {
@@ -415,6 +415,16 @@
       "title": "Tvättstugan och bokningslistan",
       "audio": "audio/0041_tvattstugan-och-bokningslistan.mp3",
       "drive_link": "https://drive.google.com/uc?export=download&id=1CX7El1v02PXxatlonWNd0-nEMZUs-OSx"
+    },
+    {
+      "lesson_id": 42,
+      "date": "2026-12-25",
+      "source": "daily",
+      "topic_id": 15,
+      "topic": "Köpa begagnat på Blocket och Marketplace",
+      "title": "Fynda på Blocket: dyrare eller billigare?",
+      "audio": "audio/0042_fynda-pa-blocket-dyrare-eller-billigare.mp3",
+      "drive_link": "https://drive.google.com/uc?export=download&id=1FR6vTt6u_nx17_-Qx7vPehDphxTMDb6Z"
     }
   ],
   "gdrive_folder_id": "1f3F01ucJnjtXnk2A3a1HnZdGkM-gtf_a"
