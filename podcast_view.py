@@ -175,6 +175,31 @@ def _save(sh, eid, feed_name, ep, res):
     ])
 
 
+def _done_ids(sh):
+    """مجموعه‌ی شناسه‌ی قسمت‌هایی که «گوش دادم» تیک خورده‌اند."""
+    try:
+        df = sh.read_tab("podcast_done")
+    except Exception:
+        return set()
+    if df.empty or "شناسه" not in df.columns:
+        return set()
+    return set(df["شناسه"].astype(str))
+
+
+def _mark_done(sh, eid, feed_name, title, done):
+    """تیک را می‌زند (done=True) یا برمی‌دارد (done=False)."""
+    try:
+        if done:
+            sh.append_row("podcast_done", [eid, str(datetime.date.today()), feed_name, title])
+            sh.read_tab.clear("podcast_done")
+            sh.log_activity("پادکست گوش‌داده")
+        else:
+            df = sh.read_tab("podcast_done")
+            sh.overwrite_tab("podcast_done", df[df["شناسه"].astype(str) != eid])
+    except Exception as e:
+        st.session_state["pod_done_err"] = f"ثبت تیک شکست خورد: {e}"
+
+
 def _to_reader(text):
     st.session_state["lr_text"] = text
     st.session_state["main_nav"] = "read"
@@ -196,15 +221,29 @@ def render(sh):
         st.info("قسمتی پیدا نشد.")
         return
 
+    done = _done_ids(sh)
+
     def _lbl(i):
         e = eps[i]
         mins = f" · {round(e['secs'] / 60)} دقیقه" if e["secs"] else ""
-        return f"{e['title']} · {e['date'] or ''}{mins}"
+        mark = "✓ " if _eid(e) in done else ""
+        return f"{mark}{e['title']} · {e['date'] or ''}{mins}"
 
     idx = st.selectbox("قسمت:", range(len(eps)), format_func=_lbl, key=f"pod_ep_{feed_name}")
     ep = eps[idx]
     eid = _eid(ep)
     st.audio(ep["audio"])
+
+    if eid in done:
+        c1, c2 = st.columns([3, 2])
+        c1.success("✓ این قسمت را گوش داده‌ای")
+        c2.button("↩️ برداشتن تیک", key="pod_undone", use_container_width=True,
+                  on_click=_mark_done, args=(sh, eid, feed_name, ep["title"], False))
+    else:
+        st.button("✅ گوش دادم", key="pod_done", use_container_width=True,
+                  on_click=_mark_done, args=(sh, eid, feed_name, ep["title"], True))
+    if st.session_state.get("pod_done_err"):
+        st.error(st.session_state.pop("pod_done_err"))
 
     # نتیجه‌ی قبلیِ همین قسمت؟
     if st.session_state.get("pod_eid") != eid:

@@ -111,8 +111,15 @@ class StateStore:
             cursor = int(self.data["category_cursor"].get(category, 0))
             key = category
 
+        # اولین موضوعِ استفاده‌نشده (به ترتیب فهرست) انتخاب می‌شود تا موضوع تکراری نیاید.
+        # اگر همه‌ی موضوع‌های دسته درس شده بودند، همان ترتیب قدیمی (دور بعد) ادامه پیدا می‌کند.
+        used = {h.get("topic_id") for h in self.data.get("history", []) if h.get("source") == "daily"}
         idx = cursor % len(pool)
         rnd = cursor // len(pool) + 1
+        for i, cand in enumerate(pool):
+            if cand["id"] not in used:
+                idx = i
+                break
         t = pool[idx]
         topic = Topic(id=t["id"], category=t["category"], topic=t["topic"],
                       grammar_focus=t["grammar_focus"], level=t.get("level", "A2"), round=rnd)

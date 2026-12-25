@@ -486,6 +486,265 @@
       "topic": "Kaffe, choklad och svenska godis",
       "grammar_focus": "Diminutiv och vardagliga uttryck",
       "level": "A2"
+    },
+    {
+      "id": 69,
+      "category": "vardag",
+      "topic": "Ringa kundtjänst om mobilabonnemang och räkning",
+      "grammar_focus": "Presens perfekt (har betalat, har ringt)",
+      "level": "A2"
+    },
+    {
+      "id": 70,
+      "category": "vardag",
+      "topic": "Boka tid för bilbesiktning och byta däck",
+      "grammar_focus": "Modala verb (kan, ska, måste, får)",
+      "level": "A2"
+    },
+    {
+      "id": 71,
+      "category": "vardag",
+      "topic": "På posten – hämta ett paket och skicka ett brev",
+      "grammar_focus": "Bestämd och obestämd form (ett paket – paketet)",
+      "level": "A2"
+    },
+    {
+      "id": 72,
+      "category": "vardag",
+      "topic": "Boka tågbiljett med SJ och hantera en försening",
+      "grammar_focus": "Futurum (ska, kommer att)",
+      "level": "A2"
+    },
+    {
+      "id": 73,
+      "category": "vardag",
+      "topic": "Hos frisören – boka tid och förklara hur du vill ha håret",
+      "grammar_focus": "Imperativ (klipp, korta, lämna)",
+      "level": "A2"
+    },
+    {
+      "id": 74,
+      "category": "vardag",
+      "topic": "Köpa begagnad cykel och cykla i trafiken",
+      "grammar_focus": "Komparation (bra – bättre – bäst)",
+      "level": "A2"
+    },
+    {
+      "id": 75,
+      "category": "vardag",
+      "topic": "Elavtal och elräkning – byta elbolag",
+      "grammar_focus": "Konjunktioner (eftersom, därför att, så att)",
+      "level": "B1"
+    },
+    {
+      "id": 76,
+      "category": "vardag",
+      "topic": "Hemförsäkring – anmäla en vattenskada",
+      "grammar_focus": "Preteritum (starka och svaga verb)",
+      "level": "B1"
+    },
+    {
+      "id": 77,
+      "category": "vardag",
+      "topic": "Lämna och hämta barn på förskolan",
+      "grammar_focus": "Frågeord (vem, vad, när, var, hur)",
+      "level": "A2"
+    },
+    {
+      "id": 78,
+      "category": "vardag",
+      "topic": "Reklamation – en trasig produkt på Elgiganten",
+      "grammar_focus": "Passiv med s (repareras, byts ut)",
+      "level": "B1"
+    },
+    {
+      "id": 79,
+      "category": "vardag",
+      "topic": "På akuten – ha ont och beskriva symtom",
+      "grammar_focus": "Ha ont i + kroppsdelar",
+      "level": "A2"
+    },
+    {
+      "id": 80,
+      "category": "vardag",
+      "topic": "Bestämma tid för att ses med en vän",
+      "grammar_focus": "Ordföljd: inversion efter tidsord (I morgon åker jag)",
+      "level": "A2"
+    },
+    {
+      "id": 81,
+      "category": "vardag",
+      "topic": "Lämna ett meddelande när någon inte svarar i telefon",
+      "grammar_focus": "Indirekt tal (han sa att han ringer)",
+      "level": "B1"
+    },
+    {
+      "id": 82,
+      "category": "vardag",
+      "topic": "Hos optikern – undersöka synen och välja glasögon",
+      "grammar_focus": "Pluralformer av substantiv",
+      "level": "A2"
+    },
+    {
+      "id": 83,
+      "category": "vardag",
+      "topic": "Gå på lägenhetsvisning och fråga om bostadskön",
+      "grammar_focus": "Bisatser med att och om",
+      "level": "B1"
+    },
+    {
+      "id": 84,
+      "category": "vardag",
+      "topic": "Hälsa på hemma hos någon – svenska seder",
+      "grammar_focus": "Possessiva pronomen (min, din, sin)",
+      "level": "A2"
+    },
+    {
+      "id": 85,
+      "category": "vardag",
+      "topic": "Sjukanmäla barnet och VAB",
+      "grammar_focus": "Svaga verb i preteritum (ringde, väntade)",
+      "level": "A2"
+    },
+    {
+      "id": 86,
+      "category": "vardag",
+      "topic": "Fira födelsedag – bjuda in och köpa present",
+      "grammar_focus": "Presens perfekt kontra preteritum",
+      "level": "A2"
+    },
+    {
+      "id": 87,
+      "category": "vardag",
+      "topic": "Resa från Arlanda – incheckning och bagage",
+      "grammar_focus": "Klockslag och siffror",
+      "level": "A2"
+    },
+    {
+      "id": 88,
+      "category": "vardag",
+      "topic": "Köpa biljetter till bio eller konsert",
+      "grammar_focus": "Villkorssatser (om … så …)",
+      "level": "A2"
+    },
+    {
+      "id": 89,
+      "category": "vardag",
+      "topic": "Klä sig för kall svensk vinter",
+      "grammar_focus": "Adjektivets böjning (en varm jacka, varma kläder)",
+      "level": "A2"
+    },
+    {
+      "id": 90,
+      "category": "vardag",
+      "topic": "Laga mat efter recept – mått och köksord",
+      "grammar_focus": "Imperativ och mått (dl, msk, tsk)",
+      "level": "A2"
+    },
+    {
+      "id": 91,
+      "category": "vardag",
+      "topic": "Tanka bilen och betala på macken",
+      "grammar_focus": "Prepositioner (på, i, vid, hos)",
+      "level": "A2"
+    },
+    {
+      "id": 92,
+      "category": "vardag",
+      "topic": "Beställa taxi och förklara vart du ska",
+      "grammar_focus": "Artighetsfraser (skulle kunna, vill gärna)",
+      "level": "A2"
+    },
+    {
+      "id": 93,
+      "category": "vardag",
+      "topic": "Hos veterinären med husdjur",
+      "grammar_focus": "Particip (vaccinerad, behandlad)",
+      "level": "B1"
+    },
+    {
+      "id": 94,
+      "category": "vardag",
+      "topic": "Panta flaskor och burkar i affären",
+      "grammar_focus": "Räkneord och mängdord (några, många, lite)",
+      "level": "A2"
+    },
+    {
+      "id": 95,
+      "category": "vardag",
+      "topic": "Fixa bredband och wifi i nya lägenheten",
+      "grammar_focus": "Sammansatta ord (wifi-router, bredbandsavtal)",
+      "level": "A2"
+    },
+    {
+      "id": 96,
+      "category": "vardag",
+      "topic": "Få en parkeringsbot och överklaga",
+      "grammar_focus": "Placering av inte i huvudsats och bisats",
+      "level": "B1"
+    },
+    {
+      "id": 97,
+      "category": "vardag",
+      "topic": "Fråga efter vägen i staden",
+      "grammar_focus": "Prepositioner för plats och riktning",
+      "level": "A2"
+    },
+    {
+      "id": 98,
+      "category": "vardag",
+      "topic": "Berätta vad du gjorde i helgen",
+      "grammar_focus": "Preteritum i berättande (var, gjorde, åkte)",
+      "level": "A2"
+    },
+    {
+      "id": 99,
+      "category": "vardag",
+      "topic": "Be om ursäkt och reda ut ett missförstånd med grannen",
+      "grammar_focus": "Skulle + infinitiv för artighet",
+      "level": "B1"
+    },
+    {
+      "id": 100,
+      "category": "vardag",
+      "topic": "Sova dåligt och känna stress – prata med en vän",
+      "grammar_focus": "Uttryck med vara och bli (vara trött, bli stressad)",
+      "level": "B1"
+    },
+    {
+      "id": 101,
+      "category": "vardag",
+      "topic": "Presentera sig och sin familj på SFI",
+      "grammar_focus": "Presens och possessiva pronomen",
+      "level": "A2"
+    },
+    {
+      "id": 102,
+      "category": "vardag",
+      "topic": "Planera semester och hyra sommarstuga",
+      "grammar_focus": "Futurum och tidsuttryck (i sommar, nästa månad)",
+      "level": "A2"
+    },
+    {
+      "id": 103,
+      "category": "vardag",
+      "topic": "Deklarera på nätet och få skatteåterbäring",
+      "grammar_focus": "Presens perfekt med redan och ännu inte",
+      "level": "B1"
+    },
+    {
+      "id": 104,
+      "category": "vardag",
+      "topic": "Ta lunchrast och beställa dagens lunch",
+      "grammar_focus": "Tycka om, gilla, föredra",
+      "level": "A2"
+    },
+    {
+      "id": 105,
+      "category": "vardag",
+      "topic": "Prata med grannen i trapphuset om buller",
+      "grammar_focus": "Imperativ och artiga uppmaningar (snälla, kan du)",
+      "level": "A2"
     }
   ]
 }
